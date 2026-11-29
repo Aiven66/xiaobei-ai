@@ -3,7 +3,7 @@ import { getAdmin } from "@/lib/admin-auth";
 import { getConfig, saveConfig } from "@/lib/config";
 import { supabaseAdmin, TABLES } from "@/lib/db";
 import { defaultConfig, type NewsSource, type SiteConfig } from "@/data/site";
-import { lessons } from "@/data/curriculum";
+import { courseStats } from "@/data/course";
 import { creators } from "@/data/creators";
 
 export const runtime = "nodejs";
@@ -20,7 +20,7 @@ async function stats() {
     users: users.count ?? 0,
     news: news.count ?? 0,
     progress: progress.count ?? 0,
-    lessons: lessons.length,
+    lessons: courseStats.lessons,
     creators: creators.length,
   };
 }

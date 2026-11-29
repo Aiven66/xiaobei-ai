@@ -6,8 +6,8 @@ import { useState } from "react";
 import { ArrowRight, Check, LogOut, Sparkles } from "lucide-react";
 import { useApp } from "@/components/Providers";
 import { useProgress } from "@/components/useProgress";
-import { lessons } from "@/data/curriculum";
-import { stages } from "@/data/stages";
+import { allLessons, courseStats } from "@/data/course";
+import { homeTracks } from "@/data/course-home";
 
 export default function AccountPage() {
   const { t, pick, lang, user, userLoading, setUser, refreshUser } = useApp();
@@ -54,15 +54,15 @@ export default function AccountPage() {
     );
   }
 
-  const completed = lessons.filter((l) => done.has(l.slug));
-  const pct = Math.round((completed.length / lessons.length) * 100);
-  const nextLesson = lessons.find((l) => !done.has(l.slug));
+  const completed = allLessons.filter((l) => done.has(l.id));
+  const pct = Math.round((completed.length / courseStats.lessons) * 100);
+  const nextLesson = allLessons.find((l) => !done.has(l.id));
 
   return (
     <div className="container-x py-12 sm:py-16">
       <div className="flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
         <div className="flex items-center gap-4">
-          <span className="grid h-14 w-14 place-items-center rounded-2xl bg-gradient-to-br from-accent to-accent2 text-xl font-bold text-[#06121a]">
+          <span className="grid h-14 w-14 place-items-center rounded-2xl bg-gradient-to-br from-accent to-accent2 text-xl font-bold text-white">
             {(user.displayName || user.email).slice(0, 1).toUpperCase()}
           </span>
           <div>
@@ -81,7 +81,7 @@ export default function AccountPage() {
           <div className="flex items-center justify-between">
             <h2 className="text-sm font-semibold">{t("account.progress")}</h2>
             <span className="text-xs text-muted">
-              {completed.length} / {lessons.length} · {pct}%
+              {completed.length} / {courseStats.lessons} · {pct}%
             </span>
           </div>
           <div className="mt-4 h-2.5 overflow-hidden rounded-full bg-line/[0.08]">
@@ -90,15 +90,16 @@ export default function AccountPage() {
               style={{ width: `${pct}%` }}
             />
           </div>
-          <div className="mt-5 grid grid-cols-2 gap-2 sm:grid-cols-3">
-            {stages.map((s) => {
-              const list = lessons.filter((l) => l.stage === s.slug);
-              const c = list.filter((l) => done.has(l.slug)).length;
+          <div className="mt-5 grid grid-cols-2 gap-2">
+            {homeTracks.map((tr) => {
+              const ids = new Set(tr.parts.map((p) => p.id));
+              const list = allLessons.filter((l) => ids.has(l.partId));
+              const c = list.filter((l) => done.has(l.id)).length;
               return (
-                <div key={s.slug} className="rounded-xl border border-line/[0.08] px-3 py-2.5">
+                <div key={tr.id} className="rounded-xl border border-line/[0.08] px-3 py-2.5">
                   <div className="flex items-center gap-1.5 text-[11px] font-medium">
-                    <span className="h-1.5 w-1.5 rounded-full" style={{ background: s.accent }} />
-                    {pick(s.title)}
+                    <span className="h-1.5 w-1.5 rounded-full bg-accent" />
+                    {pick(tr.title)}
                   </div>
                   <div className="mt-1 text-[11px] text-muted/60">
                     {c}/{list.length}
@@ -116,7 +117,7 @@ export default function AccountPage() {
               {nextLesson ? pick(nextLesson.title) : pick({ zh: "全部课程已完成 🎉", en: "All lessons completed 🎉" })}
             </h3>
           </div>
-          <Link href={nextLesson ? `/learn/${nextLesson.slug}` : "/learn"} className="btn btn-primary mt-5 w-full text-xs">
+          <Link href={nextLesson ? `/learn?l=${nextLesson.id}` : "/learn"} className="btn btn-primary mt-5 w-full text-xs">
             {nextLesson ? t("learn.continue") : t("learn.back")}
             <ArrowRight size={14} />
           </Link>
@@ -134,12 +135,12 @@ export default function AccountPage() {
         ) : (
           <ul className="mt-4 grid gap-2 sm:grid-cols-2">
             {completed.map((l) => (
-              <li key={l.slug}>
+              <li key={l.id}>
                 <Link
-                  href={`/learn/${l.slug}`}
+                  href={`/learn?l=${l.id}`}
                   className="group flex items-center gap-3 rounded-xl border border-line/[0.08] bg-panel/40 px-4 py-3 text-sm transition-colors hover:border-accent/25"
                 >
-                  <span className="grid h-5 w-5 shrink-0 place-items-center rounded-full bg-gradient-to-br from-accent to-accent2 text-[#06121a]">
+                  <span className="grid h-5 w-5 shrink-0 place-items-center rounded-full bg-gradient-to-br from-accent to-accent2 text-white">
                     <Check size={11} strokeWidth={4} />
                   </span>
                   <span className="min-w-0 flex-1 truncate text-[13px] text-ink/85 group-hover:text-accent">

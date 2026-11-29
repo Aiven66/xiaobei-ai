@@ -19,8 +19,8 @@ export const dict = {
   },
   "hero.cta.start": { zh: "开始学习", en: "Start learning" },
   "hero.cta.news": { zh: "看今日热点", en: "Today's AI news" },
-  "hero.stat.lessons": { zh: "精选课程", en: "Curated lessons" },
-  "hero.stat.stages": { zh: "学习阶段", en: "Stages" },
+  "hero.stat.lessons": { zh: "交互课程", en: "Interactive lessons" },
+  "hero.stat.stages": { zh: "课程篇章", en: "Chapters" },
   "hero.stat.creators": { zh: "口碑博主", en: "Trusted creators" },
   "hero.note": { zh: "免费 · 无需注册即可学习", en: "Free to learn, no signup required" },
 
@@ -56,8 +56,8 @@ export const dict = {
 
   "learn.title": { zh: "AI 学习目录", en: "AI learning roadmap" },
   "learn.desc": {
-    zh: "从认知起步到独立创造，32 节精选课程。标记完成即可记录进度。",
-    en: "From orientation to creation, 32 curated lessons. Mark complete to track progress.",
+    zh: "454 节交互课程，按 23 个篇章组织。从零基础到 Agent 工程，标记完成即可记录进度。",
+    en: "454 interactive lessons across 23 chapters, from zero basics to agent engineering. Mark complete to track progress.",
   },
   "learn.progress": { zh: "学习进度", en: "Progress" },
   "learn.completed": { zh: "已完成", en: "Completed" },

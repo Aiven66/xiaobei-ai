@@ -60,8 +60,8 @@ export const defaultConfig: SiteConfig = {
   announcement: {
     enabled: true,
     text: {
-      zh: "MVP 已上线：6 大阶段 · 32 节精选课 · 18 位口碑博主",
-      en: "MVP live: 6 stages, 32 curated lessons, 18 trusted creators",
+      zh: "已上线：23 个篇章 · 454 节交互课程 · 18 位口碑博主",
+      en: "Live: 23 chapters, 454 interactive lessons, 18 trusted creators",
     },
   },
   newsIntervalMinutes: 180,

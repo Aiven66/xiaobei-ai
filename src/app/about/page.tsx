@@ -3,8 +3,7 @@
 import Link from "next/link";
 import { ArrowRight, BookOpen, Layers, Users } from "lucide-react";
 import { useApp } from "@/components/Providers";
-import { lessons } from "@/data/curriculum";
-import { stages } from "@/data/stages";
+import { courseStats } from "@/data/course";
 import { creators } from "@/data/creators";
 
 export default function AboutPage() {
@@ -29,8 +28,8 @@ export default function AboutPage() {
 
         <div className="mt-8 grid grid-cols-3 gap-3">
           {[
-            { icon: BookOpen, v: lessons.length, l: t("hero.stat.lessons") },
-            { icon: Layers, v: stages.length, l: t("hero.stat.stages") },
+            { icon: BookOpen, v: courseStats.lessons, l: t("hero.stat.lessons") },
+            { icon: Layers, v: courseStats.parts, l: t("hero.stat.stages") },
             { icon: Users, v: creators.length, l: t("hero.stat.creators") },
           ].map((s) => (
             <div key={s.l} className="card p-4 text-center">
@@ -45,8 +44,8 @@ export default function AboutPage() {
           <h3>{pick({ zh: "内容从哪来", en: "Where the content comes from" })}</h3>
           <p>
             {pick({
-              zh: "课程内容参考并提炼自公开的优质知识库与一线从业者的公开分享，包括飞书开放知识库、B 站优质课程、X（推特）与知乎的高质量长文。我们只做提炼、重组与结构化，不整段搬运，并在每节课程中给出延伸学习入口。",
-              en: "Lessons are distilled from public knowledge bases and first-hand practitioner sharing, including open Feishu wikis, high-quality Bilibili courses, X threads and Zhihu long-form posts. We restructure and synthesize rather than copy, and link out for deeper study.",
+              zh: "课程主体来自开源项目 itshen/learn-ai（洛小山《AI 产品从入门到精通》，AGPL-3.0），包含 23 个篇章、454 节交互式课件。平台负责筛选、组织、进度与学习体验，完整课件在新窗口打开。口碑博主与每日热点则来自 B 站、X（推特）、知乎及公开信息源。",
+              en: "The core curriculum comes from the open-source itshen/learn-ai project by 洛小山 (AI: From Fundamentals to Mastery, AGPL-3.0): 23 chapters, 454 interactive lessons. This platform curates, organizes and adds progress tracking; full lessons open in a new tab. Creator picks and daily news come from Bilibili, X, Zhihu and public sources.",
             })}
           </p>
 

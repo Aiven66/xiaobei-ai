@@ -4,11 +4,10 @@ import Link from "next/link";
 import { useMemo, useState } from "react";
 import { ArrowRight, BookOpen, Search as SearchIcon, Users, X } from "lucide-react";
 import { useApp } from "@/components/Providers";
-import { searchLessons } from "@/data/curriculum";
-import { stages } from "@/data/stages";
+import { searchCourse, partMap } from "@/data/course";
 import { creators, platformMeta } from "@/data/creators";
 
-const suggestions = ["提示词", "RAG", "Agent", "AI 绘画", "大模型", "自动化"];
+const suggestions = ["提示词", "RAG", "Agent", "上下文", "多模态", "成本"];
 
 export default function SearchPage() {
   const { t, pick, lang } = useApp();
@@ -17,7 +16,7 @@ export default function SearchPage() {
   const keyword = q.trim();
 
   const lessonResults = useMemo(
-    () => (keyword ? searchLessons(keyword, lang).slice(0, 20) : []),
+    () => (keyword ? searchCourse(keyword, lang).slice(0, 20) : []),
     [keyword, lang],
   );
 
@@ -86,27 +85,27 @@ export default function SearchPage() {
           </h2>
           <div className="mt-4 space-y-2">
             {lessonResults.map((l) => {
-              const stage = stages.find((s) => s.slug === l.stage);
+              const part = partMap.get(l.partId);
               return (
                 <Link
-                  key={l.slug}
-                  href={`/learn/${l.slug}`}
+                  key={l.id}
+                  href={`/learn?l=${l.id}`}
                   className="group flex items-center gap-3 rounded-xl border border-line/[0.08] bg-panel/45 px-4 py-3.5 transition-all hover:border-accent/25 hover:bg-panel/70"
                 >
                   <span
                     className="grid h-8 w-8 shrink-0 place-items-center rounded-lg text-[10px] font-semibold"
-                    style={{ color: stage?.accent, background: `${stage?.accent}12` }}
+                    style={{ color: part?.color, background: `${part?.color}12` }}
                   >
-                    {stage ? pick(stage.title).slice(0, 2) : ""}
+                    {part ? pick(part.num).slice(0, 2) : ""}
                   </span>
                   <div className="min-w-0 flex-1">
                     <h3 className="truncate text-sm font-medium tracking-tight group-hover:text-accent">
                       {pick(l.title)}
                     </h3>
-                    <p className="mt-0.5 truncate text-[11.5px] text-muted/60">{pick(l.summary)}</p>
+                    <p className="mt-0.5 truncate text-[11.5px] text-muted/60">{pick(l.desc)}</p>
                   </div>
                   <span className="hidden shrink-0 text-[11px] text-muted/45 sm:block">
-                    {l.minutes} {t("learn.minutes")}
+                    {pick(l.tag)}
                   </span>
                   <ArrowRight size={14} className="shrink-0 text-muted/25 transition-all group-hover:translate-x-0.5 group-hover:text-accent" />
                 </Link>

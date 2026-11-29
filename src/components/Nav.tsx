@@ -34,7 +34,7 @@ export function Nav() {
   return (
     <header className="sticky top-0 z-50">
       {site.announcement.enabled && (
-        <div className="border-b border-line/5 bg-gradient-to-r from-accent/15 via-transparent to-accent2/15">
+        <div className="border-b border-line/[0.06] bg-panel/40">
           <div className="container-x flex h-9 items-center justify-center">
             <p className="truncate text-center text-xs font-medium text-muted">
               <span className="mr-2 inline-block h-1.5 w-1.5 rounded-full bg-accent align-middle" />
@@ -49,7 +49,7 @@ export function Nav() {
             <span className="transition-transform duration-500 group-hover:rotate-[10deg] group-hover:scale-105">
               <Logo size={34} />
             </span>
-            <span className="text-[17px] font-semibold tracking-tight">{pick(site.siteName)}</span>
+            <span className="font-display text-[19px] font-semibold tracking-tight">{pick(site.siteName)}</span>
           </Link>
 
           <nav className="hidden items-center gap-1 md:flex">
@@ -57,12 +57,11 @@ export function Nav() {
               <Link
                 key={l.href}
                 href={l.href}
-                className={`rounded-full px-4 py-2 text-sm font-medium transition-colors ${
-                  isActive(l.href)
-                    ? "bg-accent/10 text-ink"
-                    : "text-muted hover:bg-line/5 hover:text-ink"
+                className={`relative flex items-center gap-1.5 px-4 py-2 text-sm font-medium transition-colors ${
+                  isActive(l.href) ? "text-ink" : "text-muted hover:text-ink"
                 }`}
               >
+                {isActive(l.href) && <span className="h-1 w-1 rounded-full bg-accent" />}
                 {l.label}
               </Link>
             ))}
@@ -99,7 +98,7 @@ export function Nav() {
                 href="/account"
                 className="hidden h-9 items-center gap-2 rounded-full border border-line/10 bg-panel/60 pl-1.5 pr-3 text-xs font-medium text-ink transition-colors hover:border-accent/40 sm:flex"
               >
-                <span className="grid h-6 w-6 place-items-center rounded-full bg-gradient-to-br from-accent to-accent2 text-[11px] font-bold text-[#06121a]">
+                <span className="grid h-6 w-6 place-items-center rounded-full bg-gradient-to-br from-accent to-accent2 text-[11px] font-bold text-white">
                   {(user.displayName || user.email).slice(0, 1).toUpperCase()}
                 </span>
                 {t("nav.account")}

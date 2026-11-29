@@ -65,7 +65,7 @@ export function HeroStarfield() {
         const py = s.y + mouse.y * 12 * s.depth;
         ctx.beginPath();
         ctx.arc(px, py, s.r, 0, Math.PI * 2);
-        ctx.fillStyle = `rgba(150, 232, 255, ${alpha})`;
+        ctx.fillStyle = `rgba(255, 218, 176, ${alpha})`;
         ctx.fill();
       }
       if (!reduce) t += 0.02;
