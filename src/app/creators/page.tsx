@@ -143,7 +143,7 @@ export default function CreatorsPage() {
         </div>
 
         <Reveal>
-          <div className="mt-12 flex flex-col items-center gap-2 rounded-2xl border border-line/[0.08] bg-panel/40 px-6 py-8 text-center">
+          <div className="mt-12 flex flex-col items-center gap-2 rounded-lg border border-line/[0.08] bg-panel/40 px-6 py-8 text-center">
             <Award size={20} className="text-accent" />
             <p className="max-w-lg text-xs leading-relaxed text-muted">
               {lang === "zh"

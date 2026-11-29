@@ -123,7 +123,7 @@ export default function NewsPage() {
             {t("common.loading")}
           </div>
         ) : list.length === 0 ? (
-          <div className="flex flex-col items-center gap-3 rounded-2xl border border-line/[0.08] bg-panel/40 px-6 py-20 text-center">
+          <div className="flex flex-col items-center gap-3 rounded-lg border border-line/[0.08] bg-panel/40 px-6 py-20 text-center">
             <Rss size={22} className="text-muted/50" />
             <p className="text-sm text-muted">{t("news.empty")}</p>
             <button onClick={() => void refresh()} className="btn btn-ghost text-xs">
@@ -139,7 +139,7 @@ export default function NewsPage() {
                   href={n.url}
                   target="_blank"
                   rel="noreferrer"
-                  className="group flex items-start gap-4 rounded-2xl border border-line/[0.08] bg-panel/45 px-4 py-4 transition-all hover:border-accent/25 hover:bg-panel/70 sm:px-5"
+                  className="group flex items-start gap-4 rounded-lg border border-line/[0.08] bg-panel/45 px-4 py-4 transition-all hover:border-accent/25 hover:bg-panel/70 sm:px-5"
                 >
                   <div className="hidden w-24 shrink-0 pt-0.5 sm:block">
                     <span className="inline-flex items-center gap-1.5 text-[11px] font-medium text-muted/70">

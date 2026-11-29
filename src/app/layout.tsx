@@ -40,12 +40,12 @@ export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#F6F3EC" },
-    { media: "(prefers-color-scheme: dark)", color: "#121411" },
+    { media: "(prefers-color-scheme: light)", color: "#F2EFE8" },
+    { media: "(prefers-color-scheme: dark)", color: "#0A0B0C" },
   ],
 };
 
-const bootScript = `(function(){try{var t=localStorage.getItem("xb-theme");var l=localStorage.getItem("xb-lang");var m=window.matchMedia("(prefers-color-scheme: dark)").matches;var d=t?t==="dark":m;document.documentElement.classList.toggle("dark",d);document.documentElement.dataset.lang=l||"zh";document.documentElement.style.colorScheme=d?"dark":"light";}catch(e){}})();`;
+const bootScript = `(function(){try{var t=localStorage.getItem("xb-theme");var l=localStorage.getItem("xb-lang");var d=t?t==="dark":true;document.documentElement.classList.toggle("dark",d);document.documentElement.dataset.lang=l||"zh";document.documentElement.style.colorScheme=d?"dark":"light";}catch(e){}})();`;
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (

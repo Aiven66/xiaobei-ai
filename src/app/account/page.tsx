@@ -96,7 +96,7 @@ export default function AccountPage() {
               const list = allLessons.filter((l) => ids.has(l.partId));
               const c = list.filter((l) => done.has(l.id)).length;
               return (
-                <div key={tr.id} className="rounded-xl border border-line/[0.08] px-3 py-2.5">
+                <div key={tr.id} className="rounded-lg border border-line/[0.08] px-3 py-2.5">
                   <div className="flex items-center gap-1.5 text-[11px] font-medium">
                     <span className="h-1.5 w-1.5 rounded-full bg-accent" />
                     {pick(tr.title)}
@@ -138,7 +138,7 @@ export default function AccountPage() {
               <li key={l.id}>
                 <Link
                   href={`/learn?l=${l.id}`}
-                  className="group flex items-center gap-3 rounded-xl border border-line/[0.08] bg-panel/40 px-4 py-3 text-sm transition-colors hover:border-accent/25"
+                  className="group flex items-center gap-3 rounded-lg border border-line/[0.08] bg-panel/40 px-4 py-3 text-sm transition-colors hover:border-accent/25"
                 >
                   <span className="grid h-5 w-5 shrink-0 place-items-center rounded-full bg-gradient-to-br from-accent to-accent2 text-white">
                     <Check size={11} strokeWidth={4} />

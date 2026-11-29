@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { ArrowUpRight } from "lucide-react";
 import { Logo } from "./Logo";
 import { useApp } from "./Providers";
 
@@ -34,25 +35,40 @@ export function Footer() {
   ];
 
   return (
-    <footer className="relative mt-24 border-t border-line/[0.08]">
-      <div className="container-x py-14">
+    <footer className="relative mt-20 overflow-hidden border-t border-line/[0.09]">
+      <div className="container-x pt-14">
         <div className="grid gap-10 md:grid-cols-[1.6fr_repeat(3,1fr)]">
           <div>
-            <Link href="/" className="flex items-center gap-2.5">
-              <Logo size={34} />
-              <span className="text-[17px] font-semibold tracking-tight">{pick(site.siteName)}</span>
+            <Link href="/" className="flex items-center gap-3">
+              <Logo size={38} />
+              <span className="flex flex-col">
+                <span className="font-display text-[19px] leading-none tracking-tight">
+                  {pick(site.siteName)}
+                </span>
+                <span className="mono mt-1.5 text-[8px] uppercase leading-none tracking-[0.19em] text-muted/55">
+                  AI Learning Platform
+                </span>
+              </span>
             </Link>
-            <p className="mt-4 max-w-xs text-sm leading-relaxed text-muted">{t("footer.tagline")}</p>
-            <p className="mt-5 text-xs text-muted/70">{pick(site.tagline)}</p>
+            <p className="mt-5 max-w-xs text-[13px] leading-relaxed text-muted/80">
+              {t("footer.tagline")}
+            </p>
+            <Link
+              href="/learn"
+              className="mono mt-5 inline-flex items-center gap-1.5 text-[10px] uppercase tracking-[0.16em] text-accent hover:underline"
+            >
+              {pick({ zh: "从这里开始", en: "Start here" })}
+              <ArrowUpRight size={12} />
+            </Link>
           </div>
 
           {groups.map((g) => (
             <div key={g.title}>
-              <h4 className="text-xs font-semibold uppercase tracking-[0.18em] text-muted/80">{g.title}</h4>
+              <h4 className="mono text-[9px] uppercase tracking-[0.2em] text-muted/50">{g.title}</h4>
               <ul className="mt-4 space-y-2.5">
                 {g.links.map((l) => (
                   <li key={l.href}>
-                    <Link href={l.href} className="text-sm text-muted transition-colors hover:text-ink">
+                    <Link href={l.href} className="text-[13px] text-muted transition-colors hover:text-accent">
                       {l.label}
                     </Link>
                   </li>
@@ -62,17 +78,20 @@ export function Footer() {
           ))}
         </div>
 
-        <div className="hairline my-10" />
-
-        <div className="flex flex-col items-center justify-between gap-3 text-xs text-muted/70 sm:flex-row">
-          <p>
-            © {year} {pick(site.siteName)}. {t("footer.rights")}
+        <div className="mt-12 flex flex-col items-start justify-between gap-2 border-t border-line/[0.08] py-5 sm:flex-row sm:items-center">
+          <p className="mono text-[9.5px] uppercase tracking-[0.12em] text-muted/45">
+            © {year} {pick(site.siteName)} · {t("footer.rights")}
           </p>
-          <p className="flex items-center gap-2">
-            <span className="inline-block h-1.5 w-1.5 rounded-full bg-accent" />
-            {pick({ zh: "内容持续更新中", en: "Content updated continuously" })}
+          <p className="mono text-[9.5px] uppercase tracking-[0.12em] text-muted/35">
+            Curriculum source · itshen/learn-ai · AGPL-3.0
           </p>
         </div>
+      </div>
+
+      <div className="pointer-events-none select-none overflow-hidden px-4 sm:px-7" aria-hidden="true">
+        <p className="font-display -mb-[1.5vw] translate-y-[14%] whitespace-nowrap text-[17.5vw] leading-[0.8] tracking-[-0.035em] text-line/[0.055]">
+          XIAOBEI AI
+        </p>
       </div>
     </footer>
   );

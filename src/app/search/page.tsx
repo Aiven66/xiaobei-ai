@@ -44,7 +44,7 @@ export default function SearchPage() {
             value={q}
             onChange={(e) => setQ(e.target.value)}
             placeholder={t("search.placeholder")}
-            className="field !rounded-2xl !py-4 !pl-12 !pr-11 text-[15px] shadow-sm"
+            className="field !rounded-lg !py-4 !pl-12 !pr-11 text-[15px] shadow-sm"
             autoFocus
           />
           {q && (
@@ -90,7 +90,7 @@ export default function SearchPage() {
                 <Link
                   key={l.id}
                   href={`/learn?l=${l.id}`}
-                  className="group flex items-center gap-3 rounded-xl border border-line/[0.08] bg-panel/45 px-4 py-3.5 transition-all hover:border-accent/25 hover:bg-panel/70"
+                  className="group flex items-center gap-3 rounded-lg border border-line/[0.08] bg-panel/45 px-4 py-3.5 transition-all hover:border-accent/25 hover:bg-panel/70"
                 >
                   <span
                     className="grid h-8 w-8 shrink-0 place-items-center rounded-lg text-[10px] font-semibold"
@@ -129,7 +129,7 @@ export default function SearchPage() {
                 href={c.url}
                 target="_blank"
                 rel="noreferrer"
-                className="group flex items-start gap-3 rounded-xl border border-line/[0.08] bg-panel/45 px-4 py-3.5 transition-all hover:border-accent/25 hover:bg-panel/70"
+                className="group flex items-start gap-3 rounded-lg border border-line/[0.08] bg-panel/45 px-4 py-3.5 transition-all hover:border-accent/25 hover:bg-panel/70"
               >
                 <span
                   className="grid h-9 w-9 shrink-0 place-items-center rounded-full text-xs font-bold"
@@ -153,7 +153,7 @@ export default function SearchPage() {
       )}
 
       {!keyword && (
-        <div className="mx-auto mt-16 max-w-xl rounded-2xl border border-line/[0.08] bg-panel/35 px-6 py-10 text-center">
+        <div className="mx-auto mt-16 max-w-xl rounded-lg border border-line/[0.08] bg-panel/35 px-6 py-10 text-center">
           <p className="text-xs leading-relaxed text-muted/60">
             {pick({
               zh: "搜索覆盖全部课程标题、摘要、标签与口碑博主信息。",

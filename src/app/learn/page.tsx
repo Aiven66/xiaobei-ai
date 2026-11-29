@@ -294,7 +294,7 @@ function Overview({ onStart, done }: { onStart: (id: string) => void; done: Set<
         })}
       </div>
 
-      <div className="mt-8 grid gap-3 rounded-xl border border-line/[0.08] bg-panel/40 p-5 sm:grid-cols-3">
+      <div className="mt-8 grid gap-3 rounded-lg border border-line/[0.08] bg-panel/40 p-5 sm:grid-cols-3">
         {[
           { v: courseStats.lessons, l: pick({ zh: "节交互课件", en: "interactive lessons" }) },
           { v: courseStats.parts, l: pick({ zh: "个篇章", en: "parts" }) },
@@ -307,7 +307,7 @@ function Overview({ onStart, done }: { onStart: (id: string) => void; done: Set<
         ))}
       </div>
 
-      <div className="mt-6 flex items-start gap-2.5 rounded-xl border border-line/[0.08] px-4 py-3 text-[11px] leading-relaxed text-muted/60">
+      <div className="mt-6 flex items-start gap-2.5 rounded-lg border border-line/[0.08] px-4 py-3 text-[11px] leading-relaxed text-muted/60">
         <Sparkles size={13} className="mt-0.5 shrink-0 text-accent" />
         {pick({
           zh: "课程内容来自开源项目 itshen/learn-ai（洛小山《AI 产品从入门到精通》，AGPL-3.0）。本平台负责筛选、组织与学习体验，完整课件在新窗口打开。",
@@ -381,9 +381,9 @@ export default function LearnPage() {
     done,
   };
 
-  const stickyTop = site.announcement.enabled ? "top-[100px]" : "top-[64px]";
+  const stickyTop = site.announcement.enabled ? "top-[96px]" : "top-[64px]";
   const stickyHeight = site.announcement.enabled
-    ? "h-[calc(100vh-112px)]"
+    ? "h-[calc(100vh-108px)]"
     : "h-[calc(100vh-76px)]";
 
   return (
@@ -394,7 +394,7 @@ export default function LearnPage() {
         <div className="lg:grid lg:grid-cols-[292px_minmax(0,1fr)]">
           {/* desktop sidebar */}
           <aside className="hidden lg:block">
-            <div className={`sticky ${stickyTop} ${stickyHeight} overflow-hidden rounded-xl border border-line/[0.08] bg-panel/45`}>
+            <div className={`sticky ${stickyTop} ${stickyHeight} overflow-hidden rounded-lg border border-line/[0.08] bg-panel/45`}>
               <Sidebar {...sidebarProps} />
             </div>
           </aside>
@@ -482,14 +482,14 @@ export default function LearnPage() {
                 <div className="hairline my-8" />
 
                 <div className="grid gap-3 sm:grid-cols-2">
-                  <div className="rounded-xl border border-line/[0.08] bg-panel/35 p-4">
+                  <div className="rounded-lg border border-line/[0.08] bg-panel/35 p-4">
                     <p className="text-[10px] font-semibold uppercase tracking-[0.16em] text-muted/50">
                       {pick({ zh: "本节所在主题", en: "In this topic" })}
                     </p>
                     <p className="mt-2 text-[13.5px] font-medium">{pick(topic.title)}</p>
                     <p className="mt-1.5 text-[12px] leading-relaxed text-muted/70">{pick(topic.desc)}</p>
                   </div>
-                  <div className="rounded-xl border border-line/[0.08] bg-panel/35 p-4">
+                  <div className="rounded-lg border border-line/[0.08] bg-panel/35 p-4">
                     <p className="text-[10px] font-semibold uppercase tracking-[0.16em] text-muted/50">
                       {pick({ zh: "怎么学更有效", en: "How to learn it well" })}
                     </p>

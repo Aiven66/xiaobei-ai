@@ -50,9 +50,8 @@ export function Providers({ children }: { children: React.ReactNode }) {
     try {
       const savedLang = localStorage.getItem("xb-lang");
       const savedTheme = localStorage.getItem("xb-theme");
-      const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
       if (savedLang === "zh" || savedLang === "en") setLangState(savedLang);
-      setThemeState(savedTheme === "light" || savedTheme === "dark" ? savedTheme : prefersDark ? "dark" : "light");
+      setThemeState(savedTheme === "light" || savedTheme === "dark" ? savedTheme : "dark");
     } catch {
       /* ignore */
     }
