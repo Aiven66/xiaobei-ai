@@ -1,0 +1,90 @@
+import type { LText } from "@/lib/types";
+
+export interface NewsSource {
+  id: string;
+  name: string;
+  type: "hn" | "rss";
+  url: string;
+  enabled: boolean;
+}
+
+export interface SiteConfig {
+  siteName: LText;
+  tagline: LText;
+  announcement: { enabled: boolean; text: LText };
+  newsIntervalMinutes: number;
+  newsAutoRefresh: boolean;
+  showNews: boolean;
+  showLeaderboard: boolean;
+  featuredLessonSlugs: string[];
+  sources: NewsSource[];
+}
+
+export const defaultSources: NewsSource[] = [
+  {
+    id: "hn",
+    name: "Hacker News",
+    type: "hn",
+    url: "https://hn.algolia.com/api/v1/search_by_date?query=AI&tags=story&hitsPerPage=20",
+    enabled: true,
+  },
+  {
+    id: "qbitai",
+    name: "量子位",
+    type: "rss",
+    url: "https://www.qbitai.com/feed",
+    enabled: true,
+  },
+  {
+    id: "ifanr",
+    name: "爱范儿",
+    type: "rss",
+    url: "https://www.ifanr.com/feed",
+    enabled: true,
+  },
+  {
+    id: "googleai",
+    name: "Google AI",
+    type: "rss",
+    url: "https://blog.google/technology/ai/rss/",
+    enabled: true,
+  },
+];
+
+export const defaultConfig: SiteConfig = {
+  siteName: { zh: "小北学AI", en: "Xiaobei AI" },
+  tagline: {
+    zh: "只聚合真正值得学的 AI 内容",
+    en: "Only the AI content truly worth learning",
+  },
+  announcement: {
+    enabled: true,
+    text: {
+      zh: "MVP 已上线：6 大阶段 · 32 节精选课 · 18 位口碑博主",
+      en: "MVP live: 6 stages, 32 curated lessons, 18 trusted creators",
+    },
+  },
+  newsIntervalMinutes: 180,
+  newsAutoRefresh: true,
+  showNews: true,
+  showLeaderboard: true,
+  featuredLessonSlugs: [
+    "what-is-llm",
+    "five-part-framework",
+    "token-and-context",
+    "image-prompt-formula",
+    "agent-tool-calling",
+    "build-a-product",
+  ],
+  sources: defaultSources,
+};
+
+export const siteMeta = {
+  name: "小北学AI",
+  nameEn: "Xiaobei AI",
+  url: "https://xiaobei.ai",
+  description: {
+    zh: "小北学AI：面向普通人的 AI 学习平台。精选学习目录、口碑博主榜单与每日 AI 热点，帮你把 AI 真正学会。",
+    en: "Xiaobei AI is an AI learning platform for everyone: a curated roadmap, trusted creator leaderboard and daily AI news.",
+  },
+};
