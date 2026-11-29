@@ -9,11 +9,12 @@ import {
   BookOpen,
   Check,
   ChevronDown,
+  Clock,
   ExternalLink,
   Menu,
-  Play,
   Search,
   Sparkles,
+  Target,
   X,
 } from "lucide-react";
 import { useApp } from "@/components/Providers";
@@ -22,6 +23,7 @@ import { Reveal } from "@/components/Reveal";
 import {
   allLessons,
   courseParts,
+  courseSource,
   courseStats,
   findLesson,
   lessonUrl,
@@ -29,7 +31,6 @@ import {
   partMap,
   searchCourse,
 } from "@/data/course";
-import { homeTracks } from "@/data/course-home";
 import { pad } from "@/lib/format";
 
 const TOTAL = courseStats.lessons;
@@ -90,7 +91,7 @@ function Sidebar({
           <input
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            placeholder={pick({ zh: "搜索 454 节课…", en: "Search 454 lessons..." })}
+            placeholder={pick({ zh: `搜索 ${TOTAL} 节课…`, en: `Search ${TOTAL} lessons...` })}
             className="field !py-2 !pl-8 !pr-7 !text-[12px]"
           />
           {query && (
@@ -169,41 +170,35 @@ function Sidebar({
 
                   {open && (
                     <div className="mb-1.5 ml-[13px] border-l border-line/[0.08] pl-1.5">
-                      {part.topics.map((topic) => (
-                        <div key={topic.id} className="mb-0.5">
-                          <p className="px-2 pb-0.5 pt-1.5 text-[9px] font-medium uppercase tracking-[0.12em] text-muted/40">
-                            {pick(topic.title)}
-                          </p>
-                          {topic.lessons.map((l) => {
-                            const active = l.id === selected;
-                            const isDone = done.has(l.id);
-                            return (
-                              <button
-                                key={l.id}
-                                onClick={() => onSelect(l.id)}
-                                className={`flex w-full items-center gap-1.5 rounded-md px-2 py-[5px] text-left text-[11.5px] transition-colors ${
-                                  active
-                                    ? "bg-accent/[0.09] text-accent"
-                                    : "text-muted/85 hover:bg-line/[0.04] hover:text-ink"
-                                }`}
-                              >
-                                <span
-                                  className={`grid h-3 w-3 shrink-0 place-items-center rounded-full ${
-                                    isDone
-                                      ? "bg-accent2 text-white"
-                                      : active
-                                        ? "border border-accent/50"
-                                        : "border border-line/15"
-                                  }`}
-                                >
-                                  {isDone && <Check size={7} strokeWidth={4} />}
-                                </span>
-                                <span className="min-w-0 flex-1 truncate">{pick(l.navTitle)}</span>
-                              </button>
-                            );
-                          })}
-                        </div>
-                      ))}
+                      {part.topics[0]?.lessons.map((l) => {
+                        const active = l.id === selected;
+                        const isDone = done.has(l.id);
+                        return (
+                          <button
+                            key={l.id}
+                            onClick={() => onSelect(l.id)}
+                            className={`flex w-full items-center gap-1.5 rounded-md px-2 py-[5px] text-left text-[11.5px] transition-colors ${
+                              active
+                                ? "bg-accent/[0.09] text-accent"
+                                : "text-muted/85 hover:bg-line/[0.04] hover:text-ink"
+                            }`}
+                            title={pick(l.title)}
+                          >
+                            <span
+                              className={`grid h-3 w-3 shrink-0 place-items-center rounded-full ${
+                                isDone
+                                  ? "bg-accent2 text-white"
+                                  : active
+                                    ? "border border-accent/50"
+                                    : "border border-line/15"
+                              }`}
+                            >
+                              {isDone && <Check size={7} strokeWidth={4} />}
+                            </span>
+                            <span className="min-w-0 flex-1 truncate">{pick(l.navTitle)}</span>
+                          </button>
+                        );
+                      })}
                     </div>
                   )}
                 </li>
@@ -214,7 +209,7 @@ function Sidebar({
       </div>
 
       <div className="border-t border-line/[0.07] px-4 py-2.5 text-[9.5px] leading-relaxed text-muted/45">
-        {pick({ zh: "内容来自开源课程「AI 产品从入门到精通」", en: "From the open-source learn-ai curriculum" })}
+        {pick({ zh: "内容提炼自小北学AI知识库与 WaytoAGI", en: "Distilled from Xiaobei AI and WaytoAGI knowledge bases" })}
       </div>
     </div>
   );
@@ -231,12 +226,12 @@ function Overview({ onStart, done }: { onStart: (id: string) => void; done: Set<
         <div className="max-w-2xl">
           <p className="eyebrow">{t("learn.title")}</p>
           <h1 className="mt-3 text-balance text-[32px] leading-[1.12] sm:text-[46px]">
-            {pick({ zh: "454 节课，你不必都学。", en: "454 lessons. You don't need all of them." })}
+            {pick({ zh: `${courseStats.lessons} 节核心课，从看懂到做出来。`, en: `${courseStats.lessons} core lessons, from understanding to shipping.` })}
           </h1>
           <p className="mt-4 text-sm leading-relaxed text-muted sm:text-[15px]">
             {pick({
-              zh: "先按目标选一条路线，再沿着目录往下走。每一节都是可点击的交互课件，学完回来标记完成，进度会自动保存。",
-              en: "Pick a route by goal, then follow the catalog. Every lesson is an interactive page. Mark it complete and your progress is saved automatically.",
+              zh: "我们把小北学AI知识库与 WaytoAGI 里的内容重新梳理成 6 个阶段：先建立地图，再学会提问，然后用到工作里，最后做出自己的作品。每节课只保留要点、练习和原文入口。",
+              en: "We distilled the Xiaobei AI and WaytoAGI knowledge bases into six stages: build the map, learn to ask, apply at work, then ship your own work. Each lesson keeps only the key points, a practice and the original source.",
             })}
           </p>
         </div>
@@ -249,44 +244,35 @@ function Overview({ onStart, done }: { onStart: (id: string) => void; done: Set<
       </div>
 
       <div className="mt-8 grid gap-3 sm:grid-cols-2">
-        {homeTracks.map((tr, i) => {
-          const partIds = new Set(tr.parts.map((p) => p.id));
-          const trackLessons = allLessons.filter((l) => partIds.has(l.partId));
-          const trackDone = trackLessons.filter((l) => done.has(l.id)).length;
-          const pct = trackLessons.length ? Math.round((trackDone / trackLessons.length) * 100) : 0;
+        {courseParts.map((stage, i) => {
+          const lessons = stage.topics[0]?.lessons ?? [];
+          const stageDone = lessons.filter((l) => done.has(l.id)).length;
+          const pct = lessons.length ? Math.round((stageDone / lessons.length) * 100) : 0;
+          const firstLesson = lessons[0];
           return (
-            <div key={tr.id} className="card card-hover flex flex-col p-5">
+            <div key={stage.id} className="card card-hover flex flex-col p-5">
               <div className="flex items-start justify-between">
                 <span className="font-display text-[30px] leading-none text-accent/25">{pad(i + 1)}</span>
                 <span className="text-[10px] tabular-nums text-muted/50">
-                  {trackDone}/{trackLessons.length}
+                  {stageDone}/{lessons.length}
                 </span>
               </div>
-              <h2 className="mt-3 text-[19px]">{pick(tr.title)}</h2>
-              <p className="mt-1.5 text-[12.5px] leading-relaxed text-muted/80">{pick(tr.desc)}</p>
+              <h2 className="mt-3 text-[19px]">{pick(stage.title)}</h2>
+              <p className="mt-1.5 text-[12.5px] leading-relaxed text-muted/80">{pick(stage.desc)}</p>
+              {stage.outcome && (
+                <p className="mt-2.5 flex gap-1.5 text-[11.5px] leading-relaxed text-muted/60">
+                  <Sparkles size={11} className="mt-0.5 shrink-0 text-accent" />
+                  {pick(stage.outcome)}
+                </p>
+              )}
               <div className="mt-3 h-1 overflow-hidden rounded-full bg-line/10">
                 <div className="h-full rounded-full bg-accent/70" style={{ width: `${pct}%` }} />
               </div>
-              <div className="mt-3 flex flex-wrap gap-1.5">
-                {tr.parts.slice(0, 4).map((p) => (
-                  <span key={p.id} className="chip !px-2 !py-0.5 !text-[9.5px]">
-                    {pick(p.title)}
-                  </span>
-                ))}
-                {tr.parts.length > 4 && (
-                  <span className="chip !px-2 !py-0.5 !text-[9.5px]">
-                    +{tr.parts.length - 4}
-                  </span>
-                )}
-              </div>
               <button
-                onClick={() => {
-                  const fp = partMap.get(tr.parts[0].id)?.topics[0]?.lessons[0];
-                  if (fp) onStart(fp.id);
-                }}
+                onClick={() => firstLesson && onStart(firstLesson.id)}
                 className="mt-4 flex items-center gap-1 text-[11.5px] font-medium text-muted transition-colors hover:text-accent"
               >
-                {pick({ zh: "从这条路线开始", en: "Start this route" })}
+                {pick({ zh: "从这个阶段开始", en: "Start this stage" })}
                 <ArrowRight size={12} />
               </button>
             </div>
@@ -296,9 +282,9 @@ function Overview({ onStart, done }: { onStart: (id: string) => void; done: Set<
 
       <div className="mt-8 grid gap-3 rounded-lg border border-line/[0.08] bg-panel/40 p-5 sm:grid-cols-3">
         {[
-          { v: courseStats.lessons, l: pick({ zh: "节交互课件", en: "interactive lessons" }) },
-          { v: courseStats.parts, l: pick({ zh: "个篇章", en: "parts" }) },
-          { v: courseStats.topics, l: pick({ zh: "个主题", en: "topics" }) },
+          { v: courseStats.lessons, l: pick({ zh: "节核心课", en: "core lessons" }) },
+          { v: courseStats.parts, l: pick({ zh: "个学习阶段", en: "stages" }) },
+          { v: 6, l: pick({ zh: "个能力层级", en: "skill levels" }) },
         ].map((s) => (
           <div key={s.l} className="text-center">
             <div className="font-display text-2xl">{s.v}</div>
@@ -310,8 +296,8 @@ function Overview({ onStart, done }: { onStart: (id: string) => void; done: Set<
       <div className="mt-6 flex items-start gap-2.5 rounded-lg border border-line/[0.08] px-4 py-3 text-[11px] leading-relaxed text-muted/60">
         <Sparkles size={13} className="mt-0.5 shrink-0 text-accent" />
         {pick({
-          zh: "课程内容来自开源项目 itshen/learn-ai（洛小山《AI 产品从入门到精通》，AGPL-3.0）。本平台负责筛选、组织与学习体验，完整课件在新窗口打开。",
-          en: "Course content comes from the open-source itshen/learn-ai project by 洛小山 (AGPL-3.0). This platform curates and organizes it; full lessons open in a new tab.",
+          zh: "内容框架参考布鲁姆分类法，提炼自「小北学AI知识库」与「通往 AGI 之路」。我们不搬运原文，只保留可执行的要点、练习与来源链接，完整内容请点开原文继续阅读。",
+          en: "The framework follows Bloom's taxonomy and is distilled from the Xiaobei AI and WaytoAGI knowledge bases. Instead of copying, we keep executable key points, practices and source links; open the source for the full text.",
         })}
       </div>
     </div>
@@ -428,7 +414,7 @@ export default function LearnPage() {
                   <span className="text-muted/25">/</span>
                   <span style={{ color: part.color }}>{pick(part.num)}</span>
                   <span className="text-muted/25">/</span>
-                  <span className="truncate">{pick(topic.title)}</span>
+                  <span className="truncate">{pick(lesson.tag)}</span>
                 </div>
 
                 <div className="mt-4 flex flex-wrap items-center gap-2">
@@ -438,10 +424,12 @@ export default function LearnPage() {
                   >
                     {pick(lesson.tag)}
                   </span>
-                  <span className="chip !text-[10.5px]">
-                    <Play size={10} />
-                    {pick({ zh: "交互课件", en: "Interactive" })}
-                  </span>
+                  {lesson.duration && (
+                    <span className="chip !text-[10.5px]">
+                      <Clock size={10} />
+                      {lesson.duration}
+                    </span>
+                  )}
                   <span className="chip !text-[10.5px]">
                     <BookOpen size={10} />
                     {indexInPart}/{partLessonCount}
@@ -462,8 +450,7 @@ export default function LearnPage() {
                     rel="noreferrer"
                     className="btn btn-primary text-xs sm:text-sm"
                   >
-                    <Play size={15} />
-                    {pick({ zh: "开始这一节", en: "Start this lesson" })}
+                    {pick({ zh: "阅读原文", en: "Read the source" })}
                     <ArrowUpRight size={14} />
                   </a>
                   <button
@@ -476,37 +463,44 @@ export default function LearnPage() {
                 </div>
                 <p className="mt-2.5 flex items-center gap-1.5 text-[10.5px] text-muted/50">
                   <ExternalLink size={10} />
-                  {pick({ zh: "完整交互课件在新窗口打开，学完回来标记完成即可", en: "The interactive lesson opens in a new tab; come back to mark it complete" })}
+                  {pick({ zh: "原文", en: "Source" })} · {lesson.sourceName ? pick(lesson.sourceName) : "WaytoAGI"}
+                  {" · "}
+                  {pick({ zh: "新窗口打开，完整内容以原文为准", en: "opens in a new tab; the original is authoritative" })}
                 </p>
 
                 <div className="hairline my-8" />
 
                 <div className="grid gap-3 sm:grid-cols-2">
-                  <div className="rounded-lg border border-line/[0.08] bg-panel/35 p-4">
-                    <p className="text-[10px] font-semibold uppercase tracking-[0.16em] text-muted/50">
-                      {pick({ zh: "本节所在主题", en: "In this topic" })}
+                  <div className="rounded-lg border border-line/[0.08] bg-panel/35 p-5">
+                    <p className="flex items-center gap-1.5 text-[10px] font-semibold uppercase tracking-[0.16em] text-muted/50">
+                      <Target size={11} className="text-accent" />
+                      {pick({ zh: "这节课你会掌握", en: "What you'll take away" })}
                     </p>
-                    <p className="mt-2 text-[13.5px] font-medium">{pick(topic.title)}</p>
-                    <p className="mt-1.5 text-[12px] leading-relaxed text-muted/70">{pick(topic.desc)}</p>
-                  </div>
-                  <div className="rounded-lg border border-line/[0.08] bg-panel/35 p-4">
-                    <p className="text-[10px] font-semibold uppercase tracking-[0.16em] text-muted/50">
-                      {pick({ zh: "怎么学更有效", en: "How to learn it well" })}
-                    </p>
-                    <ul className="mt-2 space-y-1.5 text-[12px] leading-relaxed text-muted/75">
-                      <li className="flex gap-2">
-                        <span className="text-accent">1</span>
-                        {pick({ zh: "边看边操作，别只滑动页面", en: "Click along, don't just scroll" })}
-                      </li>
-                      <li className="flex gap-2">
-                        <span className="text-accent">2</span>
-                        {pick({ zh: "用自己的话复述一遍给 AI 听", en: "Explain it back in your own words" })}
-                      </li>
-                      <li className="flex gap-2">
-                        <span className="text-accent">3</span>
-                        {pick({ zh: "回到目录标记完成，保持节奏", en: "Mark complete to keep momentum" })}
-                      </li>
+                    <ul className="mt-3 space-y-2.5">
+                      {(lesson.keyPoints ?? []).map((k, i) => (
+                        <li key={i} className="flex gap-2.5 text-[12.5px] leading-relaxed text-muted/80">
+                          <span className="mono mt-0.5 shrink-0 text-[10px] text-accent">{pad(i + 1)}</span>
+                          {pick(k)}
+                        </li>
+                      ))}
                     </ul>
+                  </div>
+                  <div className="flex flex-col rounded-lg border border-line/[0.08] bg-panel/35 p-5">
+                    <p className="flex items-center gap-1.5 text-[10px] font-semibold uppercase tracking-[0.16em] text-muted/50">
+                      <Sparkles size={11} className="text-accent" />
+                      {pick({ zh: "动手练习", en: "Practice" })}
+                    </p>
+                    <p className="mt-3 text-[13px] leading-relaxed text-muted/85">
+                      {lesson.practice
+                        ? pick(lesson.practice)
+                        : pick({ zh: "把这一节的方法用在你自己的任务上。", en: "Apply this method to your own task." })}
+                    </p>
+                    <div className="mt-auto pt-5 text-[11px] leading-relaxed text-muted/45">
+                      {pick({
+                        zh: "练习做完，回到这里标记完成，进度会自动保存。",
+                        en: "When done, mark it complete here. Progress is saved automatically.",
+                      })}
+                    </div>
                   </div>
                 </div>
 
@@ -538,7 +532,17 @@ export default function LearnPage() {
                 </div>
 
                 <p className="mt-6 text-[10px] leading-relaxed text-muted/40">
-                  {pick({ zh: "课程来源：洛小山《AI 产品从入门到精通》· 开源仓库 itshen/learn-ai · AGPL-3.0。", en: "Source: 洛小山, AI: From Fundamentals to Mastery · itshen/learn-ai · AGPL-3.0." })}
+                  {pick({ zh: "内容提炼自", en: "Distilled from" })}{" "}
+                  {courseSource.sources.map((s, i) => (
+                    <span key={s.url}>
+                      {i > 0 && " / "}
+                      <a href={s.url} target="_blank" rel="noreferrer" className="underline decoration-line/20 underline-offset-4 hover:text-accent">
+                        {pick(s.name)}
+                      </a>
+                    </span>
+                  ))}
+                  {" · "}
+                  {pick({ zh: "完整内容请阅读原文。", en: "Read the source for the full text." })}
                 </p>
               </article>
             ) : (

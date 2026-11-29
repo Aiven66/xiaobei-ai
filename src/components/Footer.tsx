@@ -83,7 +83,7 @@ export function Footer() {
             © {year} {pick(site.siteName)} · {t("footer.rights")}
           </p>
           <p className="mono text-[9.5px] uppercase tracking-[0.12em] text-muted/35">
-            Curriculum source · itshen/learn-ai · AGPL-3.0
+            Curriculum · Xiaobei AI × WaytoAGI
           </p>
         </div>
       </div>

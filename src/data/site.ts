@@ -60,8 +60,8 @@ export const defaultConfig: SiteConfig = {
   announcement: {
     enabled: true,
     text: {
-      zh: "已上线：23 个篇章 · 454 节交互课程 · 18 位口碑博主",
-      en: "Live: 23 chapters, 454 interactive lessons, 18 trusted creators",
+      zh: "已上线：36 节核心课 · 6 个学习阶段 · 18 位口碑博主",
+      en: "Live: 36 core lessons, 6 stages, 18 trusted creators",
     },
   },
   newsIntervalMinutes: 180,

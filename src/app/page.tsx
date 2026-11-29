@@ -65,16 +65,16 @@ export default function HomePage() {
       n: "01",
       t: pick({ zh: "选一条路线", en: "Pick a route" }),
       d: pick({
-        zh: "按目标开始，而不是从第一页开始。四条路线覆盖看懂 AI、做产品、提审美与自测。",
-        en: "Start from your goal, not page one. Four routes cover understanding, building, taste and self-testing.",
+        zh: "按目标开始，而不是从第一页开始。三条路线覆盖打基础、用进工作、做出作品。",
+        en: "Start from your goal, not page one. Three routes cover foundations, application and building.",
       }),
     },
     {
       n: "02",
-      t: pick({ zh: "看交互课件", en: "Open a lesson" }),
+      t: pick({ zh: "读要点，再看原文", en: "Read the gist, then the source" }),
       d: pick({
-        zh: "每一节都是可点击的网页课件，不用安装任何软件，手机也能顺畅学完。",
-        en: "Every lesson is a clickable web page. No installs, and it works smoothly on mobile.",
+        zh: "每节只保留可执行的要点和练习，原文入口保留完整上下文，手机也能顺畅读完。",
+        en: "Each lesson keeps executable key points and a practice, with a source link for full context. Works on mobile.",
       }),
     },
     {
@@ -126,8 +126,8 @@ export default function HomePage() {
             <Reveal delay={130}>
               <p className="mt-7 max-w-xl text-[14px] leading-relaxed text-muted/85 sm:text-[15px]">
                 {pick({
-                  zh: "你好，这里是小北学AI。454 节交互课程、18 位口碑博主与每日热点，帮你从看懂到做出来。不堆链接，只留下真正值得学的内容。",
-                  en: "Hi, this is Xiaobei AI. 454 interactive lessons, 18 trusted creators and daily AI news help you move from understanding to shipping. No link dumps, only what is worth learning.",
+                  zh: "你好，这里是小北学AI。36 节核心课、6 个学习阶段，加上 18 位口碑博主与每日热点，帮你从看懂到做出来。内容提炼自两份飞书知识库，不堆链接。",
+                  en: "Hi, this is Xiaobei AI. 36 core lessons across six stages, plus 18 trusted creators and daily AI news help you move from understanding to shipping. Distilled from two Feishu knowledge bases, no link dumps.",
                 })}
               </p>
             </Reveal>
@@ -195,9 +195,9 @@ export default function HomePage() {
 
                   <div className="relative">
                     <div className="flex items-end gap-3">
-                      <span className="font-display text-[76px] leading-[0.8] text-[#EDEAE3]">454</span>
+                      <span className="font-display text-[76px] leading-[0.8] text-[#EDEAE3]">36</span>
                       <span className="mono mb-1 text-[8px] uppercase leading-relaxed tracking-[0.16em] text-[#EDEAE3]/45">
-                        interactive
+                        core
                         <br />
                         lessons
                       </span>
@@ -220,6 +220,12 @@ export default function HomePage() {
                     </div>
                   </div>
 
+                  <div className="mono flex items-center gap-3 text-[7.5px] uppercase tracking-[0.16em] text-[#EDEAE3]/30">
+                    <span className="text-[#EDEAE3]/50">Bloom</span>
+                    <span className="h-px flex-1 bg-[#EDEAE3]/10" />
+                    <span>6 skill levels</span>
+                  </div>
+
                   <div className="relative flex items-end justify-between">
                     <div>
                       <p className="font-display text-[20px] leading-none text-[#EDEAE3]">小北学AI</p>
@@ -228,7 +234,7 @@ export default function HomePage() {
                       </p>
                     </div>
                     <span className="mono text-[8px] uppercase tracking-[0.16em] text-[#EDEAE3]/30">
-                      23 chapters
+                      6 stages
                     </span>
                   </div>
                 </div>
@@ -237,7 +243,7 @@ export default function HomePage() {
               <div className="absolute -bottom-5 right-3 rounded-md border border-line/15 bg-panel px-3 py-2 sm:right-5">
                 <p className="mono text-[7.5px] uppercase tracking-[0.18em] text-muted/45">Currently</p>
                 <p className="mt-1 text-[11px] text-ink">
-                  {pick({ zh: "454 节 · 23 篇章", en: "454 lessons · 23 parts" })}
+                  {pick({ zh: "36 节 · 6 个阶段", en: "36 lessons · 6 stages" })}
                 </p>
               </div>
             </div>
@@ -250,9 +256,9 @@ export default function HomePage() {
       <section className="border-b border-line/[0.08]">
         <div className="container-x grid grid-cols-2 sm:grid-cols-4">
           {[
-            { v: homeStats.lessons, l: pick({ zh: "节交互课程", en: "Interactive lessons" }) },
-            { v: homeStats.parts, l: pick({ zh: "个课程篇章", en: "Chapters" }) },
-            { v: homeStats.topics, l: pick({ zh: "个学习主题", en: "Topics" }) },
+            { v: homeStats.lessons, l: pick({ zh: "节核心课程", en: "Core lessons" }) },
+            { v: homeStats.parts, l: pick({ zh: "个学习阶段", en: "Stages" }) },
+            { v: homeStats.topics, l: pick({ zh: "条学习路线", en: "Learning routes" }) },
             { v: creators.length, l: pick({ zh: "位口碑博主", en: "Trusted creators" }) },
           ].map((s, i) => (
             <div
@@ -315,10 +321,10 @@ export default function HomePage() {
               <SectionHead
                 index="02"
                 eyebrow={pick({ zh: "学习路线", en: "Routes" })}
-                title={pick({ zh: "四条路线，按目标选", en: "Four routes, pick by goal" })}
+                title={pick({ zh: "三条路线，按目标选", en: "Three routes, pick by goal" })}
                 desc={pick({
-                  zh: "23 个篇章被整理成四条路线。想看懂 AI、想做产品、想提升审美，都能找到入口。",
-                  en: "23 chapters organized into four routes. Whether you want to understand AI, build products or sharpen taste, there is an entry point.",
+                  zh: "6 个阶段被整理成三条路线：打基础、用起来、造出来。想看懂 AI、想用进工作、想做出作品，都能找到入口。",
+                  en: "Six stages organized into three routes: foundation, application and building. Whether you want to understand AI, use it at work or ship something, there is an entry point.",
                 })}
                 cta={t("home.path.cta")}
                 href="/learn"
@@ -546,7 +552,7 @@ export default function HomePage() {
 
       <div className="container-x flex flex-wrap items-center gap-x-6 gap-y-2 py-6">
         <span className="mono flex items-center gap-1.5 text-[8.5px] uppercase tracking-[0.14em] text-muted/35">
-          <Layers size={10} /> {homeStats.parts} chapters
+          <Layers size={10} /> {homeStats.parts} stages
         </span>
         <span className="mono flex items-center gap-1.5 text-[8.5px] uppercase tracking-[0.14em] text-muted/35">
           <BookOpen size={10} /> {homeStats.lessons} lessons
@@ -555,7 +561,7 @@ export default function HomePage() {
           <Users size={10} /> {creators.length} creators
         </span>
         <span className="mono ml-auto text-[8.5px] uppercase tracking-[0.14em] text-muted/30">
-          Curriculum · itshen/learn-ai · AGPL-3.0
+          Curriculum · Xiaobei AI × WaytoAGI
         </span>
       </div>
     </>

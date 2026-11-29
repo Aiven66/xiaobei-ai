@@ -44,8 +44,8 @@ export default function AboutPage() {
           <h3>{pick({ zh: "内容从哪来", en: "Where the content comes from" })}</h3>
           <p>
             {pick({
-              zh: "课程主体来自开源项目 itshen/learn-ai（洛小山《AI 产品从入门到精通》，AGPL-3.0），包含 23 个篇章、454 节交互式课件。平台负责筛选、组织、进度与学习体验，完整课件在新窗口打开。口碑博主与每日热点则来自 B 站、X（推特）、知乎及公开信息源。",
-              en: "The core curriculum comes from the open-source itshen/learn-ai project by 洛小山 (AI: From Fundamentals to Mastery, AGPL-3.0): 23 chapters, 454 interactive lessons. This platform curates, organizes and adds progress tracking; full lessons open in a new tab. Creator picks and daily news come from Bilibili, X, Zhihu and public sources.",
+              zh: "课程框架来自「小北学AI知识库」与「通往 AGI 之路（WaytoAGI）」，我们参考布鲁姆分类法重新梳理成 6 个阶段、36 节核心课。平台不直接搬运原文，而是提炼可执行的要点、练习与原文入口；口碑博主与每日热点则来自 B 站、X（推特）、知乎及公开信息源。",
+              en: "The curriculum is distilled from the Xiaobei AI and WaytoAGI knowledge bases and reorganized into six stages and 36 core lessons following Bloom's taxonomy. We do not copy the originals; we keep executable key points, practices and source links. Creator picks and daily news come from Bilibili, X, Zhihu and public sources.",
             })}
           </p>
 

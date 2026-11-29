@@ -90,7 +90,7 @@ export default function AccountPage() {
               style={{ width: `${pct}%` }}
             />
           </div>
-          <div className="mt-5 grid grid-cols-2 gap-2">
+          <div className="mt-5 grid gap-2 sm:grid-cols-3">
             {homeTracks.map((tr) => {
               const ids = new Set(tr.parts.map((p) => p.id));
               const list = allLessons.filter((l) => ids.has(l.partId));

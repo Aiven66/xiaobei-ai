@@ -96,7 +96,7 @@ export default function SearchPage() {
                     className="grid h-8 w-8 shrink-0 place-items-center rounded-lg text-[10px] font-semibold"
                     style={{ color: part?.color, background: `${part?.color}12` }}
                   >
-                    {part ? pick(part.num).slice(0, 2) : ""}
+                    {part ? part.id.replace("s", "").padStart(2, "0") : ""}
                   </span>
                   <div className="min-w-0 flex-1">
                     <h3 className="truncate text-sm font-medium tracking-tight group-hover:text-accent">
