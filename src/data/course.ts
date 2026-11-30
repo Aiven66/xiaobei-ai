@@ -1,5 +1,6 @@
 import type { LText } from "@/lib/types";
 import { lessonPlainText } from "@/data/curriculum";
+import { curatedItems, curatedTopics, platformText } from "@/data/curated";
 
 /**
  * 学习目录：基于两份飞书知识库重新梳理的 36 节核心课。
@@ -21,6 +22,14 @@ export interface CourseLesson {
   practice?: LText;
   duration?: string;
   sourceName?: LText;
+  /** 精选聚合扩展字段 */
+  author?: string;
+  platform?: string;
+  platformLabel?: LText;
+  publishedAt?: string;
+  why?: LText;
+  sourceUrl?: string;
+  tags?: LText[];
 }
 
 export interface CourseTopic {
@@ -988,34 +997,88 @@ export const courseSource = {
   ],
 };
 
-export const courseParts: CoursePart[] = stages.map((s) => {
-  const topicId = `${s.id}-core`;
-  const lessons: CourseLesson[] = s.lessons.map((l) => ({
-    ...l,
-    partId: s.id,
-    topicId,
-  }));
-  return {
-    id: s.id,
-    num: s.num,
-    title: s.title,
-    desc: s.desc,
-    color: s.color,
-    group: groupOf(s.id),
-    track: "core",
-    outcome: s.outcome,
-    topics: [
-      {
-        id: topicId,
-        title: { zh: "核心课", en: "Core lessons" },
-        desc: s.desc,
+export const courseParts: CoursePart[] = [
+  ...stages.map((s) => {
+    const topicId = `${s.id}-core`;
+    const lessons: CourseLesson[] = s.lessons.map((l) => ({
+      ...l,
+      partId: s.id,
+      topicId,
+    }));
+    return {
+      id: s.id,
+      num: s.num,
+      title: s.title,
+      desc: s.desc,
+      color: s.color,
+      group: groupOf(s.id),
+      track: "core" as const,
+      outcome: s.outcome,
+      topics: [
+        {
+          id: topicId,
+          title: { zh: "核心课", en: "Core lessons" },
+          desc: s.desc,
+          lessons,
+        },
+      ],
+      lessonCount: lessons.length,
+      topicCount: 1,
+    };
+  }),
+  {
+    id: "curated",
+    num: { zh: "精选 07", en: "Curated 07" },
+    title: {
+      zh: "精选聚合：全网只留最值得读的",
+      en: "Curated: only the best from across the web",
+    },
+    desc: {
+      zh: "从知乎、X（推特）与一线工程博客中筛出 14 篇，逐篇核对后重写为站内精读。只收一手作者、可复用、能验证的内容。",
+      en: "Fourteen pieces selected from Zhihu, X and first-party engineering blogs, verified and rewritten as in-platform deep reads. Primary sources only.",
+    },
+    color: "#B08968",
+    group: "special",
+    track: "special" as const,
+    outcome: {
+      zh: "用一张外部优质内容地图，补上原理、工程与判断力。",
+      en: "Use a map of external high-quality writing to strengthen principles, engineering and judgment.",
+    },
+    topics: curatedTopics.map((tp) => {
+      const lessons: CourseLesson[] = curatedItems
+        .filter((i) => i.topicId === tp.id)
+        .map((i) => ({
+          id: i.id,
+          file: i.sourceUrl,
+          title: i.title,
+          navTitle: i.title,
+          desc: i.summary,
+          tag: i.tags[0],
+          keyPoints: i.takeaways,
+          practice: i.practice,
+          duration: `${i.readMinutes} min`,
+          sourceName: { zh: i.platform, en: i.platform },
+          partId: "curated",
+          topicId: tp.id,
+          author: i.author,
+          platform: i.platform,
+          platformLabel: platformText(i.platform),
+          publishedAt: i.publishedAt,
+          why: i.why,
+          sourceUrl: i.sourceUrl,
+          tags: i.tags,
+        }));
+      return {
+        id: tp.id,
+        title: tp.title,
+        desc: tp.desc,
         lessons,
-      },
-    ],
-    lessonCount: lessons.length,
-    topicCount: 1,
-  };
-});
+      };
+    }),
+    lessonCount: curatedItems.length,
+    topicCount: curatedTopics.length,
+  },
+];
 
 export const allLessons: CourseLesson[] = courseParts.flatMap((p) => p.topics.flatMap((t) => t.lessons));
 export const lessonMap = new Map(allLessons.map((l) => [l.id, l]));
@@ -1046,6 +1109,12 @@ export function searchCourse(q: string, lang: "zh" | "en") {
       l.desc.zh,
       l.desc.en,
       l.tag[lang],
+      l.author ?? "",
+      l.platform ?? "",
+      l.platformLabel?.zh ?? "",
+      l.platformLabel?.en ?? "",
+      l.publishedAt ?? "",
+      ...(l.tags ?? []).flatMap((k) => [k.zh, k.en]),
       ...(l.keyPoints ?? []).flatMap((k) => [k.zh, k.en]),
       lessonPlainText(l.id),
     ]

@@ -21,12 +21,12 @@ export const dict = {
   "hero.cta.start": { zh: "开始学习", en: "Start learning" },
   "hero.cta.news": { zh: "看今日热点", en: "Today's AI news" },
   "hero.stat.lessons": { zh: "精读课程", en: "Deep reads" },
-  "hero.stat.stages": { zh: "学习阶段", en: "Stages" },
+  "hero.stat.stages": { zh: "学习板块", en: "Sections" },
   "hero.stat.creators": { zh: "口碑博主", en: "Trusted creators" },
   "hero.note": { zh: "免费 · 无需注册即可学习", en: "Free to learn, no signup required" },
 
   "home.path.eyebrow": { zh: "学习目录", en: "Learning roadmap" },
-  "home.path.title": { zh: "六个阶段，从看懂到做出来", en: "Six stages, from understanding to shipping" },
+  "home.path.title": { zh: "六个阶段，外加一个全网精选", en: "Six stages, plus a curated collection" },
   "home.path.desc": {
     zh: "每一阶段都有明确的能力目标和精选课程。建议按顺序走，也可以直接跳到你现在最需要的一节。",
     en: "Each stage has clear outcomes and curated lessons. Follow the order or jump straight to what you need.",
@@ -57,8 +57,8 @@ export const dict = {
 
   "learn.title": { zh: "AI 学习目录", en: "AI learning roadmap" },
   "learn.desc": {
-    zh: "36 节核心课，按 6 个阶段组织。从看懂 AI 到做出作品，每节都是站内可读完的完整正文，配有模板、检查清单与练习。",
-    en: "36 core lessons across six stages, from understanding AI to shipping work. Each is a full in-platform article with templates, checklists and practice.",
+    zh: "36 节核心课，按 6 个阶段组织；另设「精选聚合」，收进知乎、X 与一线工程博客的 14 篇优质内容。每节都是站内可读完的完整正文，配有模板、检查清单与练习。",
+    en: "36 core lessons across six stages, plus 14 curated pieces from Zhihu, X and first-party engineering blogs. Each is a full in-platform article with templates, checklists and practice.",
   },
   "learn.progress": { zh: "学习进度", en: "Progress" },
   "learn.completed": { zh: "已完成", en: "Completed" },

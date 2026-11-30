@@ -10,6 +10,7 @@ import { extra2 } from "./extra2";
 import { extra3 } from "./extra3";
 import { extra4 } from "./extra4";
 import { extra5 } from "./extra5";
+import { curatedItems } from "../curated";
 
 const base: Record<string, string> = {
   ...part0,
@@ -39,9 +40,17 @@ function compose(text: string, extra?: string) {
 }
 
 /** 平台内课程正文：按课时 id 索引的 Markdown 文本 */
-export const lessonContent: Record<string, string> = Object.fromEntries(
-  Object.entries(base).map(([id, text]) => [id, compose(text, extras[id])]),
-);
+export const lessonContent: Record<string, string> = {
+  ...Object.fromEntries(
+    Object.entries(base).map(([id, text]) => [id, compose(text, extras[id])]),
+  ),
+  ...Object.fromEntries(
+    curatedItems.map((i) => [
+      i.id,
+      i.content.trim().replace(/^## 为什么值得读/, "## 它解决什么问题"),
+    ]),
+  ),
+};
 
 export function getLessonContent(id: string): string | null {
   const text = lessonContent[id];

@@ -126,8 +126,8 @@ export default function HomePage() {
             <Reveal delay={130}>
               <p className="mt-7 max-w-xl text-[14px] leading-relaxed text-muted/85 sm:text-[15px]">
                 {pick({
-                  zh: "你好，这里是小北学AI。36 节可在站内读完的精读课、6 个学习阶段，加上 18 位口碑博主与每日热点，帮你从看懂到做出来。内容提炼自两份飞书知识库，不跳转、不堆链接。",
-                  en: "Hi, this is Xiaobei AI. 36 in-platform deep-reading lessons across six stages, plus 18 trusted creators and daily AI news, help you move from understanding to shipping. Distilled from two Feishu knowledge bases, with no link dumps.",
+                  zh: "你好，这里是小北学AI。36 节核心课 + 14 篇全网精选、6 个学习阶段，加上 18 位口碑博主与每日热点，帮你从看懂到做出来。内容提炼自两份飞书知识库与知乎、X、一线工程博客，不跳转、不堆链接。",
+                  en: "Hi, this is Xiaobei AI. 36 core lessons plus 14 curated deep reads across six stages, alongside 18 trusted creators and daily AI news. Distilled from two Feishu knowledge bases, Zhihu, X and first-party engineering blogs, with no link dumps.",
                 })}
               </p>
             </Reveal>
@@ -195,7 +195,7 @@ export default function HomePage() {
 
                   <div className="relative">
                     <div className="flex items-end gap-3">
-                      <span className="font-display text-[76px] leading-[0.8] text-[#EDEAE3]">36</span>
+                      <span className="font-display text-[76px] leading-[0.8] text-[#EDEAE3]">50</span>
                       <span className="mono mb-1 text-[8px] uppercase leading-relaxed tracking-[0.16em] text-[#EDEAE3]/45">
                         deep
                         <br />
@@ -243,7 +243,7 @@ export default function HomePage() {
               <div className="absolute -bottom-5 right-3 rounded-md border border-line/15 bg-panel px-3 py-2 sm:right-5">
                 <p className="mono text-[7.5px] uppercase tracking-[0.18em] text-muted/45">Currently</p>
                 <p className="mt-1 text-[11px] text-ink">
-                  {pick({ zh: "36 篇 · 6 个阶段", en: "36 reads · 6 stages" })}
+                  {pick({ zh: "50 篇 · 6 阶段 + 精选", en: "50 reads · 6 stages + curated" })}
                 </p>
               </div>
             </div>
@@ -323,8 +323,8 @@ export default function HomePage() {
                 eyebrow={pick({ zh: "学习路线", en: "Routes" })}
                 title={pick({ zh: "三条路线，按目标选", en: "Three routes, pick by goal" })}
                 desc={pick({
-                  zh: "6 个阶段被整理成三条路线：打基础、用起来、造出来。想看懂 AI、想用进工作、想做出作品，都能找到入口。",
-                  en: "Six stages organized into three routes: foundation, application and building. Whether you want to understand AI, use it at work or ship something, there is an entry point.",
+                  zh: "6 个阶段被整理成三条路线：打基础、用起来、造出来；另设「精选聚合」，收进知乎、X 与一线工程博客里最值得读的 14 篇。想看懂 AI、想用进工作、想做出作品，都能找到入口。",
+                  en: "Six stages organized into three routes: foundation, application and building. A curated section adds 14 of the best pieces from Zhihu, X and first-party engineering blogs.",
                 })}
                 cta={t("home.path.cta")}
                 href="/learn"

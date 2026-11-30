@@ -32,6 +32,7 @@ import {
   searchCourse,
 } from "@/data/course";
 import { contentStats, getLessonContent } from "@/data/curriculum";
+import { curatedStats } from "@/data/curated";
 import { LessonContent } from "@/components/LessonContent";
 import { pad } from "@/lib/format";
 
@@ -172,35 +173,44 @@ function Sidebar({
 
                   {open && (
                     <div className="mb-1.5 ml-[13px] border-l border-line/[0.08] pl-1.5">
-                      {part.topics[0]?.lessons.map((l) => {
-                        const active = l.id === selected;
-                        const isDone = done.has(l.id);
-                        return (
-                          <button
-                            key={l.id}
-                            onClick={() => onSelect(l.id)}
-                            className={`flex w-full items-center gap-1.5 rounded-md px-2 py-[5px] text-left text-[11.5px] transition-colors ${
-                              active
-                                ? "bg-accent/[0.09] text-accent"
-                                : "text-muted/85 hover:bg-line/[0.04] hover:text-ink"
-                            }`}
-                            title={pick(l.title)}
-                          >
-                            <span
-                              className={`grid h-3 w-3 shrink-0 place-items-center rounded-full ${
-                                isDone
-                                  ? "bg-accent2 text-white"
-                                  : active
-                                    ? "border border-accent/50"
-                                    : "border border-line/15"
-                              }`}
-                            >
-                              {isDone && <Check size={7} strokeWidth={4} />}
-                            </span>
-                            <span className="min-w-0 flex-1 truncate">{pick(l.navTitle)}</span>
-                          </button>
-                        );
-                      })}
+                      {part.topics.map((topic) => (
+                        <div key={topic.id} className="mb-1 last:mb-0">
+                          {part.topics.length > 1 && (
+                            <p className="px-2 pb-0.5 pt-1.5 text-[9px] uppercase tracking-[0.12em] text-muted/35">
+                              {pick(topic.title)}
+                            </p>
+                          )}
+                          {topic.lessons.map((l) => {
+                            const active = l.id === selected;
+                            const isDone = done.has(l.id);
+                            return (
+                              <button
+                                key={l.id}
+                                onClick={() => onSelect(l.id)}
+                                className={`flex w-full items-center gap-1.5 rounded-md px-2 py-[5px] text-left text-[11.5px] transition-colors ${
+                                  active
+                                    ? "bg-accent/[0.09] text-accent"
+                                    : "text-muted/85 hover:bg-line/[0.04] hover:text-ink"
+                                }`}
+                                title={pick(l.title)}
+                              >
+                                <span
+                                  className={`grid h-3 w-3 shrink-0 place-items-center rounded-full ${
+                                    isDone
+                                      ? "bg-accent2 text-white"
+                                      : active
+                                        ? "border border-accent/50"
+                                        : "border border-line/15"
+                                  }`}
+                                >
+                                  {isDone && <Check size={7} strokeWidth={4} />}
+                                </span>
+                                <span className="min-w-0 flex-1 truncate">{pick(l.navTitle)}</span>
+                              </button>
+                            );
+                          })}
+                        </div>
+                      ))}
                     </div>
                   )}
                 </li>
@@ -212,8 +222,8 @@ function Sidebar({
 
       <div className="border-t border-line/[0.07] px-4 py-2.5 text-[9.5px] leading-relaxed text-muted/45">
         {pick({
-          zh: `${contentStats.articles} 篇站内精读 · 提炼自小北学AI与 WaytoAGI`,
-          en: `${contentStats.articles} in-platform deep reads · distilled from Xiaobei AI and WaytoAGI`,
+          zh: `${contentStats.articles} 篇站内精读 · 含 ${curatedStats.count} 篇全网精选`,
+          en: `${contentStats.articles} in-platform deep reads · ${curatedStats.count} curated from across the web`,
         })}
       </div>
     </div>
@@ -224,6 +234,9 @@ function Overview({ onStart, done }: { onStart: (id: string) => void; done: Set<
   const { pick, t } = useApp();
 
   const first = allLessons[0];
+  const coreParts = courseParts.filter((p) => p.track === "core");
+  const curatedPart = partMap.get("curated");
+  const curatedFirst = curatedPart?.topics.flatMap((t) => t.lessons)[0];
 
   return (
     <div>
@@ -235,8 +248,8 @@ function Overview({ onStart, done }: { onStart: (id: string) => void; done: Set<
           </h1>
           <p className="mt-4 text-sm leading-relaxed text-muted sm:text-[15px]">
             {pick({
-              zh: `我们把小北学AI知识库与 WaytoAGI 里的内容重新梳理成 6 个阶段，并写成 ${contentStats.articles} 篇可在站内直接读完的精读正文，约 ${Math.round(contentStats.chars / 1000)} 千字。先建立地图，再学会提问，然后用到工作里，最后做出自己的作品。`,
-              en: `We distilled the Xiaobei AI and WaytoAGI knowledge bases into six stages and ${contentStats.articles} in-platform deep-reading lessons. Build the map, learn to ask, apply at work, then ship your own work.`,
+              zh: `我们把小北学AI知识库与 WaytoAGI 里的内容重新梳理成 6 个阶段、36 篇核心课，又从知乎、X 与一线工程博客里筛出 ${curatedStats.count} 篇全网精选，一并写成可在站内直接读完的精读正文，约 ${Math.round(contentStats.chars / 1000)} 千字。先建立地图，再学会提问，然后用到工作里，最后做出自己的作品。`,
+              en: `We distilled the Xiaobei AI and WaytoAGI knowledge bases into six stages and 36 core lessons, then selected ${curatedStats.count} pieces from Zhihu, X and first-party engineering blogs. Every piece is a complete in-platform deep read.`,
             })}
           </p>
         </div>
@@ -249,8 +262,8 @@ function Overview({ onStart, done }: { onStart: (id: string) => void; done: Set<
       </div>
 
       <div className="mt-8 grid gap-3 sm:grid-cols-2">
-        {courseParts.map((stage, i) => {
-          const lessons = stage.topics[0]?.lessons ?? [];
+        {coreParts.map((stage, i) => {
+          const lessons = stage.topics.flatMap((tp) => tp.lessons);
           const stageDone = lessons.filter((l) => done.has(l.id)).length;
           const pct = lessons.length ? Math.round((stageDone / lessons.length) * 100) : 0;
           const firstLesson = lessons[0];
@@ -285,10 +298,41 @@ function Overview({ onStart, done }: { onStart: (id: string) => void; done: Set<
         })}
       </div>
 
+      {curatedPart && curatedFirst && (
+        <div className="mt-3 overflow-hidden rounded-lg border border-[#B08968]/25 bg-[#B08968]/[0.06] p-5 sm:p-6">
+          <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+            <div className="max-w-2xl">
+              <p className="flex items-center gap-2 text-[10px] font-semibold uppercase tracking-[0.16em] text-[#B08968]">
+                <Sparkles size={11} />
+                {pick({ zh: "精选聚合 · 第 7 个板块", en: "Curated · the seventh section" })}
+              </p>
+              <h2 className="mt-2.5 text-[22px] sm:text-[26px]">{pick(curatedPart.title)}</h2>
+              <p className="mt-2 text-[12.5px] leading-relaxed text-muted/80">{pick(curatedPart.desc)}</p>
+              <div className="mt-3 flex flex-wrap gap-1.5">
+                {[
+                  { zh: "知乎", en: "Zhihu", n: curatedStats.zhihu },
+                  { zh: "X / 推特", en: "X", n: curatedStats.x },
+                  { zh: "工程指南", en: "Guides", n: curatedStats.guide },
+                  { zh: "深度博客", en: "Blogs", n: curatedStats.blog },
+                ].map((s) => (
+                  <span key={s.en} className="chip !text-[10px]">
+                    {pick(s)} · {s.n}
+                  </span>
+                ))}
+              </div>
+            </div>
+            <button onClick={() => onStart(curatedFirst.id)} className="btn btn-primary shrink-0 text-xs">
+              {pick({ zh: "进入精选聚合", en: "Open curated" })}
+              <ArrowRight size={14} />
+            </button>
+          </div>
+        </div>
+      )}
+
       <div className="mt-8 grid gap-3 rounded-lg border border-line/[0.08] bg-panel/40 p-5 sm:grid-cols-3">
         {[
-          { v: courseStats.lessons, l: pick({ zh: "节精读正课", en: "deep-reading lessons" }) },
-          { v: courseStats.parts, l: pick({ zh: "个学习阶段", en: "stages" }) },
+          { v: courseStats.lessons, l: pick({ zh: "篇站内精读", en: "in-platform deep reads" }) },
+          { v: `${coreParts.length} + ${curatedStats.count}`, l: pick({ zh: "核心课 + 全网精选", en: "core lessons + curated" }) },
           { v: `${Math.round(contentStats.chars / 1000)}k`, l: pick({ zh: "字站内正文", en: "characters on site" }) },
         ].map((s) => (
           <div key={s.l} className="text-center">
@@ -358,6 +402,9 @@ export default function LearnPage() {
   const { prev, next } = lesson ? neighborsOf(lesson.id) : { prev: null, next: null };
   const isDone = lesson ? done.has(lesson.id) : false;
   const content = lesson ? getLessonContent(lesson.id) : null;
+  const curatedPlatform = lesson?.platformLabel
+    ? pick(lesson.platformLabel)
+    : lesson?.platform ?? "";
   const readingMin = content
     ? Math.max(1, Math.round((content.match(/[\u4e00-\u9fa5]/g) ?? []).length / 300))
     : 0;
@@ -418,10 +465,12 @@ export default function LearnPage() {
               <article className="mx-auto max-w-4xl">
                 <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-[11px] text-muted/60">
                   <button onClick={() => setSelected(null)} className="hover:text-accent">
-                    {t("learn.title")}
+                    {lesson.partId === "curated" ? pick({ zh: "精选聚合", en: "Curated" }) : t("learn.title")}
                   </button>
                   <span className="text-muted/25">/</span>
-                  <span style={{ color: part.color }}>{pick(part.num)}</span>
+                  <span style={{ color: part.color }}>
+                    {lesson.partId === "curated" && lesson.platform ? curatedPlatform : pick(part.num)}
+                  </span>
                   <span className="text-muted/25">/</span>
                   <span className="truncate">{pick(lesson.tag)}</span>
                 </div>
@@ -433,6 +482,12 @@ export default function LearnPage() {
                   >
                     {pick(lesson.tag)}
                   </span>
+                  {lesson.partId === "curated" && lesson.author && (
+                    <span className="chip !text-[10.5px]">{lesson.author}</span>
+                  )}
+                  {lesson.partId === "curated" && lesson.publishedAt && (
+                    <span className="chip !text-[10.5px]">{lesson.publishedAt}</span>
+                  )}
                   {(content || lesson.duration) && (
                     <span className="chip !text-[10.5px]">
                       <Clock size={10} />
@@ -472,16 +527,33 @@ export default function LearnPage() {
                     rel="noreferrer"
                     className="btn btn-ghost text-xs sm:text-sm"
                   >
-                    {pick({ zh: "延伸阅读：原始出处", en: "Further reading: source" })}
+                    {lesson.partId === "curated"
+                      ? pick({ zh: `查看原文 · ${curatedPlatform}`, en: `View source · ${curatedPlatform}` })
+                      : pick({ zh: "延伸阅读：原始出处", en: "Further reading: source" })}
                     <ArrowUpRight size={14} />
                   </a>
                 </div>
                 <p className="mt-2.5 flex items-center gap-1.5 text-[10.5px] text-muted/50">
                   <ExternalLink size={10} />
-                  {pick({ zh: "平台精编", en: "Edited in-platform" })} · {lesson.sourceName ? pick(lesson.sourceName) : "WaytoAGI"}
+                  {lesson.partId === "curated"
+                    ? pick({
+                        zh: `站内精编 · 基于 ${lesson.author ?? curatedPlatform} 的公开内容提炼`,
+                        en: `Edited in-platform · distilled from ${lesson.author ?? curatedPlatform}'s public work`,
+                      })
+                    : `${pick({ zh: "平台精编", en: "Edited in-platform" })} · ${lesson.sourceName ? pick(lesson.sourceName) : "WaytoAGI"}`}
                   {" · "}
                   {pick({ zh: "原文仅供核对与延伸阅读", en: "source is for verification and further reading" })}
                 </p>
+
+                {lesson.why && (
+                  <div className="mt-8 rounded-lg border border-[#B08968]/25 bg-[#B08968]/[0.06] p-5">
+                    <p className="flex items-center gap-1.5 text-[10px] font-semibold uppercase tracking-[0.16em] text-[#B08968]">
+                      <Sparkles size={11} />
+                      {pick({ zh: "为什么值得读", en: "Why this is worth reading" })}
+                    </p>
+                    <p className="mt-3 text-[13px] leading-relaxed text-muted/85">{pick(lesson.why)}</p>
+                  </div>
+                )}
 
                 <div className="hairline my-8" />
 
@@ -560,19 +632,38 @@ export default function LearnPage() {
                   )}
                 </div>
 
-                <p className="mt-6 text-[10px] leading-relaxed text-muted/40">
-                  {pick({ zh: "本课由平台精编自", en: "Edited in-platform from" })}{" "}
-                  {courseSource.sources.map((s, i) => (
-                    <span key={s.url}>
-                      {i > 0 && " / "}
-                      <a href={s.url} target="_blank" rel="noreferrer" className="underline decoration-line/20 underline-offset-4 hover:text-accent">
-                        {pick(s.name)}
-                      </a>
-                    </span>
-                  ))}
-                  {" · "}
-                  {pick({ zh: "原始出处见上方，供核对与延伸阅读。", en: "Original sources are linked above for verification." })}
-                </p>
+                {lesson.partId === "curated" ? (
+                  <p className="mt-6 text-[10px] leading-relaxed text-muted/40">
+                    {pick({
+                      zh: `本文为站内精读，基于 ${lesson.author ?? curatedPlatform} 的公开内容提炼，不代表原作者全文观点。`,
+                      en: `This is an in-platform deep read distilled from ${lesson.author ?? curatedPlatform}'s public work; it is not the full original.`,
+                    })}{" "}
+                    <a
+                      href={lesson.sourceUrl ?? lesson.file}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="underline decoration-line/20 underline-offset-4 hover:text-accent"
+                    >
+                      {pick({ zh: "查看原文", en: "View original" })}
+                    </a>
+                    {" · "}
+                    {pick({ zh: "原文仅供核对与延伸阅读。", en: "Original is for verification and further reading." })}
+                  </p>
+                ) : (
+                  <p className="mt-6 text-[10px] leading-relaxed text-muted/40">
+                    {pick({ zh: "本课由平台精编自", en: "Edited in-platform from" })}{" "}
+                    {courseSource.sources.map((s, i) => (
+                      <span key={s.url}>
+                        {i > 0 && " / "}
+                        <a href={s.url} target="_blank" rel="noreferrer" className="underline decoration-line/20 underline-offset-4 hover:text-accent">
+                          {pick(s.name)}
+                        </a>
+                      </span>
+                    ))}
+                    {" · "}
+                    {pick({ zh: "原始出处见上方，供核对与延伸阅读。", en: "Original sources are linked above for verification." })}
+                  </p>
+                )}
               </article>
             ) : (
               <Overview onStart={startTrack} done={done} />

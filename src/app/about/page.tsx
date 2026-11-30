@@ -44,8 +44,8 @@ export default function AboutPage() {
           <h3>{pick({ zh: "内容从哪来", en: "Where the content comes from" })}</h3>
           <p>
             {pick({
-              zh: "课程框架来自「小北学AI知识库」与「通往 AGI 之路（WaytoAGI）」，我们参考布鲁姆分类法重新梳理成 6 个阶段、36 篇站内精读。每篇都经过重写与结构化，包含方法、模板、检查清单和练习，打开即可读完；原始出处只放在文末，供核对与延伸。口碑博主与每日热点则来自 B 站、X（推特）、知乎及公开信息源。",
-              en: "The curriculum is distilled from the Xiaobei AI and WaytoAGI knowledge bases and reorganized into six stages and 36 in-platform deep reads following Bloom's taxonomy. Each article is rewritten and structured with methods, templates, checklists and practice; original sources sit at the end for verification and further reading. Creator picks and daily news come from Bilibili, X, Zhihu and public sources.",
+              zh: "课程框架来自「小北学AI知识库」与「通往 AGI 之路（WaytoAGI）」，我们参考布鲁姆分类法重新梳理成 6 个阶段、36 篇核心课；另从知乎、X（推特）与一线工程博客中筛出 14 篇全网精选，逐篇核对后重写为站内精读。每篇都经过重写与结构化，包含方法、模板、检查清单和练习，打开即可读完；原始出处只放在文末，供核对与延伸。口碑博主与每日热点则来自 B 站、X（推特）、知乎及公开信息源。",
+              en: "The curriculum is distilled from the Xiaobei AI and WaytoAGI knowledge bases into six stages and 36 core lessons; a further 14 pieces are selected from Zhihu, X and first-party engineering blogs, verified and rewritten in-platform. Each article is structured with methods, templates, checklists and practice; original sources sit at the end for verification and further reading. Creator picks and daily news come from Bilibili, X, Zhihu and public sources.",
             })}
           </p>
 
