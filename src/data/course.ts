@@ -1,10 +1,11 @@
 import type { LText } from "@/lib/types";
+import { lessonPlainText } from "@/data/curriculum";
 
 /**
  * 学习目录：基于两份飞书知识库重新梳理的 36 节核心课。
  * - 小北学AI知识库：https://ohokhul7ah.feishu.cn/wiki/ArHWw6T5Ni6mblkiTfNcOOB6njf
  * - 通往 AGI 之路：https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e
- * 平台只保留经过提炼的要点、练习与原文入口，不直接搬运原文。
+ * 每节课另有站内精读正文（src/data/curriculum），原文链接仅作核对与延伸阅读。
  */
 export interface CourseLesson {
   id: string;
@@ -1046,6 +1047,7 @@ export function searchCourse(q: string, lang: "zh" | "en") {
       l.desc.en,
       l.tag[lang],
       ...(l.keyPoints ?? []).flatMap((k) => [k.zh, k.en]),
+      lessonPlainText(l.id),
     ]
       .join(" ")
       .toLowerCase();

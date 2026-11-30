@@ -1,6 +1,7 @@
 import type { LText } from "@/lib/types";
 
 export const dict = {
+  "nav.home": { zh: "首页", en: "Home" },
   "nav.learn": { zh: "学习目录", en: "Roadmap" },
   "nav.creators": { zh: "口碑榜单", en: "Creators" },
   "nav.news": { zh: "每日热点", en: "Daily AI" },
@@ -19,7 +20,7 @@ export const dict = {
   },
   "hero.cta.start": { zh: "开始学习", en: "Start learning" },
   "hero.cta.news": { zh: "看今日热点", en: "Today's AI news" },
-  "hero.stat.lessons": { zh: "核心课程", en: "Core lessons" },
+  "hero.stat.lessons": { zh: "精读课程", en: "Deep reads" },
   "hero.stat.stages": { zh: "学习阶段", en: "Stages" },
   "hero.stat.creators": { zh: "口碑博主", en: "Trusted creators" },
   "hero.note": { zh: "免费 · 无需注册即可学习", en: "Free to learn, no signup required" },
@@ -56,8 +57,8 @@ export const dict = {
 
   "learn.title": { zh: "AI 学习目录", en: "AI learning roadmap" },
   "learn.desc": {
-    zh: "36 节核心课，按 6 个阶段组织。从看懂 AI 到做出作品，每节只保留要点、练习与原文入口。",
-    en: "36 core lessons across six stages, from understanding AI to shipping work. Each lesson keeps only key points, a practice and the source.",
+    zh: "36 节核心课，按 6 个阶段组织。从看懂 AI 到做出作品，每节都是站内可读完的完整正文，配有模板、检查清单与练习。",
+    en: "36 core lessons across six stages, from understanding AI to shipping work. Each is a full in-platform article with templates, checklists and practice.",
   },
   "learn.progress": { zh: "学习进度", en: "Progress" },
   "learn.completed": { zh: "已完成", en: "Completed" },

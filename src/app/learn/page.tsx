@@ -31,6 +31,8 @@ import {
   partMap,
   searchCourse,
 } from "@/data/course";
+import { contentStats, getLessonContent } from "@/data/curriculum";
+import { LessonContent } from "@/components/LessonContent";
 import { pad } from "@/lib/format";
 
 const TOTAL = courseStats.lessons;
@@ -209,7 +211,10 @@ function Sidebar({
       </div>
 
       <div className="border-t border-line/[0.07] px-4 py-2.5 text-[9.5px] leading-relaxed text-muted/45">
-        {pick({ zh: "内容提炼自小北学AI知识库与 WaytoAGI", en: "Distilled from Xiaobei AI and WaytoAGI knowledge bases" })}
+        {pick({
+          zh: `${contentStats.articles} 篇站内精读 · 提炼自小北学AI与 WaytoAGI`,
+          en: `${contentStats.articles} in-platform deep reads · distilled from Xiaobei AI and WaytoAGI`,
+        })}
       </div>
     </div>
   );
@@ -226,12 +231,12 @@ function Overview({ onStart, done }: { onStart: (id: string) => void; done: Set<
         <div className="max-w-2xl">
           <p className="eyebrow">{t("learn.title")}</p>
           <h1 className="mt-3 text-balance text-[32px] leading-[1.12] sm:text-[46px]">
-            {pick({ zh: `${courseStats.lessons} 节核心课，从看懂到做出来。`, en: `${courseStats.lessons} core lessons, from understanding to shipping.` })}
+            {pick({ zh: `${courseStats.lessons} 篇精读，从看懂到做出来。`, en: `${courseStats.lessons} deep reads, from understanding to shipping.` })}
           </h1>
           <p className="mt-4 text-sm leading-relaxed text-muted sm:text-[15px]">
             {pick({
-              zh: "我们把小北学AI知识库与 WaytoAGI 里的内容重新梳理成 6 个阶段：先建立地图，再学会提问，然后用到工作里，最后做出自己的作品。每节课只保留要点、练习和原文入口。",
-              en: "We distilled the Xiaobei AI and WaytoAGI knowledge bases into six stages: build the map, learn to ask, apply at work, then ship your own work. Each lesson keeps only the key points, a practice and the original source.",
+              zh: `我们把小北学AI知识库与 WaytoAGI 里的内容重新梳理成 6 个阶段，并写成 ${contentStats.articles} 篇可在站内直接读完的精读正文，约 ${Math.round(contentStats.chars / 1000)} 千字。先建立地图，再学会提问，然后用到工作里，最后做出自己的作品。`,
+              en: `We distilled the Xiaobei AI and WaytoAGI knowledge bases into six stages and ${contentStats.articles} in-platform deep-reading lessons. Build the map, learn to ask, apply at work, then ship your own work.`,
             })}
           </p>
         </div>
@@ -282,9 +287,9 @@ function Overview({ onStart, done }: { onStart: (id: string) => void; done: Set<
 
       <div className="mt-8 grid gap-3 rounded-lg border border-line/[0.08] bg-panel/40 p-5 sm:grid-cols-3">
         {[
-          { v: courseStats.lessons, l: pick({ zh: "节核心课", en: "core lessons" }) },
+          { v: courseStats.lessons, l: pick({ zh: "节精读正课", en: "deep-reading lessons" }) },
           { v: courseStats.parts, l: pick({ zh: "个学习阶段", en: "stages" }) },
-          { v: 6, l: pick({ zh: "个能力层级", en: "skill levels" }) },
+          { v: `${Math.round(contentStats.chars / 1000)}k`, l: pick({ zh: "字站内正文", en: "characters on site" }) },
         ].map((s) => (
           <div key={s.l} className="text-center">
             <div className="font-display text-2xl">{s.v}</div>
@@ -296,8 +301,8 @@ function Overview({ onStart, done }: { onStart: (id: string) => void; done: Set<
       <div className="mt-6 flex items-start gap-2.5 rounded-lg border border-line/[0.08] px-4 py-3 text-[11px] leading-relaxed text-muted/60">
         <Sparkles size={13} className="mt-0.5 shrink-0 text-accent" />
         {pick({
-          zh: "内容框架参考布鲁姆分类法，提炼自「小北学AI知识库」与「通往 AGI 之路」。我们不搬运原文，只保留可执行的要点、练习与来源链接，完整内容请点开原文继续阅读。",
-          en: "The framework follows Bloom's taxonomy and is distilled from the Xiaobei AI and WaytoAGI knowledge bases. Instead of copying, we keep executable key points, practices and source links; open the source for the full text.",
+          zh: "内容框架参考布鲁姆分类法，提炼并重写自「小北学AI知识库」与「通往 AGI 之路」。每节都是可在本站读完的完整正文，包含方法、模板、检查清单与练习；文末保留原始出处，方便延伸阅读。",
+          en: "The framework follows Bloom's taxonomy and is rewritten from the Xiaobei AI and WaytoAGI knowledge bases. Every lesson is a complete in-platform article with methods, templates, checklists and practice; sources are linked at the end for further reading.",
         })}
       </div>
     </div>
@@ -305,10 +310,10 @@ function Overview({ onStart, done }: { onStart: (id: string) => void; done: Set<
 }
 
 export default function LearnPage() {
-  const { pick, t, site } = useApp();
+  const { pick, t, site, lang } = useApp();
   const { done, toggle } = useProgress();
   const [selected, setSelected] = useState<string | null>(null);
-  const [openParts, setOpenParts] = useState<Set<string>>(new Set(["p-start"]));
+  const [openParts, setOpenParts] = useState<Set<string>>(new Set(["s0"]));
   const [query, setQuery] = useState("");
   const [mobileOpen, setMobileOpen] = useState(false);
   const [ready, setReady] = useState(false);
@@ -352,6 +357,10 @@ export default function LearnPage() {
   const topic = part && lesson ? part.topics.find((tp) => tp.id === lesson.topicId) ?? null : null;
   const { prev, next } = lesson ? neighborsOf(lesson.id) : { prev: null, next: null };
   const isDone = lesson ? done.has(lesson.id) : false;
+  const content = lesson ? getLessonContent(lesson.id) : null;
+  const readingMin = content
+    ? Math.max(1, Math.round((content.match(/[\u4e00-\u9fa5]/g) ?? []).length / 300))
+    : 0;
   const indexInPart = lesson && part
     ? part.topics.flatMap((tp) => tp.lessons).findIndex((l) => l.id === lesson.id) + 1
     : 0;
@@ -424,10 +433,16 @@ export default function LearnPage() {
                   >
                     {pick(lesson.tag)}
                   </span>
-                  {lesson.duration && (
+                  {(content || lesson.duration) && (
                     <span className="chip !text-[10.5px]">
                       <Clock size={10} />
-                      {lesson.duration}
+                      {content ? pick({ zh: `${readingMin} 分钟精读`, en: `${readingMin} min read` }) : lesson.duration}
+                    </span>
+                  )}
+                  {content && (
+                    <span className="chip !text-[10.5px]">
+                      <BookOpen size={10} />
+                      {pick({ zh: "站内全文", en: "Full text" })}
                     </span>
                   )}
                   <span className="chip !text-[10.5px]">
@@ -444,33 +459,47 @@ export default function LearnPage() {
                 </p>
 
                 <div className="mt-7 flex flex-col gap-2.5 sm:flex-row">
-                  <a
-                    href={lessonUrl(lesson.file)}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="btn btn-primary text-xs sm:text-sm"
-                  >
-                    {pick({ zh: "阅读原文", en: "Read the source" })}
-                    <ArrowUpRight size={14} />
-                  </a>
                   <button
                     onClick={() => void toggle(lesson.id)}
-                    className={`btn text-xs sm:text-sm ${isDone ? "btn-ghost !text-accent2" : "btn-ghost"}`}
+                    className={`btn text-xs sm:text-sm ${isDone ? "btn-ghost !text-accent2" : "btn-primary"}`}
                   >
                     <Check size={15} strokeWidth={3} />
                     {isDone ? t("learn.markUndone") : t("learn.markDone")}
                   </button>
+                  <a
+                    href={lessonUrl(lesson.file)}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="btn btn-ghost text-xs sm:text-sm"
+                  >
+                    {pick({ zh: "延伸阅读：原始出处", en: "Further reading: source" })}
+                    <ArrowUpRight size={14} />
+                  </a>
                 </div>
                 <p className="mt-2.5 flex items-center gap-1.5 text-[10.5px] text-muted/50">
                   <ExternalLink size={10} />
-                  {pick({ zh: "原文", en: "Source" })} · {lesson.sourceName ? pick(lesson.sourceName) : "WaytoAGI"}
+                  {pick({ zh: "平台精编", en: "Edited in-platform" })} · {lesson.sourceName ? pick(lesson.sourceName) : "WaytoAGI"}
                   {" · "}
-                  {pick({ zh: "新窗口打开，完整内容以原文为准", en: "opens in a new tab; the original is authoritative" })}
+                  {pick({ zh: "原文仅供核对与延伸阅读", en: "source is for verification and further reading" })}
                 </p>
 
                 <div className="hairline my-8" />
 
-                <div className="grid gap-3 sm:grid-cols-2">
+                {content ? (
+                  <div>
+                    {lang === "en" && (
+                      <p className="mb-8 rounded-lg border border-line/[0.09] bg-panel/40 px-4 py-3 text-[11.5px] leading-relaxed text-muted/60">
+                        The deep-reading text is written in Chinese. Bilingual key takeaways and the practice are below.
+                      </p>
+                    )}
+                    <LessonContent
+                      content={content}
+                      tocLabel={pick({ zh: "本课目录", en: "Contents" })}
+                    />
+                  </div>
+                ) : null}
+
+                <div className="mt-10 grid gap-3 sm:grid-cols-2">
                   <div className="rounded-lg border border-line/[0.08] bg-panel/35 p-5">
                     <p className="flex items-center gap-1.5 text-[10px] font-semibold uppercase tracking-[0.16em] text-muted/50">
                       <Target size={11} className="text-accent" />
@@ -532,7 +561,7 @@ export default function LearnPage() {
                 </div>
 
                 <p className="mt-6 text-[10px] leading-relaxed text-muted/40">
-                  {pick({ zh: "内容提炼自", en: "Distilled from" })}{" "}
+                  {pick({ zh: "本课由平台精编自", en: "Edited in-platform from" })}{" "}
                   {courseSource.sources.map((s, i) => (
                     <span key={s.url}>
                       {i > 0 && " / "}
@@ -542,7 +571,7 @@ export default function LearnPage() {
                     </span>
                   ))}
                   {" · "}
-                  {pick({ zh: "完整内容请阅读原文。", en: "Read the source for the full text." })}
+                  {pick({ zh: "原始出处见上方，供核对与延伸阅读。", en: "Original sources are linked above for verification." })}
                 </p>
               </article>
             ) : (

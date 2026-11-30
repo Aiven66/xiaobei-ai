@@ -71,10 +71,10 @@ export default function HomePage() {
     },
     {
       n: "02",
-      t: pick({ zh: "读要点，再看原文", en: "Read the gist, then the source" }),
+      t: pick({ zh: "站内精读，不用跳转", en: "Read in-platform, no redirects" }),
       d: pick({
-        zh: "每节只保留可执行的要点和练习，原文入口保留完整上下文，手机也能顺畅读完。",
-        en: "Each lesson keeps executable key points and a practice, with a source link for full context. Works on mobile.",
+        zh: "每节都是完整正文：方法、模板、检查清单与练习，在站内一次读完，原始出处只作延伸。",
+        en: "Every lesson is a full article with methods, templates, checklists and practice, readable on site; sources are for further reading.",
       }),
     },
     {
@@ -126,8 +126,8 @@ export default function HomePage() {
             <Reveal delay={130}>
               <p className="mt-7 max-w-xl text-[14px] leading-relaxed text-muted/85 sm:text-[15px]">
                 {pick({
-                  zh: "你好，这里是小北学AI。36 节核心课、6 个学习阶段，加上 18 位口碑博主与每日热点，帮你从看懂到做出来。内容提炼自两份飞书知识库，不堆链接。",
-                  en: "Hi, this is Xiaobei AI. 36 core lessons across six stages, plus 18 trusted creators and daily AI news help you move from understanding to shipping. Distilled from two Feishu knowledge bases, no link dumps.",
+                  zh: "你好，这里是小北学AI。36 节可在站内读完的精读课、6 个学习阶段，加上 18 位口碑博主与每日热点，帮你从看懂到做出来。内容提炼自两份飞书知识库，不跳转、不堆链接。",
+                  en: "Hi, this is Xiaobei AI. 36 in-platform deep-reading lessons across six stages, plus 18 trusted creators and daily AI news, help you move from understanding to shipping. Distilled from two Feishu knowledge bases, with no link dumps.",
                 })}
               </p>
             </Reveal>
@@ -197,9 +197,9 @@ export default function HomePage() {
                     <div className="flex items-end gap-3">
                       <span className="font-display text-[76px] leading-[0.8] text-[#EDEAE3]">36</span>
                       <span className="mono mb-1 text-[8px] uppercase leading-relaxed tracking-[0.16em] text-[#EDEAE3]/45">
-                        core
+                        deep
                         <br />
-                        lessons
+                        reads
                       </span>
                     </div>
                     <div className="mt-6 space-y-0">
@@ -243,7 +243,7 @@ export default function HomePage() {
               <div className="absolute -bottom-5 right-3 rounded-md border border-line/15 bg-panel px-3 py-2 sm:right-5">
                 <p className="mono text-[7.5px] uppercase tracking-[0.18em] text-muted/45">Currently</p>
                 <p className="mt-1 text-[11px] text-ink">
-                  {pick({ zh: "36 节 · 6 个阶段", en: "36 lessons · 6 stages" })}
+                  {pick({ zh: "36 篇 · 6 个阶段", en: "36 reads · 6 stages" })}
                 </p>
               </div>
             </div>
@@ -256,7 +256,7 @@ export default function HomePage() {
       <section className="border-b border-line/[0.08]">
         <div className="container-x grid grid-cols-2 sm:grid-cols-4">
           {[
-            { v: homeStats.lessons, l: pick({ zh: "节核心课程", en: "Core lessons" }) },
+            { v: homeStats.lessons, l: pick({ zh: "篇站内精读", en: "Deep reads" }) },
             { v: homeStats.parts, l: pick({ zh: "个学习阶段", en: "Stages" }) },
             { v: homeStats.topics, l: pick({ zh: "条学习路线", en: "Learning routes" }) },
             { v: creators.length, l: pick({ zh: "位口碑博主", en: "Trusted creators" }) },

@@ -156,8 +156,8 @@ export default function SearchPage() {
         <div className="mx-auto mt-16 max-w-xl rounded-lg border border-line/[0.08] bg-panel/35 px-6 py-10 text-center">
           <p className="text-xs leading-relaxed text-muted/60">
             {pick({
-              zh: "搜索覆盖全部课程标题、摘要、标签与口碑博主信息。",
-              en: "Search covers every lesson title, summary, tag and creator profile.",
+              zh: "搜索覆盖全部课程标题、摘要、知识点与站内正文。",
+              en: "Search covers every lesson title, summary, key points and in-platform article.",
             })}
           </p>
         </div>

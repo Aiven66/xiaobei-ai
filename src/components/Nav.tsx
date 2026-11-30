@@ -24,6 +24,7 @@ export function Nav() {
   }, [open]);
 
   const links = [
+    { href: "/", label: t("nav.home") },
     { href: "/learn", label: t("nav.learn") },
     { href: "/creators", label: t("nav.creators") },
     { href: "/news", label: t("nav.news") },
@@ -170,7 +171,7 @@ export function Nav() {
                 </Link>
               ))}
               <Link href="/search" className="flex items-center gap-3 border-b border-line/[0.08] py-4 text-[15px] text-muted">
-                <span className="mono text-[10px] text-accent">04</span>
+                <span className="mono text-[10px] text-accent">05</span>
                 {t("nav.search")}
                 <Search size={14} className="ml-auto text-muted/30" />
               </Link>
