@@ -248,8 +248,8 @@ function Overview({ onStart, done }: { onStart: (id: string) => void; done: Set<
           </h1>
           <p className="mt-4 text-sm leading-relaxed text-muted sm:text-[15px]">
             {pick({
-              zh: `我们把小北学AI知识库与 WaytoAGI 里的内容重新梳理成 6 个阶段、36 篇核心课，又从知乎、X 与一线工程博客里筛出 ${curatedStats.count} 篇全网精选，一并写成可在站内直接读完的精读正文，约 ${Math.round(contentStats.chars / 1000)} 千字。先建立地图，再学会提问，然后用到工作里，最后做出自己的作品。`,
-              en: `We distilled the Xiaobei AI and WaytoAGI knowledge bases into six stages and 36 core lessons, then selected ${curatedStats.count} pieces from Zhihu, X and first-party engineering blogs. Every piece is a complete in-platform deep read.`,
+              zh: `我们把小北学AI知识库与 WaytoAGI 里的内容重新梳理成 7 个阶段、48 篇核心课，又从知乎、X 与一线工程博客里筛出 ${curatedStats.count} 篇全网精选，一并写成可在站内直接读完的精读正文，约 ${Math.round(contentStats.chars / 1000)} 千字。先建立地图，再学会提问，然后用到工作里，最后做出自己的作品。`,
+              en: `We distilled the Xiaobei AI and WaytoAGI knowledge bases into seven stages and 48 core lessons, then selected ${curatedStats.count} pieces from Zhihu, X and first-party engineering blogs. Every piece is a complete in-platform deep read.`,
             })}
           </p>
         </div>
@@ -304,7 +304,7 @@ function Overview({ onStart, done }: { onStart: (id: string) => void; done: Set<
             <div className="max-w-2xl">
               <p className="flex items-center gap-2 text-[10px] font-semibold uppercase tracking-[0.16em] text-[#B08968]">
                 <Sparkles size={11} />
-                {pick({ zh: "精选聚合 · 第 7 个板块", en: "Curated · the seventh section" })}
+                {pick({ zh: "精选聚合 · 独立板块", en: "Curated · a separate section" })}
               </p>
               <h2 className="mt-2.5 text-[22px] sm:text-[26px]">{pick(curatedPart.title)}</h2>
               <p className="mt-2 text-[12.5px] leading-relaxed text-muted/80">{pick(curatedPart.desc)}</p>

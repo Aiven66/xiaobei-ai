@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { ArrowUpRight, Award, BadgeCheck, Users } from "lucide-react";
+import { ArrowUpRight, Award, BadgeCheck } from "lucide-react";
 import { useApp } from "@/components/Providers";
 import { Reveal } from "@/components/Reveal";
 import { creators, platformMeta } from "@/data/creators";
@@ -22,8 +22,13 @@ export default function CreatorsPage() {
   ];
 
   const list = creators
-    .map((c, i) => ({ ...c, rank: i + 1 }))
-    .filter((c) => filter === "all" || c.platform === filter);
+    .slice()
+    .sort((a, b) => b.score - a.score)
+    .filter((c) => filter === "all" || c.platform === filter)
+    .map((c, i) => ({ ...c, rank: i + 1 }));
+
+  const rankColor = (rank: number) =>
+    rank === 1 ? "#D9A441" : rank === 2 ? "#B8C0CC" : rank === 3 ? "#C08552" : undefined;
 
   return (
     <>
@@ -55,6 +60,9 @@ export default function CreatorsPage() {
                   }`}
                 >
                   {f.label}
+                  <span className="ml-1.5 text-[10px] tabular-nums text-muted/45">
+                    {f.key === "all" ? creators.length : creators.filter((c) => c.platform === f.key).length}
+                  </span>
                 </button>
               ))}
               <span className="ml-auto hidden text-[11px] text-muted/50 sm:block">
@@ -67,75 +75,83 @@ export default function CreatorsPage() {
         </div>
       </section>
 
-      <div className="container-x py-12 sm:py-16">
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      <div className="container-x py-10 sm:py-14">
+        <div className="hidden grid-cols-[56px_1fr_120px_90px_24px] items-center gap-4 border-b border-line/[0.08] px-5 pb-2.5 text-[10px] font-semibold uppercase tracking-[0.14em] text-muted/40 sm:grid">
+          <span>{pick({ zh: "排名", en: "Rank" })}</span>
+          <span>{pick({ zh: "创作者 / 内容方向", en: "Creator / Focus" })}</span>
+          <span>{pick({ zh: "平台", en: "Platform" })}</span>
+          <span className="text-right">{pick({ zh: "综合评分", en: "Score" })}</span>
+          <span />
+        </div>
+
+        <div className="divide-y divide-line/[0.07]">
           {list.map((c, i) => {
             const pmeta = platformMeta[c.platform];
+            const color = rankColor(c.rank);
             return (
-              <Reveal key={c.id} delay={Math.min(i, 6) * 50}>
+              <Reveal key={c.id} delay={Math.min(i, 10) * 30}>
                 <a
                   href={c.url}
                   target="_blank"
                   rel="noreferrer"
-                  className="card card-hover group relative flex h-full flex-col overflow-hidden p-5"
+                  className={`group grid grid-cols-[42px_1fr_20px] items-start gap-3 px-1 py-4 transition-colors hover:bg-line/[0.025] sm:grid-cols-[56px_1fr_120px_90px_24px] sm:items-center sm:gap-4 sm:px-5 ${
+                    c.rank <= 3 ? "bg-gradient-to-r from-accent/[0.035] to-transparent" : ""
+                  }`}
                 >
-                  {c.tier === "S" && (
-                    <div
-                      className="pointer-events-none absolute -right-8 -top-8 h-24 w-24 rounded-full opacity-25 blur-2xl"
-                      style={{ background: c.color }}
-                    />
-                  )}
-                  <div className="relative flex items-start gap-3">
+                  <div className="flex items-center justify-center pt-0.5 sm:pt-0">
                     <span
-                      className="grid h-11 w-11 shrink-0 place-items-center rounded-2xl text-sm font-bold tabular-nums"
-                      style={{ background: `${c.color}16`, color: c.color }}
+                      className="font-display text-[24px] leading-none tabular-nums sm:text-[28px]"
+                      style={{ color: color ?? "rgba(237,234,227,0.32)" }}
                     >
                       {pad(c.rank)}
                     </span>
-                    <div className="min-w-0 flex-1">
-                      <div className="flex items-center gap-1.5">
-                        <h2 className="truncate text-[15.5px] font-semibold tracking-tight">{c.name}</h2>
-                        {c.tier === "S" && <BadgeCheck size={14} style={{ color: c.color }} />}
-                      </div>
-                      <p className="mt-0.5 truncate text-[11px] text-muted/70">{c.handle}</p>
+                  </div>
+
+                  <div className="min-w-0">
+                    <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
+                      <span
+                        className="grid h-7 w-7 shrink-0 place-items-center rounded-full text-[11px] font-semibold"
+                        style={{ background: `${c.color}16`, color: c.color }}
+                      >
+                        {c.name.slice(0, 1)}
+                      </span>
+                      <h2 className="truncate text-[15px] font-semibold tracking-tight">{c.name}</h2>
+                      {c.tier === "S" && <BadgeCheck size={13} style={{ color: c.color }} />}
+                      <span className="text-[10.5px] text-muted/45">{c.handle}</span>
+                      <span className="ml-auto text-[11px] font-semibold tabular-nums text-muted/60 sm:hidden">
+                        {c.score.toFixed(1)}
+                      </span>
                     </div>
-                    <span
-                      className="shrink-0 rounded-full px-2 py-0.5 text-[10px] font-bold"
-                      style={{ background: `${c.color}16`, color: c.color }}
-                    >
-                      {c.tier}
-                    </span>
-                  </div>
-
-                  <div className="relative mt-3 flex flex-wrap items-center gap-2 text-[11px] text-muted/70">
-                    <span className="inline-flex items-center gap-1.5">
-                      <span className="inline-block h-1.5 w-1.5 rounded-full" style={{ background: pmeta.color }} />
-                      {pick(pmeta.label)}
-                    </span>
-                    <span className="text-muted/30">·</span>
-                    <span className="inline-flex items-center gap-1">
-                      <Users size={11} />
-                      {c.followers}
-                    </span>
-                  </div>
-
-                  <p className="relative mt-3 line-clamp-3 text-[13px] leading-relaxed text-muted/85">
-                    {pick(c.reason)}
-                  </p>
-
-                  <div className="relative mt-auto flex items-end justify-between gap-2 pt-4">
-                    <div className="flex flex-wrap gap-1.5">
-                      {c.tags.slice(0, 3).map((tag) => (
-                        <span key={tag} className="chip !px-2 !py-0.5 !text-[10px]">
+                    <p className="mt-1.5 line-clamp-2 text-[12.5px] leading-relaxed text-muted/75">{pick(c.reason)}</p>
+                    <div className="mt-2 flex flex-wrap gap-1.5">
+                      {c.tags.map((tag) => (
+                        <span key={tag} className="chip !px-2 !py-0.5 !text-[9.5px]">
                           {tag}
                         </span>
                       ))}
                     </div>
-                    <span className="inline-flex shrink-0 items-center gap-1 text-[11px] font-medium text-muted/60 transition-colors group-hover:text-accent">
-                      {t("creators.follow")}
-                      <ArrowUpRight size={12} className="transition-transform group-hover:-translate-y-0.5" />
+                    <p className="mt-1.5 text-[10px] text-muted/40 sm:hidden">
+                      {pick(pmeta.label)} · {c.followers}
+                    </p>
+                  </div>
+
+                  <div className="hidden items-center gap-2 text-[11px] text-muted/65 sm:flex">
+                    <span className="inline-block h-1.5 w-1.5 rounded-full" style={{ background: pmeta.color }} />
+                    <span className="min-w-0">
+                      <span className="block">{pick(pmeta.label)}</span>
+                      <span className="mt-0.5 block text-[10px] text-muted/35">{c.followers}</span>
                     </span>
                   </div>
+
+                  <div className="hidden text-right sm:block">
+                    <span className="font-display text-[18px] tabular-nums">{c.score.toFixed(1)}</span>
+                    <p className="mt-0.5 text-[9px] uppercase tracking-[0.12em] text-muted/35">{c.tier} 级</p>
+                  </div>
+
+                  <ArrowUpRight
+                    size={15}
+                    className="mt-1 hidden shrink-0 text-muted/25 transition-all group-hover:-translate-y-0.5 group-hover:text-accent sm:mt-0 sm:block"
+                  />
                 </a>
               </Reveal>
             );

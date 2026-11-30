@@ -39,7 +39,7 @@
 - [x] 检查无横向滚动、无文字截断、无 i18n 缺失 key。
 
 ## T7 上线
-- [ ] 提交并 push `main`。
-- [ ] 等待 Vercel status success。
-- [ ] 线上 `/learn` 打开一篇精选核对正文与原文链接。
-- [ ] 更新 `project_memory.md`。
+- [x] 提交并 push `main`。
+- [x] 等待 Vercel status success。
+- [x] 线上 `/learn` 打开一篇精选核对正文与原文链接。
+- [x] 更新 `project_memory.md`。

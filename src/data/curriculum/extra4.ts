@@ -80,10 +80,10 @@ export const extra4: Record<string, string> = {
 ~~~text
 # 项目：AI 课程站改版
 ## 目标
-让用户在站内读完 36 节课，不跳转第三方。
+让用户在站内读完整套课程，不跳转第三方。
 
 ## 已完成
-- 36 篇正文已写入 curriculum
+- 核心课与精选正文已写入 curriculum
 - 详情页支持 Markdown 渲染与目录
 
 ## 进行中

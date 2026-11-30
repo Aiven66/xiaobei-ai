@@ -50,6 +50,7 @@ export interface Creator {
   reason: LText;
   tier: "S" | "A";
   color: string;
+  score: number;
 }
 
 export interface NewsItem {

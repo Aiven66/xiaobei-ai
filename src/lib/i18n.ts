@@ -57,8 +57,8 @@ export const dict = {
 
   "learn.title": { zh: "AI 学习目录", en: "AI learning roadmap" },
   "learn.desc": {
-    zh: "36 节核心课，按 6 个阶段组织；另设「精选聚合」，收进知乎、X 与一线工程博客的 14 篇优质内容。每节都是站内可读完的完整正文，配有模板、检查清单与练习。",
-    en: "36 core lessons across six stages, plus 14 curated pieces from Zhihu, X and first-party engineering blogs. Each is a full in-platform article with templates, checklists and practice.",
+    zh: "48 节核心课，按 7 个阶段组织；另设「精选聚合」，收进知乎、X 与一线工程博客的 14 篇优质内容。每节都是站内可读完的完整正文，配有模板、检查清单与练习。",
+    en: "48 core lessons across seven stages, plus 14 curated pieces from Zhihu, X and first-party engineering blogs. Each is a full in-platform article with templates, checklists and practice.",
   },
   "learn.progress": { zh: "学习进度", en: "Progress" },
   "learn.completed": { zh: "已完成", en: "Completed" },

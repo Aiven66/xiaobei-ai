@@ -10,6 +10,7 @@ import { extra2 } from "./extra2";
 import { extra3 } from "./extra3";
 import { extra4 } from "./extra4";
 import { extra5 } from "./extra5";
+import { resource } from "./resource";
 import { curatedItems } from "../curated";
 
 const base: Record<string, string> = {
@@ -44,6 +45,7 @@ export const lessonContent: Record<string, string> = {
   ...Object.fromEntries(
     Object.entries(base).map(([id, text]) => [id, compose(text, extras[id])]),
   ),
+  ...resource,
   ...Object.fromEntries(
     curatedItems.map((i) => [
       i.id,

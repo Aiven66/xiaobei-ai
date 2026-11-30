@@ -3,7 +3,7 @@ import { lessonPlainText } from "@/data/curriculum";
 import { curatedItems, curatedTopics, platformText } from "@/data/curated";
 
 /**
- * 学习目录：基于两份飞书知识库重新梳理的 36 节核心课。
+ * 学习目录：基于两份飞书知识库重新梳理的 48 节核心课（含资源库阶段）。
  * - 小北学AI知识库：https://ohokhul7ah.feishu.cn/wiki/ArHWw6T5Ni6mblkiTfNcOOB6njf
  * - 通往 AGI 之路：https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e
  * 每节课另有站内精读正文（src/data/curriculum），原文链接仅作核对与延伸阅读。
@@ -121,6 +121,42 @@ const SRC = {
   lilian: {
     name: { zh: "Lilian Weng · LLM Powered Agents", en: "Lilian Weng · LLM Powered Agents" } as LText,
     url: "https://lilianweng.github.io/posts/2023-06-23-agent/",
+  },
+  xbImage: {
+    name: { zh: "小北学AI · AI 绘画学习", en: "Xiaobei AI · AI Art" } as LText,
+    url: "https://ohokhul7ah.feishu.cn/wiki/HcEawjK5siKoC2ksN3zc0XDjnxf",
+  },
+  xbMap: {
+    name: { zh: "小北学AI · 思维导图合集", en: "Xiaobei AI · Mind Maps" } as LText,
+    url: "https://ohokhul7ah.feishu.cn/wiki/PoBSwOqL5iqu0ik9KE3cMwCjn1g",
+  },
+  xbTools: {
+    name: { zh: "小北学AI · AI 工具合集", en: "Xiaobei AI · AI Tools" } as LText,
+    url: "https://ohokhul7ah.feishu.cn/wiki/HRVWwSIpIiom7QkKoGFcI3W8nle",
+  },
+  kimi: {
+    name: { zh: "Kimi", en: "Kimi" } as LText,
+    url: "https://www.kimi.com",
+  },
+  ollama: {
+    name: { zh: "Ollama", en: "Ollama" } as LText,
+    url: "https://ollama.com",
+  },
+  jimeng: {
+    name: { zh: "即梦 AI", en: "Jimeng AI" } as LText,
+    url: "https://jimeng.jianying.com",
+  },
+  midjourney: {
+    name: { zh: "Midjourney", en: "Midjourney" } as LText,
+    url: "https://www.midjourney.com",
+  },
+  elevenlabs: {
+    name: { zh: "ElevenLabs", en: "ElevenLabs" } as LText,
+    url: "https://elevenlabs.io",
+  },
+  feishu: {
+    name: { zh: "飞书 AI", en: "Feishu AI" } as LText,
+    url: "https://www.feishu.cn",
   },
 };
 
@@ -960,8 +996,8 @@ const stages: {
         "s5-6",
         { zh: "30 天计划：从今天开始", en: "A 30-day plan: start today" },
         {
-          zh: "把 36 节课压缩成 30 天：每天 20 分钟，先完成一个阶段，再进入下一个。",
-          en: "Compress 36 lessons into 30 days: 20 minutes a day, finish one stage before the next.",
+          zh: "把整套课压缩成 30 天：每天 20 分钟，先完成一个阶段，再进入下一个。",
+          en: "Compress the whole curriculum into 30 days: 20 minutes a day, finish one stage before the next.",
         },
         [
           { zh: "先定一个 30 天能交付的小目标。", en: "Set one small deliverable for 30 days." },
@@ -974,6 +1010,262 @@ const stages: {
         },
         "15 min",
         SRC.wayStart,
+        { zh: "创造", en: "Create" },
+      ),
+    ],
+  },
+  {
+    id: "s6",
+    num: { zh: "阶段 07", en: "Stage 07" },
+    title: { zh: "资源库：把工具用进真实场景", en: "Resource library: tools in real scenarios" },
+    desc: {
+      zh: "从两份知识库的工具与场景页面里补出 12 节实操课：工具地图、搜索、本地模型、图像、视频、声音、办公、知识管理与 30 天计划。",
+      en: "Twelve practical lessons distilled from the two knowledge bases: tool maps, search, local models, image, video, voice, office work, knowledge management and a 30-day plan.",
+    },
+    outcome: {
+      zh: "能按任务选工具，独立完成一个图像/视频/办公小作品，并知道它的边界。",
+      en: "Choose tools by task, ship a small image, video or office deliverable, and know its limits.",
+    },
+    color: "#3F7A62",
+    lessons: [
+      seed(
+        "s6-1",
+        { zh: "AI 工具全景：先建一张自己的工具地图", en: "AI tool landscape: build your own map" },
+        {
+          zh: "按任务而不是产品分类，八类各留 1-2 个主力，写清输入、输出与交付对象。",
+          en: "Classify by task rather than product, keep one or two tools per category, and define inputs, outputs and handoff.",
+        },
+        [
+          { zh: "分类维度是任务：对话、搜索、写作、图像、视频、声音、办公、编程。", en: "Organize by task: chat, search, writing, image, video, voice, office, coding." },
+          { zh: "每类只留主力工具，避免收藏夹式学习。", en: "Keep one main tool per category; avoid收藏夹-style learning." },
+          { zh: "写不出“用在哪”，说明这一类暂时不需要。", en: "If you cannot name a use, you do not need that category yet." },
+        ],
+        {
+          zh: "建一张八类工具表，每类填一个主力工具和一句使用场景。",
+          en: "Build an eight-category table with one main tool and one use case each.",
+        },
+        "10 min",
+        SRC.xbTools,
+        { zh: "理解", en: "Understand" },
+      ),
+      seed(
+        "s6-2",
+        { zh: "ChatGPT 高阶：自定义指令、项目与文件", en: "Advanced ChatGPT: instructions, projects and files" },
+        {
+          zh: "让模型记住你的偏好、带着资料工作，并用结构化输出减少来回修改。",
+          en: "Make the model remember preferences, work from your files, and return structured output.",
+        },
+        [
+          { zh: "自定义指令写清身份、目标、输出偏好和禁忌。", en: "Custom instructions should define role, goal, output preferences and taboos." },
+          { zh: "把常用资料放进项目，避免每次重传。", en: "Put recurring materials into a project instead of re-uploading." },
+          { zh: "需要事实时先联网/给原文，再要求“只基于材料回答”。", en: "For facts, enable search or provide sources, then constrain answers to them." },
+        ],
+        {
+          zh: "写一份 150 字的自定义指令，并用它完成一次真实任务。",
+          en: "Write a 150-character custom instruction and use it for one real task.",
+        },
+        "12 min",
+        SRC.xbGpt,
+        { zh: "应用", en: "Apply" },
+      ),
+      seed(
+        "s6-3",
+        { zh: "AI 搜索与研究：从“搜到”到“查证”", en: "AI search: from finding to verifying" },
+        {
+          zh: "让 AI 拆问题、给来源、做交叉验证，并生成待核实清单，而不是直接相信答案。",
+          en: "Have AI decompose questions, cite sources, cross-check, and produce a verification list.",
+        },
+        [
+          { zh: "先拆子问题，再检索；不要一句大问题丢进去。", en: "Decompose before searching; do not dump one huge question." },
+          { zh: "每个关键结论要求来源，没有来源标为推测。", en: "Require sources for key claims; mark unsourced ones as speculation." },
+          { zh: "至少点开 2-3 个原文，防止断章取义。", en: "Open at least 2-3 originals to prevent misreading." },
+        ],
+        {
+          zh: "用 AI 调研一个你关心的主题，输出“结论 + 来源 + 待核实清单”。",
+          en: "Research a topic with AI and output conclusions, sources and a verification list.",
+        },
+        "12 min",
+        SRC.kimi,
+        { zh: "评价", en: "Evaluate" },
+      ),
+      seed(
+        "s6-4",
+        { zh: "本地模型与隐私：什么时候值得自己跑", en: "Local models and privacy: when to self-host" },
+        {
+          zh: "用三个问题判断：数据能否出本机、任务难度、机器能否扛住。",
+          en: "Decide with three questions: can data leave the machine, task difficulty, and hardware capacity.",
+        },
+        [
+          { zh: "敏感数据优先本地；复杂推理仍可上云。", en: "Sensitive data favors local; complex reasoning may still need cloud." },
+          { zh: "16GB 内存起步，32GB 更稳；显存决定模型大小。", en: "Start at 16GB RAM, 32GB is safer; VRAM limits model size." },
+          { zh: "本地模型知识截止早、工具弱，不适合做事实核查。", en: "Local models have older knowledge and weak tools; avoid fact-checking with them." },
+        ],
+        {
+          zh: "用 Ollama 跑一个 7B 模型，和云端模型对比 10 条任务。",
+          en: "Run a 7B model in Ollama and compare ten tasks against a cloud model.",
+        },
+        "15 min",
+        SRC.ollama,
+        { zh: "评价", en: "Evaluate" },
+      ),
+      seed(
+        "s6-5",
+        { zh: "图像生成：从提示词到可交付海报", en: "Image generation: from prompt to deliverable poster" },
+        {
+          zh: "先定规格和层级，再写结构化提示词；文字交给设计工具排版。",
+          en: "Define specs and hierarchy first, write structured prompts, and set type in a design tool.",
+        },
+        [
+          { zh: "规格先行：用途、比例、分辨率、必须出现的文字。", en: "Specs first: use, ratio, resolution, required text." },
+          { zh: "提示词写主体、场景、构图、光线、风格、色彩、负面词。", en: "Prompt subject, scene, composition, light, style, color and negatives." },
+          { zh: "多数模型不擅长长文字，先生成无字底图。", en: "Most models struggle with long text; generate a text-free base first." },
+        ],
+        {
+          zh: "做一张活动海报：三版小样、一版精修，缩到手机尺寸检查可读性。",
+          en: "Make an event poster: three drafts and one refined version, checked at phone size.",
+        },
+        "15 min",
+        SRC.xbImage,
+        { zh: "创造", en: "Create" },
+      ),
+      seed(
+        "s6-6",
+        { zh: "图像编辑：局部重绘、扩图与一致性", en: "Image editing: inpainting, outpainting and consistency" },
+        {
+          zh: "掌握三种编辑动作，用小步、单变量、可回退的方式修改图片。",
+          en: "Learn three editing moves and change images incrementally, one variable at a time.",
+        },
+        [
+          { zh: "局部重绘只框选要改的区域，描述新内容与光线材质。", en: "Inpaint only the target area and describe new content plus light and material." },
+          { zh: "扩图每次 10-20%，确认边缘后再继续。", en: "Outpaint 10-20% at a time and check seams before continuing." },
+          { zh: "角色一致性靠参考图 + 固定描述 + 种子。", en: "Character consistency comes from reference images, fixed descriptions and seeds." },
+        ],
+        {
+          zh: "找一张自己的照片，做一次去背景和一次扩图，比较前后差异。",
+          en: "Take one photo, remove its background and outpaint it, then compare.",
+        },
+        "12 min",
+        SRC.xbImage,
+        { zh: "应用", en: "Apply" },
+      ),
+      seed(
+        "s6-7",
+        { zh: "AI 视频：脚本、分镜、首尾帧与配音", en: "AI video: script, storyboard, keyframes and voice" },
+        {
+          zh: "先把 30-60 秒脚本拆成 3-5 秒的分镜，再生成首尾帧，最后做配音字幕。",
+          en: "Split a 30-60 second script into 3-5 second shots, generate keyframes, then add voice and captions.",
+        },
+        [
+          { zh: "视频是分镜驱动，不是一句话驱动。", en: "Video is storyboard-driven, not one-prompt-driven." },
+          { zh: "每个镜头写清景别与运镜，控制在 5 秒内。", en: "Define shot size and camera move; keep each shot under five seconds." },
+          { zh: "AI 视频通常无声音，配音字幕后期单独做。", en: "AI video is usually silent; add voice and captions in post." },
+        ],
+        {
+          zh: "写一个 30 秒脚本，拆成 6 个分镜，生成其中 2 个镜头。",
+          en: "Write a 30-second script, split it into six shots and generate two of them.",
+        },
+        "20 min",
+        SRC.xbImage,
+        { zh: "创造", en: "Create" },
+      ),
+      seed(
+        "s6-8",
+        { zh: "声音与数字人：克隆、配音与合规边界", en: "Voice and avatars: cloning, dubbing and compliance" },
+        {
+          zh: "只克隆有授权的声音和肖像，保留 AI 标识，不模仿真实人物做背书。",
+          en: "Clone only authorized voices and likenesses, keep AI labels, and never impersonate real people for endorsement.",
+        },
+        [
+          { zh: "授权优先：本人书面同意，商用另算。", en: "Authorization first: written consent, with separate commercial terms." },
+          { zh: "对外内容保留“AI 生成”标识。", en: "Keep an AI-generated label on published content." },
+          { zh: "长口播分段生成，避免音色和口型漂移。", en: "Generate long talking-head videos in segments to avoid drift." },
+        ],
+        {
+          zh: "写一段 100 字口播，标注断句和重音，生成后试听并调整一次。",
+          en: "Write a 100-character voiceover, mark pauses and stress, generate and revise once.",
+        },
+        "12 min",
+        SRC.elevenlabs,
+        { zh: "评价", en: "Evaluate" },
+      ),
+      seed(
+        "s6-9",
+        { zh: "AI 办公：文档、表格、PPT 三条工作流", en: "AI at work: documents, sheets and slides" },
+        {
+          zh: "AI 做草稿和结构化，人做判断和最终口径；数字、引用、日期必须回原表核对。",
+          en: "AI drafts and structures; humans judge and own the final numbers. Verify figures and citations against source.",
+        },
+        [
+          { zh: "文档：大纲 → 人工改结构 → 逐节扩写 → 结论先行重排。", en: "Docs: outline, human restructure, section drafting, conclusion-first rewrite." },
+          { zh: "表格：写清字段和口径，要求解释公式并抽样验算。", en: "Sheets: define fields and definitions, require formula explanations and spot checks." },
+          { zh: "PPT：先定每页一句话结论，再让 AI 写结构和讲稿。", en: "Slides: decide one conclusion per page before generating structure and notes." },
+        ],
+        {
+          zh: "用 AI 把一份旧文档改成“结论先行”的一页纸，并核对所有数字。",
+          en: "Turn an old document into a conclusion-first one-pager and verify every number.",
+        },
+        "15 min",
+        SRC.feishu,
+        { zh: "应用", en: "Apply" },
+      ),
+      seed(
+        "s6-10",
+        { zh: "思维导图与知识管理：把碎片变成结构", en: "Mind maps and knowledge management: structure the fragments" },
+        {
+          zh: "只记可复用的观点/方法/反例，每周把同主题笔记收拢成一张导图。",
+          en: "Save only reusable ideas, methods and counterexamples; weekly merge related notes into one map.",
+        },
+        [
+          { zh: "每条笔记写：它说什么、为什么存、用在哪。", en: "Each note: what it says, why saved, where to use it." },
+          { zh: "让 AI 聚类和找冲突，但不允许新增事实。", en: "Let AI cluster and find conflicts, but forbid new facts." },
+          { zh: "输出倒逼输入：每张导图配 300 字总结。", en: "Output drives input: pair each map with a 300-character summary." },
+        ],
+        {
+          zh: "把本周 10 条收藏收拢成一张导图，并写 300 字总结。",
+          en: "Merge ten saved items into one map and write a 300-character summary.",
+        },
+        "20 min",
+        SRC.xbMap,
+        { zh: "创造", en: "Create" },
+      ),
+      seed(
+        "s6-11",
+        { zh: "用 AI 学任何东西：费曼法 + 追问 + 自测", en: "Learn anything with AI: Feynman, probing, self-testing" },
+        {
+          zh: "让 AI 当学生、陪练和考官；闭卷自测检验是否真的学会。",
+          en: "Use AI as student, sparring partner and examiner; closed-book tests reveal real learning.",
+        },
+        [
+          { zh: "费曼法：你用三句话解释，AI 只负责追问为什么。", en: "Feynman: explain in three sentences while AI only asks why." },
+          { zh: "反例训练比看正例更能暴露漏洞。", en: "Counterexamples expose gaps better than examples." },
+          { zh: "自测要包含概念、应用、迁移三类题。", en: "Self-tests need concept, application and transfer questions." },
+        ],
+        {
+          zh: "选一个刚学的概念，做一次三句话解释 + 5 题闭卷自测。",
+          en: "Pick a concept you just learned: explain in three sentences and take a five-question closed-book test.",
+        },
+        "15 min",
+        SRC.way,
+        { zh: "评价", en: "Evaluate" },
+      ),
+      seed(
+        "s6-12",
+        { zh: "30 天学习计划：从工具到作品", en: "A 30-day plan: from tools to a deliverable" },
+        {
+          zh: "一周建地图、一周做项目、一周补原理、一周复盘发布；验收标准是作品、记录和外部反馈。",
+          en: "One week to map tools, one to build, one to fill theory gaps, one to review and publish. The proof is a deliverable, a write-up and external feedback.",
+        },
+        [
+          { zh: "目标不是学完，而是做出一个可验证的小作品。", en: "The goal is a verifiable deliverable, not finishing a syllabus." },
+          { zh: "只学项目里卡住你的概念，学完立刻改一版。", en: "Learn only the concepts blocking your project, then revise immediately." },
+          { zh: "发布并收集 3 条反馈，才算闭环。", en: "Publish and collect three pieces of feedback to close the loop." },
+        ],
+        {
+          zh: "写下 30 天目标、每周交付物，以及第 4 周要发布到哪里。",
+          en: "Write your 30-day goal, weekly deliverables and where you will publish in week four.",
+        },
+        "15 min",
+        SRC.xb,
         { zh: "创造", en: "Create" },
       ),
     ],
@@ -1028,7 +1320,7 @@ export const courseParts: CoursePart[] = [
   }),
   {
     id: "curated",
-    num: { zh: "精选 07", en: "Curated 07" },
+    num: { zh: "精选 08", en: "Curated 08" },
     title: {
       zh: "精选聚合：全网只留最值得读的",
       en: "Curated: only the best from across the web",

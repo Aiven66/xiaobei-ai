@@ -60,8 +60,8 @@ export const defaultConfig: SiteConfig = {
   announcement: {
     enabled: true,
     text: {
-      zh: "已上线：36 节核心课 + 14 篇全网精选 · 6 个学习阶段 · 18 位口碑博主",
-      en: "Live: 36 core lessons + 14 curated deep reads, 6 stages, 18 trusted creators",
+      zh: "已上线：48 节核心课 + 14 篇全网精选 · 7 个学习阶段 · 30 位口碑博主",
+      en: "Live: 48 core lessons + 14 curated deep reads, 7 stages, 30 trusted creators",
     },
   },
   newsIntervalMinutes: 180,
@@ -84,7 +84,7 @@ export const siteMeta = {
   nameEn: "Xiaobei AI",
   url: "https://xiaobei.ai",
   description: {
-    zh: "小北学AI：面向普通人的 AI 学习平台。36 节核心课 + 14 篇全网精选、口碑博主榜单与每日 AI 热点，不用跳转即可把 AI 真正学会。",
-    en: "Xiaobei AI is an AI learning platform for everyone: 36 core lessons plus 14 curated deep reads, a trusted creator leaderboard and daily AI news, with no redirects.",
+    zh: "小北学AI：面向普通人的 AI 学习平台。48 节核心课 + 14 篇全网精选、30 位口碑博主榜单与每日 AI 热点，不用跳转即可把 AI 真正学会。",
+    en: "Xiaobei AI is an AI learning platform for everyone: 48 core lessons plus 14 curated deep reads, 30 trusted creators and daily AI news, with no redirects.",
   },
 };
