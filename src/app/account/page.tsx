@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
-import { ArrowRight, Brain, Check, Flame, FolderKanban, LogOut, RotateCcw, Sparkles } from "lucide-react";
+import { ArrowRight, Award, Brain, Check, Flame, FolderKanban, LogOut, RotateCcw, Sparkles } from "lucide-react";
 import { useApp } from "@/components/Providers";
 import { useProgress } from "@/components/useProgress";
 import { useLearning } from "@/components/useLearning";
@@ -13,7 +13,7 @@ import { homeTracks } from "@/data/course-home";
 export default function AccountPage() {
   const { t, pick, lang, user, userLoading, setUser, refreshUser } = useApp();
   const { done, ready } = useProgress();
-  const { streak, weekMinutes, quizAvg, quizCount, projectsDone, review } = useLearning();
+  const { streak, weekMinutes, quizAvg, quizCount, projectsDone, review, favorites, notes } = useLearning();
   const router = useRouter();
   const [loggingOut, setLoggingOut] = useState(false);
 
@@ -92,6 +92,72 @@ export default function AccountPage() {
           </div>
         ))}
       </div>
+
+      <Link
+        href="/certificate"
+        className="mt-3 flex items-center justify-between gap-3 rounded-lg border border-line/[0.09] bg-panel/40 px-4 py-3 transition-colors hover:border-accent/25"
+      >
+        <span className="flex items-center gap-2 text-[12px]">
+          <Award size={14} className="text-accent" />
+          {pick({ zh: "结业证书", en: "Certificate" })}
+          <span className="text-[10px] text-muted/45">
+            {pick({ zh: "完成 36 节课 + 3 个项目解锁", en: "36 lessons + 3 projects to unlock" })}
+          </span>
+        </span>
+        <ArrowRight size={13} className="text-muted/35" />
+      </Link>
+
+      {(favorites.length > 0 || Object.keys(notes).length > 0) && (
+        <div className="mt-6 rounded-lg border border-line/[0.08] bg-panel/40 p-5">
+          <h2 className="flex items-center gap-1.5 text-sm font-semibold">
+            <Sparkles size={13} className="text-accent" />
+            {pick({ zh: `收藏与笔记 · ${favorites.length} / ${Object.keys(notes).length}`, en: `Favorites & notes · ${favorites.length} / ${Object.keys(notes).length}` })}
+          </h2>
+          <div className="mt-3 grid gap-3 sm:grid-cols-2">
+            {favorites.length > 0 && (
+              <div>
+                <p className="text-[10px] uppercase tracking-[0.12em] text-muted/40">{pick({ zh: "收藏课程", en: "Favorites" })}</p>
+                <ul className="mt-2 space-y-1.5">
+                  {favorites.slice(0, 8).map((id) => {
+                    const l = findLesson(id);
+                    if (!l) return null;
+                    return (
+                      <li key={id}>
+                        <Link href={`/learn?l=${id}`} className="flex items-center gap-2 text-[11.5px] text-muted/75 hover:text-accent">
+                          <span className="h-1 w-1 rounded-full bg-accent/60" />
+                          <span className="truncate">{pick(l.navTitle)}</span>
+                        </Link>
+                      </li>
+                    );
+                  })}
+                </ul>
+              </div>
+            )}
+            {Object.keys(notes).length > 0 && (
+              <div>
+                <p className="text-[10px] uppercase tracking-[0.12em] text-muted/40">{pick({ zh: "最近笔记", en: "Recent notes" })}</p>
+                <ul className="mt-2 space-y-1.5">
+                  {Object.entries(notes)
+                    .sort((a, b) => b[1].updatedAt.localeCompare(a[1].updatedAt))
+                    .slice(0, 5)
+                    .map(([id, n]) => {
+                      const l = findLesson(id);
+                      if (!l) return null;
+                      return (
+                        <li key={id}>
+                          <Link href={`/learn?l=${id}`} className="block rounded border border-line/[0.06] px-2.5 py-1.5 hover:border-accent/25">
+                            <span className="block truncate text-[11px] text-muted/75">{pick(l.navTitle)}</span>
+                            <span className="mt-0.5 block truncate text-[10px] text-muted/40">{n.text}</span>
+                          </Link>
+                        </li>
+                      );
+                    })}
+                </ul>
+              </div>
+            )}
+          </div>
+        </div>
+      )}
 
       <div className="mt-4 grid gap-4 sm:grid-cols-3">
         <div className="card p-5 sm:col-span-2">

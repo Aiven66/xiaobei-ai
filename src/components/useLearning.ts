@@ -21,6 +21,17 @@ export interface ProjectSubmission {
   at: string;
 }
 
+export interface LessonNote {
+  text: string;
+  updatedAt: string;
+}
+
+export interface LessonHighlight {
+  id: string;
+  text: string;
+  at: string;
+}
+
 interface DayActivity {
   lessons: number;
   quizzes: number;
@@ -34,6 +45,9 @@ export interface LearningState {
   quiz: Record<string, QuizResult>;
   projects: Record<string, ProjectSubmission>;
   checks: Record<string, number[]>;
+  notes: Record<string, LessonNote>;
+  highlights: Record<string, LessonHighlight[]>;
+  favorites: string[];
   plan: { goal: PlanGoal; startedAt: string } | null;
 }
 
@@ -43,6 +57,9 @@ const emptyState = (): LearningState => ({
   quiz: {},
   projects: {},
   checks: {},
+  notes: {},
+  highlights: {},
+  favorites: [],
   plan: null,
 });
 
@@ -66,6 +83,9 @@ function load(): LearningState {
       quiz: parsed.quiz ?? {},
       projects: parsed.projects ?? {},
       checks: parsed.checks ?? {},
+      notes: parsed.notes ?? {},
+      highlights: parsed.highlights ?? {},
+      favorites: parsed.favorites ?? [],
       plan: parsed.plan ?? null,
     };
   } catch {
@@ -181,6 +201,62 @@ export function useLearning() {
     mutate((s) => ({ ...s, plan: null }));
   }, [mutate]);
 
+  const saveNote = useCallback(
+    (lessonId: string, text: string) => {
+      mutate((s) => {
+        const next = { ...s.notes };
+        if (text.trim()) next[lessonId] = { text: text.trim(), updatedAt: new Date().toISOString() };
+        else delete next[lessonId];
+        return { ...s, notes: next };
+      });
+    },
+    [mutate],
+  );
+
+  const toggleFavorite = useCallback(
+    (lessonId: string) => {
+      mutate((s) => ({
+        ...s,
+        favorites: s.favorites.includes(lessonId)
+          ? s.favorites.filter((id) => id !== lessonId)
+          : [...s.favorites, lessonId],
+      }));
+    },
+    [mutate],
+  );
+
+  const addHighlight = useCallback(
+    (lessonId: string, text: string) => {
+      const clean = text.replace(/\s+/g, " ").trim();
+      if (clean.length < 4) return;
+      mutate((s) => {
+        const list = s.highlights[lessonId] ?? [];
+        if (list.some((h) => h.text === clean)) return s;
+        return {
+          ...s,
+          highlights: {
+            ...s.highlights,
+            [lessonId]: [
+              { id: `${Date.now()}-${Math.random().toString(36).slice(2, 7)}`, text: clean, at: new Date().toISOString() },
+              ...list,
+            ].slice(0, 30),
+          },
+        };
+      });
+    },
+    [mutate],
+  );
+
+  const removeHighlight = useCallback(
+    (lessonId: string, id: string) => {
+      mutate((s) => ({
+        ...s,
+        highlights: { ...s.highlights, [lessonId]: (s.highlights[lessonId] ?? []).filter((h) => h.id !== id) },
+      }));
+    },
+    [mutate],
+  );
+
   const dates = Object.keys(state.activity).sort().reverse();
   let streak = 0;
   if (dates.length) {
@@ -218,6 +294,8 @@ export function useLearning() {
     quizAvg,
     quizCount: quizList.length,
     projectsDone: Object.keys(state.projects).length,
+    favoritesDone: state.favorites.length,
+    notesDone: Object.keys(state.notes).length,
     review,
     recordLesson,
     recordQuiz,
@@ -225,5 +303,9 @@ export function useLearning() {
     toggleCheck,
     savePlan,
     resetPlan,
+    saveNote,
+    toggleFavorite,
+    addHighlight,
+    removeHighlight,
   };
 }

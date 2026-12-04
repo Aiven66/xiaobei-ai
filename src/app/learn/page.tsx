@@ -35,6 +35,7 @@ import { contentStats, getLessonContent } from "@/data/curriculum";
 import { curatedStats } from "@/data/curated";
 import { LessonContent } from "@/components/LessonContent";
 import { LessonQuiz } from "@/components/LessonQuiz";
+import { LessonNotes } from "@/components/LessonNotes";
 import { CourseAssistant } from "@/components/CourseAssistant";
 import { StudyPlanCard } from "@/components/StudyPlanCard";
 import { useLearning } from "@/components/useLearning";
@@ -636,6 +637,7 @@ export default function LearnPage() {
                 </div>
 
                 <LessonQuiz lessonId={lesson.id} keyPoints={lesson.keyPoints ?? []} />
+                <LessonNotes lessonId={lesson.id} />
 
                 <div className="mt-8 flex flex-col gap-2 border-t border-line/[0.07] pt-5 sm:flex-row sm:items-center sm:justify-between">
                   {prev ? (

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#0A0B0C"/>
+  <circle cx="256" cy="256" r="168" fill="#FF6A3D" opacity="0.12"/>
+  <circle cx="256" cy="256" r="128" fill="none" stroke="#FF6A3D" stroke-width="10" opacity="0.5"/>
+  <text x="256" y="300" text-anchor="middle" font-family="PingFang SC, Songti SC, serif" font-size="148" font-weight="600" fill="#EDEAE3">北</text>
+  <text x="256" y="390" text-anchor="middle" font-family="SF Mono, monospace" font-size="34" letter-spacing="8" fill="#FF6A3D">AI</text>
+</svg>

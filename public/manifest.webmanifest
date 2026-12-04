@@ -1,0 +1,17 @@
+{
+  "name": "小北学AI · 面向普通人的 AI 学习平台",
+  "short_name": "小北学AI",
+  "description": "48 节核心课 + 14 篇精选、7 个实战项目与每日 AI 热点，站内读完、学完就练。",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0A0B0C",
+  "theme_color": "#0A0B0C",
+  "lang": "zh-CN",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

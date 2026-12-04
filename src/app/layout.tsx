@@ -4,6 +4,7 @@ import { Providers } from "@/components/Providers";
 import { Nav } from "@/components/Nav";
 import { Footer } from "@/components/Footer";
 import { siteMeta } from "@/data/site";
+import { PWA } from "@/components/PWA";
 
 export const metadata: Metadata = {
   title: {
@@ -33,7 +34,16 @@ export const metadata: Metadata = {
     title: `${siteMeta.name} · 面向普通人的 AI 学习平台`,
     description: siteMeta.description.zh,
   },
-  icons: { icon: "/favicon.svg" },
+  icons: {
+    icon: "/favicon.svg",
+    apple: "/icon-192.png",
+  },
+  manifest: "/manifest.webmanifest",
+  appleWebApp: {
+    capable: true,
+    title: "小北学AI",
+    statusBarStyle: "black-translucent",
+  },
 };
 
 export const viewport: Viewport = {
@@ -58,6 +68,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <Nav />
           <main className="min-h-[70vh]">{children}</main>
           <Footer />
+          <PWA />
         </Providers>
       </body>
     </html>

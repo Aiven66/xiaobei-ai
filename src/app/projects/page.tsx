@@ -61,7 +61,11 @@ export default function ProjectsPage() {
               <Target size={10} />
               {pick({ zh: "模板 + 验收清单", en: "Templates + checklists" })}
             </span>
-            <Link href="/learn" className="ml-auto inline-flex items-center gap-1 text-accent">
+            <Link href="/works" className="ml-auto inline-flex items-center gap-1 text-accent">
+              {pick({ zh: "作品墙", en: "Works" })}
+              <ArrowRight size={11} />
+            </Link>
+            <Link href="/learn" className="inline-flex items-center gap-1 text-muted/60 hover:text-accent">
               {t("learn.title")}
               <ArrowRight size={11} />
             </Link>

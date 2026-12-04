@@ -1,10 +1,10 @@
 "use client";
 
 import Link from "next/link";
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { ArrowRight, BookOpen, Search as SearchIcon, Users, X } from "lucide-react";
 import { useApp } from "@/components/Providers";
-import { searchCourse, partMap } from "@/data/course";
+import { rankCourse, courseParts, partMap } from "@/data/course";
 import { creators, platformMeta } from "@/data/creators";
 
 const suggestions = ["提示词", "RAG", "Agent", "上下文", "多模态", "成本"];
@@ -12,13 +12,28 @@ const suggestions = ["提示词", "RAG", "Agent", "上下文", "多模态", "成
 export default function SearchPage() {
   const { t, pick, lang } = useApp();
   const [q, setQ] = useState("");
+  const [part, setPart] = useState("all");
+
+  useEffect(() => {
+    const initial = new URLSearchParams(window.location.search).get("q");
+    if (initial) setQ(initial);
+  }, []);
+
+  useEffect(() => {
+    const url = new URL(window.location.href);
+    if (q.trim()) url.searchParams.set("q", q.trim());
+    else url.searchParams.delete("q");
+    window.history.replaceState(null, "", url);
+  }, [q]);
 
   const keyword = q.trim();
 
-  const lessonResults = useMemo(
-    () => (keyword ? searchCourse(keyword, lang).slice(0, 20) : []),
-    [keyword, lang],
-  );
+  const lessonResults = useMemo(() => {
+    if (!keyword) return [];
+    return rankCourse(keyword, lang)
+      .filter((r) => part === "all" || r.lesson.partId === part)
+      .slice(0, 20);
+  }, [keyword, lang, part]);
 
   const creatorResults = useMemo(() => {
     if (!keyword) return [];
@@ -72,6 +87,30 @@ export default function SearchPage() {
         </div>
       </div>
 
+      {keyword && (
+        <div className="mx-auto mt-5 flex max-w-3xl flex-wrap items-center justify-center gap-1.5">
+          <button
+            onClick={() => setPart("all")}
+            className={`rounded-full border px-2.5 py-1 text-[10.5px] transition-colors ${
+              part === "all" ? "border-accent/35 bg-accent/10 text-ink" : "border-line/[0.08] text-muted/60 hover:text-ink"
+            }`}
+          >
+            {pick({ zh: "全部", en: "All" })}
+          </button>
+          {courseParts.map((p) => (
+            <button
+              key={p.id}
+              onClick={() => setPart(p.id)}
+              className={`rounded-full border px-2.5 py-1 text-[10.5px] transition-colors ${
+                part === p.id ? "border-accent/35 bg-accent/10 text-ink" : "border-line/[0.08] text-muted/60 hover:text-ink"
+              }`}
+            >
+              {pick(p.title)}
+            </button>
+          ))}
+        </div>
+      )}
+
       {keyword && lessonResults.length === 0 && creatorResults.length === 0 && (
         <p className="mt-16 text-center text-sm text-muted">{t("search.empty")}</p>
       )}
@@ -84,7 +123,7 @@ export default function SearchPage() {
             <span className="text-muted/40">{lessonResults.length}</span>
           </h2>
           <div className="mt-4 space-y-2">
-            {lessonResults.map((l) => {
+            {lessonResults.map(({ lesson: l, snippet }) => {
               const part = partMap.get(l.partId);
               return (
                 <Link
@@ -102,7 +141,7 @@ export default function SearchPage() {
                     <h3 className="truncate text-sm font-medium tracking-tight group-hover:text-accent">
                       {pick(l.title)}
                     </h3>
-                    <p className="mt-0.5 truncate text-[11.5px] text-muted/60">{pick(l.desc)}</p>
+                    <p className="mt-0.5 line-clamp-1 text-[11.5px] text-muted/60">{snippet || pick(l.desc)}</p>
                   </div>
                   <span className="hidden shrink-0 text-[11px] text-muted/45 sm:block">
                     {pick(l.tag)}
