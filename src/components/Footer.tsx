@@ -14,6 +14,7 @@ export function Footer() {
       title: t("footer.learn"),
       links: [
         { href: "/learn", label: t("nav.learn") },
+        { href: "/projects", label: t("nav.projects") },
         { href: "/account", label: t("nav.account") },
         { href: "/search", label: t("nav.search") },
       ],

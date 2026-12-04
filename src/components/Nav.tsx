@@ -26,6 +26,7 @@ export function Nav() {
   const links = [
     { href: "/", label: t("nav.home") },
     { href: "/learn", label: t("nav.learn") },
+    { href: "/projects", label: t("nav.projects") },
     { href: "/creators", label: t("nav.creators") },
     { href: "/news", label: t("nav.news") },
   ];

@@ -1389,9 +1389,37 @@ export function neighborsOf(id: string) {
   return { prev: i > 0 ? allLessons[i - 1] : null, next: i >= 0 && i < allLessons.length - 1 ? allLessons[i + 1] : null };
 }
 
+function termHit(text: string, term: string) {
+  if (/^[a-z0-9][a-z0-9+#.-]*$/.test(term)) {
+    const escaped = term.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    return new RegExp(`\\b${escaped}\\b`, "i").test(text);
+  }
+  return text.includes(term);
+}
+
+function termIndex(text: string, term: string) {
+  if (/^[a-z0-9][a-z0-9+#.-]*$/.test(term)) {
+    const escaped = term.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    const m = new RegExp(`\\b${escaped}\\b`, "i").exec(text);
+    return m ? m.index : -1;
+  }
+  return text.indexOf(term);
+}
+
 export function searchCourse(q: string, lang: "zh" | "en") {
   const kw = q.trim().toLowerCase();
   if (!kw) return [];
+  const stop = new Set([
+    "是什么", "什么", "怎么", "如何", "为什么", "哪", "哪里", "开始", "我", "该", "应该",
+    "可以", "一个", "的", "了", "吗", "呢", "请", "问", "解释", "介绍",
+    "从", "学", "写出", "写出好", "好",
+    "what", "is", "how", "to", "the", "a", "an", "do", "i", "should", "start",
+  ]);
+  const terms = kw
+    .split(/[\s，。？！、,.?!:：;；()（）"“”'‘’]+/)
+    .map((t) => t.trim())
+    .filter((t) => t && !stop.has(t));
+
   return allLessons.filter((l) => {
     const hay = [
       l.title[lang],
@@ -1412,8 +1440,54 @@ export function searchCourse(q: string, lang: "zh" | "en") {
     ]
       .join(" ")
       .toLowerCase();
-    return hay.includes(kw);
+    if (termHit(hay, kw)) return true;
+    if (!terms.length) return false;
+    return terms.every((t) => termHit(hay, t));
   });
+}
+
+export function rankCourse(q: string, lang: "zh" | "en"): { lesson: CourseLesson; snippet: string }[] {
+  const kw = q.trim().toLowerCase();
+  if (!kw) return [];
+  const stop = new Set([
+    "是什么", "什么", "怎么", "如何", "为什么", "哪", "哪里", "开始", "我", "该", "应该",
+    "可以", "一个", "的", "了", "吗", "呢", "请", "问", "解释", "介绍",
+    "从", "学", "写出", "写出好", "好",
+    "what", "is", "how", "to", "the", "a", "an", "do", "i", "should", "start",
+  ]);
+  const terms = kw
+    .split(/[\s，。？！、,.?!:：;；()（）"“”'‘’]+/)
+    .map((t) => t.trim())
+    .filter((t) => t && !stop.has(t));
+  if (!terms.length) return [];
+
+  return allLessons
+    .map((lesson) => {
+      const title = `${lesson.title.zh} ${lesson.title.en}`.toLowerCase();
+      const points = (lesson.keyPoints ?? []).map((k) => `${k.zh} ${k.en}`).join(" ").toLowerCase();
+      const desc = `${lesson.desc.zh} ${lesson.desc.en}`.toLowerCase();
+      const body = lessonPlainText(lesson.id).toLowerCase();
+      let score = 0;
+      let snippet = lesson.desc.zh;
+      for (const t of terms) {
+        if (termHit(title, t)) score += 12;
+        if (termHit(points, t)) score += 6;
+        if (termHit(desc, t)) score += 3;
+        if (termHit(body, t)) score += 1;
+        if (!termHit(snippet.toLowerCase(), t)) {
+          const hit = (lesson.keyPoints ?? []).find((k) => termHit(k.zh.toLowerCase(), t));
+          if (hit) snippet = hit.zh;
+          else if (termHit(body, t)) {
+            const idx = termIndex(body, t);
+            snippet = lessonPlainText(lesson.id).slice(Math.max(0, idx - 30), idx + 80);
+          }
+        }
+      }
+      return { lesson, score, snippet };
+    })
+    .filter((x) => x.score > 0)
+    .sort((a, b) => b.score - a.score)
+    .slice(0, 8);
 }
 
 export const courseStats = {

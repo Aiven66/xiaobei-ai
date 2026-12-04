@@ -3,15 +3,17 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
-import { ArrowRight, Check, LogOut, Sparkles } from "lucide-react";
+import { ArrowRight, Brain, Check, Flame, FolderKanban, LogOut, RotateCcw, Sparkles } from "lucide-react";
 import { useApp } from "@/components/Providers";
 import { useProgress } from "@/components/useProgress";
-import { allLessons, courseStats } from "@/data/course";
+import { useLearning } from "@/components/useLearning";
+import { allLessons, courseStats, findLesson } from "@/data/course";
 import { homeTracks } from "@/data/course-home";
 
 export default function AccountPage() {
   const { t, pick, lang, user, userLoading, setUser, refreshUser } = useApp();
   const { done, ready } = useProgress();
+  const { streak, weekMinutes, quizAvg, quizCount, projectsDone, review } = useLearning();
   const router = useRouter();
   const [loggingOut, setLoggingOut] = useState(false);
 
@@ -35,25 +37,6 @@ export default function AccountPage() {
     );
   }
 
-  if (!user) {
-    return (
-      <div className="container-x flex min-h-[62vh] flex-col items-center justify-center py-16 text-center">
-        <Sparkles size={24} className="text-accent" />
-        <h1 className="mt-4 text-2xl font-semibold tracking-tight">{t("account.title")}</h1>
-        <p className="mt-2 max-w-sm text-sm text-muted">{t("account.desc")}</p>
-        <div className="mt-6 flex gap-3">
-          <Link href="/login" className="btn btn-primary">
-            {t("nav.login")}
-            <ArrowRight size={15} />
-          </Link>
-          <Link href="/register" className="btn btn-ghost">
-            {t("auth.register")}
-          </Link>
-        </div>
-      </div>
-    );
-  }
-
   const completed = allLessons.filter((l) => done.has(l.id));
   const pct = Math.round((completed.length / courseStats.lessons) * 100);
   const nextLesson = allLessons.find((l) => !done.has(l.id));
@@ -63,20 +46,54 @@ export default function AccountPage() {
       <div className="flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
         <div className="flex items-center gap-4">
           <span className="grid h-14 w-14 place-items-center rounded-2xl bg-gradient-to-br from-accent to-accent2 text-xl font-bold text-white">
-            {(user.displayName || user.email).slice(0, 1).toUpperCase()}
+            {user ? (user.displayName || user.email).slice(0, 1).toUpperCase() : "学"}
           </span>
           <div>
-            <h1 className="text-xl font-semibold tracking-tight">{user.displayName || t("account.title")}</h1>
-            <p className="mt-0.5 text-xs text-muted">{user.email}</p>
+            <h1 className="text-xl font-semibold tracking-tight">
+              {user ? user.displayName || t("account.title") : pick({ zh: "我的学习档案", en: "My learning profile" })}
+            </h1>
+            <p className="mt-0.5 text-xs text-muted">
+              {user ? user.email : pick({ zh: "当前保存在本机，登录后可跨设备同步。", en: "Saved locally. Sign in to sync across devices." })}
+            </p>
           </div>
         </div>
-        <button onClick={logout} disabled={loggingOut} className="btn btn-ghost self-start text-xs disabled:opacity-60">
-          <LogOut size={14} />
-          {t("auth.logout")}
-        </button>
+        {user ? (
+          <button onClick={logout} disabled={loggingOut} className="btn btn-ghost self-start text-xs disabled:opacity-60">
+            <LogOut size={14} />
+            {t("auth.logout")}
+          </button>
+        ) : (
+          <Link href="/login" className="btn btn-primary self-start text-xs">
+            {t("nav.login")}
+            <ArrowRight size={13} />
+          </Link>
+        )}
       </div>
 
-      <div className="mt-8 grid gap-4 sm:grid-cols-3">
+      <div className="mt-8 grid grid-cols-2 gap-3 sm:grid-cols-4">
+        {[
+          { icon: Flame, label: pick({ zh: "连续学习", en: "Streak" }), value: `${streak}`, unit: pick({ zh: "天", en: "days" }) },
+          {
+            icon: Sparkles,
+            label: pick({ zh: "本周学习", en: "This week" }),
+            value: weekMinutes >= 60 ? `${(weekMinutes / 60).toFixed(1)}` : `${weekMinutes}`,
+            unit: weekMinutes >= 60 ? pick({ zh: "小时", en: "hrs" }) : pick({ zh: "分钟", en: "min" }),
+          },
+          { icon: Brain, label: pick({ zh: "自测平均", en: "Quiz avg" }), value: quizCount ? `${quizAvg}` : "—", unit: quizCount ? "%" : "" },
+          { icon: FolderKanban, label: pick({ zh: "项目提交", en: "Projects" }), value: `${projectsDone}`, unit: "/7" },
+        ].map((s) => (
+          <div key={s.label} className="rounded-lg border border-line/[0.08] bg-panel/40 p-4">
+            <s.icon size={14} className="text-accent" />
+            <p className="mt-2.5 text-[10px] text-muted/55">{s.label}</p>
+            <p className="mt-1 font-display text-[22px] leading-none">
+              {s.value}
+              <span className="ml-1 text-[10px] font-normal text-muted/45">{s.unit}</span>
+            </p>
+          </div>
+        ))}
+      </div>
+
+      <div className="mt-4 grid gap-4 sm:grid-cols-3">
         <div className="card p-5 sm:col-span-2">
           <div className="flex items-center justify-between">
             <h2 className="text-sm font-semibold">{t("account.progress")}</h2>
@@ -124,8 +141,53 @@ export default function AccountPage() {
         </div>
       </div>
 
+      {review.length > 0 && (
+        <div className="mt-6 rounded-lg border border-accent/20 bg-accent/[0.04] p-5">
+          <div className="flex items-center justify-between gap-3">
+            <h2 className="flex items-center gap-1.5 text-sm font-semibold">
+              <RotateCcw size={13} className="text-accent" />
+              {pick({ zh: `复习队列 · ${review.length}`, en: `Review queue · ${review.length}` })}
+            </h2>
+            <span className="text-[10px] text-muted/50">
+              {pick({ zh: "自测低于 80% 的课节", en: "Lessons below 80% on self-check" })}
+            </span>
+          </div>
+          <ul className="mt-3 grid gap-2 sm:grid-cols-2">
+            {review.slice(0, 6).map((r) => {
+              const l = findLesson(r.lessonId);
+              if (!l) return null;
+              return (
+                <li key={r.lessonId}>
+                  <Link
+                    href={`/learn?l=${l.id}`}
+                    className="flex items-center gap-2.5 rounded-lg border border-line/[0.08] bg-canvas/40 px-3 py-2.5 text-[12px] transition-colors hover:border-accent/30"
+                  >
+                    <span className="min-w-0 flex-1 truncate text-muted/80">{pick(l.navTitle)}</span>
+                    <span className="text-[10px] tabular-nums text-accent">
+                      {r.score}/{r.total}
+                    </span>
+                    <ArrowRight size={11} className="shrink-0 text-muted/30" />
+                  </Link>
+                </li>
+              );
+            })}
+          </ul>
+          {review.length > 6 && (
+            <p className="mt-2 text-[10px] text-muted/45">
+              {pick({ zh: `还有 ${review.length - 6} 节待复习`, en: `${review.length - 6} more to review` })}
+            </p>
+          )}
+        </div>
+      )}
+
       <div className="mt-10">
-        <h2 className="text-sm font-semibold">{t("learn.completed")}</h2>
+        <div className="flex items-center justify-between">
+          <h2 className="text-sm font-semibold">{t("learn.completed")}</h2>
+          <Link href="/projects" className="inline-flex items-center gap-1 text-[11px] text-accent">
+            {pick({ zh: "实战项目", en: "Projects" })}
+            <ArrowRight size={11} />
+          </Link>
+        </div>
         {!ready ? (
           <p className="mt-4 text-xs text-muted">{t("common.loading")}</p>
         ) : completed.length === 0 ? (
@@ -155,9 +217,13 @@ export default function AccountPage() {
       </div>
 
       <p className="mt-10 text-[11px] text-muted/50">
-        {lang === "zh"
-          ? "进度同时保存在本机与云端，换设备登录同一邮箱即可恢复。"
-          : "Progress is stored locally and in the cloud. Sign in on any device to restore it."}
+        {user
+          ? lang === "zh"
+            ? "进度同时保存在本机与云端，换设备登录同一邮箱即可恢复。"
+            : "Progress is stored locally and in the cloud. Sign in on any device to restore it."
+          : lang === "zh"
+            ? "当前学习数据保存在本机浏览器。登录后可跨设备同步，并保留自测与项目记录。"
+            : "Learning data is stored in this browser. Sign in to sync across devices and keep quiz and project records."}
       </p>
     </div>
   );

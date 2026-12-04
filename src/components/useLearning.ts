@@ -1,0 +1,229 @@
+"use client";
+
+import { useCallback, useEffect, useState } from "react";
+import type { PlanGoal } from "@/data/plan";
+
+const KEY = "xb-learning";
+const EVENT = "xb-learning-change";
+
+export interface QuizResult {
+  lessonId: string;
+  score: number;
+  total: number;
+  missed: number[];
+  at: string;
+}
+
+export interface ProjectSubmission {
+  projectId: string;
+  url: string;
+  note: string;
+  at: string;
+}
+
+interface DayActivity {
+  lessons: number;
+  quizzes: number;
+  projects: number;
+  minutes: number;
+}
+
+export interface LearningState {
+  version: 1;
+  activity: Record<string, DayActivity>;
+  quiz: Record<string, QuizResult>;
+  projects: Record<string, ProjectSubmission>;
+  checks: Record<string, number[]>;
+  plan: { goal: PlanGoal; startedAt: string } | null;
+}
+
+const emptyState = (): LearningState => ({
+  version: 1,
+  activity: {},
+  quiz: {},
+  projects: {},
+  checks: {},
+  plan: null,
+});
+
+export function todayKey(d = new Date()): string {
+  const y = d.getFullYear();
+  const m = String(d.getMonth() + 1).padStart(2, "0");
+  const day = String(d.getDate()).padStart(2, "0");
+  return `${y}-${m}-${day}`;
+}
+
+function load(): LearningState {
+  if (typeof window === "undefined") return emptyState();
+  try {
+    const raw = localStorage.getItem(KEY);
+    if (!raw) return emptyState();
+    const parsed = JSON.parse(raw) as Partial<LearningState>;
+    return {
+      ...emptyState(),
+      ...parsed,
+      activity: parsed.activity ?? {},
+      quiz: parsed.quiz ?? {},
+      projects: parsed.projects ?? {},
+      checks: parsed.checks ?? {},
+      plan: parsed.plan ?? null,
+    };
+  } catch {
+    return emptyState();
+  }
+}
+
+function persist(next: LearningState) {
+  try {
+    localStorage.setItem(KEY, JSON.stringify(next));
+    window.dispatchEvent(new Event(EVENT));
+  } catch {
+    /* ignore */
+  }
+}
+
+function addActivity(
+  activity: Record<string, DayActivity>,
+  patch: Partial<DayActivity>,
+): Record<string, DayActivity> {
+  const key = todayKey();
+  const current = activity[key] ?? { lessons: 0, quizzes: 0, projects: 0, minutes: 0 };
+  return {
+    ...activity,
+    [key]: {
+      lessons: current.lessons + (patch.lessons ?? 0),
+      quizzes: current.quizzes + (patch.quizzes ?? 0),
+      projects: current.projects + (patch.projects ?? 0),
+      minutes: current.minutes + (patch.minutes ?? 0),
+    },
+  };
+}
+
+export function useLearning() {
+  const [state, setState] = useState<LearningState>(emptyState);
+  const [ready, setReady] = useState(false);
+
+  useEffect(() => {
+    setState(load());
+    setReady(true);
+    const sync = () => setState(load());
+    window.addEventListener(EVENT, sync);
+    window.addEventListener("storage", sync);
+    return () => {
+      window.removeEventListener(EVENT, sync);
+      window.removeEventListener("storage", sync);
+    };
+  }, []);
+
+  const mutate = useCallback((fn: (s: LearningState) => LearningState) => {
+    setState((prev) => {
+      const next = fn(prev);
+      persist(next);
+      return next;
+    });
+  }, []);
+
+  const recordLesson = useCallback(() => {
+    mutate((s) => ({
+      ...s,
+      activity: addActivity(s.activity, { lessons: 1, minutes: 10 }),
+    }));
+  }, [mutate]);
+
+  const recordQuiz = useCallback(
+    (lessonId: string, score: number, total: number, missed: number[]) => {
+      mutate((s) => ({
+        ...s,
+        quiz: {
+          ...s.quiz,
+          [lessonId]: { lessonId, score, total, missed, at: new Date().toISOString() },
+        },
+        activity: addActivity(s.activity, { quizzes: 1, minutes: 5 }),
+      }));
+    },
+    [mutate],
+  );
+
+  const recordProject = useCallback(
+    (projectId: string, url: string, note: string) => {
+      mutate((s) => ({
+        ...s,
+        projects: {
+          ...s.projects,
+          [projectId]: { projectId, url: url.trim(), note: note.trim(), at: new Date().toISOString() },
+        },
+        activity: addActivity(s.activity, { projects: 1, minutes: 30 }),
+      }));
+    },
+    [mutate],
+  );
+
+  const toggleCheck = useCallback(
+    (projectId: string, index: number) => {
+      mutate((s) => {
+        const current = new Set(s.checks[projectId] ?? []);
+        if (current.has(index)) current.delete(index);
+        else current.add(index);
+        return { ...s, checks: { ...s.checks, [projectId]: [...current].sort((a, b) => a - b) } };
+      });
+    },
+    [mutate],
+  );
+
+  const savePlan = useCallback(
+    (goal: PlanGoal) => {
+      mutate((s) => ({ ...s, plan: { goal, startedAt: new Date().toISOString() } }));
+    },
+    [mutate],
+  );
+
+  const resetPlan = useCallback(() => {
+    mutate((s) => ({ ...s, plan: null }));
+  }, [mutate]);
+
+  const dates = Object.keys(state.activity).sort().reverse();
+  let streak = 0;
+  if (dates.length) {
+    const today = new Date();
+    const yesterday = new Date();
+    yesterday.setDate(today.getDate() - 1);
+    let cursor = dates[0] === todayKey(today) ? today : dates[0] === todayKey(yesterday) ? yesterday : null;
+    while (cursor) {
+      if (!state.activity[todayKey(cursor)]) break;
+      streak += 1;
+      cursor.setDate(cursor.getDate() - 1);
+    }
+  }
+
+  const weekKeys = Array.from({ length: 7 }, (_, i) => {
+    const d = new Date();
+    d.setDate(d.getDate() - i);
+    return todayKey(d);
+  });
+  const weekMinutes = weekKeys.reduce((sum, k) => sum + (state.activity[k]?.minutes ?? 0), 0);
+
+  const quizList = Object.values(state.quiz);
+  const quizAvg = quizList.length
+    ? Math.round((quizList.reduce((sum, q) => sum + q.score / Math.max(1, q.total), 0) / quizList.length) * 100)
+    : 0;
+  const review = quizList
+    .filter((q) => q.score / Math.max(1, q.total) < 0.8)
+    .sort((a, b) => b.at.localeCompare(a.at));
+
+  return {
+    ...state,
+    ready,
+    streak,
+    weekMinutes,
+    quizAvg,
+    quizCount: quizList.length,
+    projectsDone: Object.keys(state.projects).length,
+    review,
+    recordLesson,
+    recordQuiz,
+    recordProject,
+    toggleCheck,
+    savePlan,
+    resetPlan,
+  };
+}

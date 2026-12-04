@@ -34,6 +34,11 @@ import {
 import { contentStats, getLessonContent } from "@/data/curriculum";
 import { curatedStats } from "@/data/curated";
 import { LessonContent } from "@/components/LessonContent";
+import { LessonQuiz } from "@/components/LessonQuiz";
+import { CourseAssistant } from "@/components/CourseAssistant";
+import { StudyPlanCard } from "@/components/StudyPlanCard";
+import { useLearning } from "@/components/useLearning";
+import { stageProjects } from "@/data/projects";
 import { pad } from "@/lib/format";
 
 const TOTAL = courseStats.lessons;
@@ -261,6 +266,8 @@ function Overview({ onStart, done }: { onStart: (id: string) => void; done: Set<
         </div>
       </div>
 
+      <StudyPlanCard onStart={onStart} done={done} />
+
       <div className="mt-8 grid gap-3 sm:grid-cols-2">
         {coreParts.map((stage, i) => {
           const lessons = stage.topics.flatMap((tp) => tp.lessons);
@@ -329,6 +336,25 @@ function Overview({ onStart, done }: { onStart: (id: string) => void; done: Set<
         </div>
       )}
 
+      <Link
+        href="/projects"
+        className="mt-3 flex items-center justify-between gap-4 rounded-lg border border-line/[0.09] bg-panel/40 px-5 py-4 transition-colors hover:border-accent/25"
+      >
+        <div>
+          <p className="flex items-center gap-1.5 text-[10px] font-semibold uppercase tracking-[0.16em] text-accent">
+            <Target size={11} />
+            {pick({ zh: "实战项目", en: "Projects" })}
+          </p>
+          <p className="mt-1 text-[13px] leading-relaxed text-muted/80">
+            {pick({
+              zh: `${stageProjects.length} 个阶段项目，把课程变成能拿得出手的作品。`,
+              en: `${stageProjects.length} stage projects that turn lessons into shippable artifacts.`,
+            })}
+          </p>
+        </div>
+        <ArrowRight size={15} className="shrink-0 text-muted/40" />
+      </Link>
+
       <div className="mt-8 grid gap-3 rounded-lg border border-line/[0.08] bg-panel/40 p-5 sm:grid-cols-3">
         {[
           { v: courseStats.lessons, l: pick({ zh: "篇站内精读", en: "in-platform deep reads" }) },
@@ -356,6 +382,7 @@ function Overview({ onStart, done }: { onStart: (id: string) => void; done: Set<
 export default function LearnPage() {
   const { pick, t, site, lang } = useApp();
   const { done, toggle } = useProgress();
+  const { recordLesson } = useLearning();
   const [selected, setSelected] = useState<string | null>(null);
   const [openParts, setOpenParts] = useState<Set<string>>(new Set(["s0"]));
   const [query, setQuery] = useState("");
@@ -515,7 +542,10 @@ export default function LearnPage() {
 
                 <div className="mt-7 flex flex-col gap-2.5 sm:flex-row">
                   <button
-                    onClick={() => void toggle(lesson.id)}
+                    onClick={() => {
+                      if (!isDone) recordLesson();
+                      void toggle(lesson.id);
+                    }}
                     className={`btn text-xs sm:text-sm ${isDone ? "btn-ghost !text-accent2" : "btn-primary"}`}
                   >
                     <Check size={15} strokeWidth={3} />
@@ -605,6 +635,8 @@ export default function LearnPage() {
                   </div>
                 </div>
 
+                <LessonQuiz lessonId={lesson.id} keyPoints={lesson.keyPoints ?? []} />
+
                 <div className="mt-8 flex flex-col gap-2 border-t border-line/[0.07] pt-5 sm:flex-row sm:items-center sm:justify-between">
                   {prev ? (
                     <button onClick={() => select(prev.id)} className="group flex items-center gap-2 text-left text-xs text-muted hover:text-ink">
@@ -681,6 +713,8 @@ export default function LearnPage() {
           </div>
         </div>
       )}
+
+      {lesson && <CourseAssistant />}
     </div>
   );
 }

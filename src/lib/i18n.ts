@@ -3,6 +3,7 @@ import type { LText } from "@/lib/types";
 export const dict = {
   "nav.home": { zh: "首页", en: "Home" },
   "nav.learn": { zh: "学习目录", en: "Roadmap" },
+  "nav.projects": { zh: "实战项目", en: "Projects" },
   "nav.creators": { zh: "口碑榜单", en: "Creators" },
   "nav.news": { zh: "每日热点", en: "Daily AI" },
   "nav.search": { zh: "搜索", en: "Search" },
