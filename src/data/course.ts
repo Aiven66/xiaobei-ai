@@ -1707,7 +1707,10 @@ export function searchCourse(q: string, lang: "zh" | "en") {
     "从", "学", "写出", "写出好", "好",
     "what", "is", "how", "to", "the", "a", "an", "do", "i", "should", "start",
   ]);
-  const terms = kw
+  const normalized = kw
+    .replace(/([\u4e00-\u9fa5])([a-z0-9])/g, "$1 $2")
+    .replace(/([a-z0-9])([\u4e00-\u9fa5])/g, "$1 $2");
+  const terms = normalized
     .split(/[\s，。？！、,.?!:：;；()（）"“”'‘’]+/)
     .map((t) => t.trim())
     .filter((t) => t && !stop.has(t));
@@ -1747,7 +1750,10 @@ export function rankCourse(q: string, lang: "zh" | "en"): { lesson: CourseLesson
     "从", "学", "写出", "写出好", "好",
     "what", "is", "how", "to", "the", "a", "an", "do", "i", "should", "start",
   ]);
-  const terms = kw
+  const normalized = kw
+    .replace(/([\u4e00-\u9fa5])([a-z0-9])/g, "$1 $2")
+    .replace(/([a-z0-9])([\u4e00-\u9fa5])/g, "$1 $2");
+  const terms = normalized
     .split(/[\s，。？！、,.?!:：;；()（）"“”'‘’]+/)
     .map((t) => t.trim())
     .filter((t) => t && !stop.has(t));
