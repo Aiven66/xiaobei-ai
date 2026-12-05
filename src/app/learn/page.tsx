@@ -254,8 +254,8 @@ function Overview({ onStart, done }: { onStart: (id: string) => void; done: Set<
           </h1>
           <p className="mt-4 text-sm leading-relaxed text-muted sm:text-[15px]">
             {pick({
-              zh: `我们把小北学AI知识库与 WaytoAGI 里的内容重新梳理成 7 个阶段、48 篇核心课，又从知乎、X 与一线工程博客里筛出 ${curatedStats.count} 篇全网精选，一并写成可在站内直接读完的精读正文，约 ${Math.round(contentStats.chars / 1000)} 千字。先建立地图，再学会提问，然后用到工作里，最后做出自己的作品。`,
-              en: `We distilled the Xiaobei AI and WaytoAGI knowledge bases into seven stages and 48 core lessons, then selected ${curatedStats.count} pieces from Zhihu, X and first-party engineering blogs. Every piece is a complete in-platform deep read.`,
+              zh: `我们把小北学AI知识库与 WaytoAGI 里的内容重新梳理成 8 个阶段、60 篇核心课，又从知乎、X 与一线工程博客里筛出 ${curatedStats.count} 篇全网精选，一并写成可在站内直接读完的精读正文，约 ${Math.round(contentStats.chars / 1000)} 千字。先建立地图，再学会提问，然后用到工作里，最后做出自己的作品。`,
+              en: `We distilled the Xiaobei AI and WaytoAGI knowledge bases into eight stages and 60 core lessons, then added ${curatedStats.count} curated reads from Zhihu, X and first-party blogs. Every piece is a complete in-platform deep read.`,
             })}
           </p>
         </div>

@@ -50,8 +50,8 @@ export function CourseAssistant() {
               </p>
               <p className="mt-1 text-[10px] leading-relaxed text-muted/55">
                 {pick({
-                  zh: "只检索站内 62 篇课程，不联网、不编造。",
-                  en: "Searches the 62 in-platform lessons only. No web, no making things up.",
+                  zh: "只检索站内 74 篇课程，不联网、不编造。",
+                  en: "Searches the 74 in-platform lessons only. No web, no making things up.",
                 })}
               </p>
             </div>

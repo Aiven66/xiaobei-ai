@@ -3,7 +3,7 @@ import { lessonPlainText } from "@/data/curriculum";
 import { curatedItems, curatedTopics, platformText } from "@/data/curated";
 
 /**
- * 学习目录：基于两份飞书知识库重新梳理的 48 节核心课（含资源库阶段）。
+ * 学习目录：基于两份飞书知识库重新梳理的 60 节核心课（含资源库与知识库精选阶段）。
  * - 小北学AI知识库：https://ohokhul7ah.feishu.cn/wiki/ArHWw6T5Ni6mblkiTfNcOOB6njf
  * - 通往 AGI 之路：https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e
  * 每节课另有站内精读正文（src/data/curriculum），原文链接仅作核对与延伸阅读。
@@ -1270,6 +1270,298 @@ const stages: {
       ),
     ],
   },
+  {
+    id: "s7",
+    num: { zh: "阶段 08", en: "Stage 08" },
+    title: { zh: "知识库精选：把一手资料变成可执行方法", en: "From the knowledge base: turn primary sources into methods" },
+    desc: {
+      zh: "从小北学AI与 WaytoAGI 2026 年 11–12 月的子页面中，筛出 Agent、编程、写作、视频与学习方法的最新一手教程，重写为 12 节可执行精读。",
+      en: "Twelve executable lessons distilled from the latest Xiaobei AI and WaytoAGI subpages on agents, coding, writing, video and learning methods.",
+    },
+    outcome: {
+      zh: "能独立读懂一份 Agent / 视频 / 写作一手教程，并复现一个最小流程。",
+      en: "Read a primary agent, video or writing tutorial independently and reproduce a minimal workflow.",
+    },
+    color: "#5B6C8F",
+    lessons: [
+      seed(
+        "s7-1",
+        { zh: "60 天成为公司里的 AI 担当", en: "Become the AI person at work in 60 days" },
+        {
+          zh: "不靠工具清单，而靠一个可见的流程改进：自己用熟、修一个团队流程、让它脱手、展示并教给别人。",
+          en: "Not a tool list but a visible process improvement: get fluent, fix one team workflow, make it run without you, then teach it.",
+        },
+        [
+          { zh: "AI 担当不是懂所有工具的人，而是把 AI 变成团队可见产出的人。", en: "The AI person is not a tool expert but someone who turns AI into visible team output." },
+          { zh: "60 天四阶段：自己用熟 → 修一个团队流程 → 让它脱手 → 展示与教学。", en: "Four phases: personal fluency, one team workflow, hand-off, then show and teach." },
+          { zh: "先问公司政策、公开做、只选一个主工具，避免收集工具和偷偷用。", en: "Check policy, work in the open and pick one main tool; avoid tool collecting and shadow use." },
+        ],
+        {
+          zh: "写下你岗位最耗时的一个流程，以及 60 天四个阶段各一个可交付成果。",
+          en: "Write down your most time-consuming workflow and one deliverable for each of the four phases.",
+        },
+        "15 min",
+        {
+          name: { zh: "WaytoAGI · 60 天 AI 担当", en: "WaytoAGI · AI person in 60 days" },
+          url: "https://waytoagi.feishu.cn/wiki/P5vnwXDQ7in2ApkNlh1cT5J4nje",
+        },
+        { zh: "应用", en: "Apply" },
+      ),
+      seed(
+        "s7-2",
+        { zh: "Agent 学习路线：会用 → 会搭 → 读懂 Harness", en: "Agent path: use it, build it, read the harness" },
+        {
+          zh: "把 Anthropic 的官方资料排成三层：先让 Agent 稳定干活，再理解怎么拼起来，最后看懂 Harness 如何管理上下文与验证。",
+          en: "Sequence Anthropic's material into three layers: use agents reliably, understand how they are assembled, then read how a harness manages context and verification.",
+        },
+        [
+          { zh: "三层递进：会用、会搭、读懂 Harness，每一层都要有一个动手产物。", en: "Three layers, each with a hands-on artifact." },
+          { zh: "学方法别抄产品；具体功能会过时，任务描述、工具与验证可迁移。", en: "Learn methods, not products; task framing, tools and verification transfer." },
+          { zh: "每读一层做一个动作：项目说明、最小 Skill、长任务进度文件。", en: "One action per layer: project brief, minimal skill, progress file for a long task." },
+        ],
+        {
+          zh: "选一个重复任务，写一份项目说明，交给 Agent 连续跑三次并记录失败点。",
+          en: "Pick a recurring task, write a project brief, run it three times and log failure points.",
+        },
+        "16 min",
+        {
+          name: { zh: "WaytoAGI · Agent 新手路线", en: "WaytoAGI · Agent starter path" },
+          url: "https://waytoagi.feishu.cn/wiki/MLQDwCfHRiYfLck9QpBcPn0anPg",
+        },
+        { zh: "理解", en: "Understand" },
+      ),
+      seed(
+        "s7-3",
+        { zh: "多智能体编排器：四个真正的工程问题", en: "Multi-agent orchestrators: four real engineering problems" },
+        {
+          zh: "编排工具不是更聪明的 Agent，而是解决跨 Harness 协作。难点在能力注入、通信、状态容错与上下文交接。",
+          en: "An orchestrator is not a smarter agent; it solves cross-harness collaboration: capability injection, messaging, state, context hand-off.",
+        },
+        [
+          { zh: "先区分 Agent Harness 与编排工具：前者管单框架，后者包住多个隔离框架。", en: "Separate agent harnesses from orchestration tools: one framework versus many isolated ones." },
+          { zh: "四个问题：能力注入、Agent 间通信、状态与容错、上下文交接。", en: "Four problems: capability injection, messaging, state and recovery, context hand-off." },
+          { zh: "MCP 注册工具与 CLI + Skill 读手册，是两种能力注入路线。", en: "MCP tool registration and CLI plus skill manuals are two injection routes." },
+        ],
+        {
+          zh: "画一张两个 Agent 协作的流程图，标出每一步的输入、输出、失败处理和人工确认点。",
+          en: "Draw a two-agent workflow with inputs, outputs, failure handling and human checkpoints.",
+        },
+        "14 min",
+        {
+          name: { zh: "WaytoAGI · 多智能体编排器", en: "WaytoAGI · Multi-agent orchestrator" },
+          url: "https://waytoagi.feishu.cn/wiki/Msu1wKdWBikazRkgldPcK6FhnQf",
+        },
+        { zh: "分析", en: "Analyze" },
+      ),
+      seed(
+        "s7-4",
+        { zh: "常驻 Agent：五个外围原语", en: "Always-on agents: five primitives" },
+        {
+          zh: "常驻不是一直运行，而是事件唤醒、短 run、状态外置。用 inbox、timers、memory、permissions、outbox 五个原语搭起来。",
+          en: "Always-on is not constant running; it is event wake-ups, short runs and external state, built from five primitives.",
+        },
+        [
+          { zh: "常驻 Agent = 不变的 Agent loop + 五个外围原语。", en: "Always-on agent = unchanged loop plus five outer primitives." },
+          { zh: "大部分时间休眠；事件唤醒后跑一个短 run，把状态写回外部存储。", en: "Mostly asleep; wake on an event, run briefly, persist state externally." },
+          { zh: "最难是权限和发送量：先安静，再逐步赢得用户注意力。", en: "Permissions and send volume are hardest: start quiet, earn attention gradually." },
+        ],
+        {
+          zh: "设计一个“每天检查一次、需要时通知我”的小 Agent，写出五个原语分别放在哪里。",
+          en: "Design a daily-check agent that notifies only when needed, and place each of the five primitives.",
+        },
+        "15 min",
+        {
+          name: { zh: "WaytoAGI · 常驻 Agent 架构", en: "WaytoAGI · Always-on agent architecture" },
+          url: "https://waytoagi.feishu.cn/wiki/PrzJwGk0DifDIjk7TCocmyvsnsg",
+        },
+        { zh: "分析", en: "Analyze" },
+      ),
+      seed(
+        "s7-5",
+        { zh: "Computer Use 与 Browser Use：AI 怎么操作电脑", en: "Computer Use and Browser Use: how AI operates a computer" },
+        {
+          zh: "有 API 用 API；没有 API 才用图形界面。Browser Use 管网页更稳，Computer Use 管整个桌面但风险更高。",
+          en: "Use APIs when available; fall back to GUIs. Browser Use is steadier for web pages; Computer Use covers the desktop but carries more risk.",
+        },
+        [
+          { zh: "Computer Use 操作整个桌面，Browser Use 是其子集，只操作网页。", en: "Computer Use controls the desktop; Browser Use is a web-only subset." },
+          { zh: "浏览器有 DOM 和调试协议，比桌面更稳；登录态、验证码、不可信网页是主要风险。", en: "Browsers offer DOM and debugging protocols; sessions, CAPTCHAs and untrusted pages are the risks." },
+          { zh: "登录、支付、删除等高风险动作必须保留人工节点。", en: "Login, payment and deletion need human checkpoints." },
+        ],
+        {
+          zh: "列出一个你常做的无 API 网页任务，标出哪些步骤可以自动、哪些必须人工确认。",
+          en: "List a recurring web task without an API and mark which steps can be automated or need approval.",
+        },
+        "13 min",
+        {
+          name: { zh: "WaytoAGI · Computer Use", en: "WaytoAGI · Computer Use" },
+          url: "https://waytoagi.feishu.cn/wiki/XY1vwDQbciGC3Nkjb0dcFawznSe",
+        },
+        { zh: "理解", en: "Understand" },
+      ),
+      seed(
+        "s7-6",
+        { zh: "企业 Agent 做减法：薄 Harness 与四把锁", en: "Enterprise agents: thin harnesses and four locks" },
+        {
+          zh: "模型变强后，厚提示词和多余子智能体会从扶手变成绊脚石。保留任务、验收与预算/权限/合规/验收四把锁。",
+          en: "As models get stronger, thick prompts and extra sub-agents become obstacles. Keep the task, acceptance and four locks.",
+        },
+        [
+          { zh: "厚 Harness 适合弱模型；强模型更需要薄外壳。", en: "Thick harnesses suit weak models; strong models need thin shells." },
+          { zh: "上下文当内存不当仓库；格式用模型读得懂的代码和网页。", en: "Treat context as memory, not storage; use formats models read well." },
+          { zh: "先建评测集再删功能；钱、权限、合规继续留人把关。", en: "Build evals before deleting; keep humans on money, permissions and compliance." },
+        ],
+        {
+          zh: "找一段你写得很厚的提示词，删掉“教模型一步步做”的部分，只留目标、边界和验收，再跑一次评测。",
+          en: "Take a thick prompt, remove step-by-step instructions, keep goal, boundaries and acceptance, then rerun evals.",
+        },
+        "15 min",
+        {
+          name: { zh: "WaytoAGI · 企业 Agent 做减法", en: "WaytoAGI · Simplifying enterprise agents" },
+          url: "https://waytoagi.feishu.cn/wiki/KOdEwjz3iiHpOKkaWHHc7LApnGe",
+        },
+        { zh: "评价", en: "Evaluate" },
+      ),
+      seed(
+        "s7-7",
+        { zh: "AI 编程下半场：评审、测试与验收", en: "AI coding's second half: review, testing, acceptance" },
+        {
+          zh: "写代码越来越便宜，真正贵的是评审、测试和验收。用机器做第一轮审查，用自家历史仓库当考卷。",
+          en: "Writing code is cheap; review, testing and acceptance are expensive. Use machine-first review and your own history as the exam.",
+        },
+        [
+          { zh: "瓶颈已经从写代码搬到评审、测试、验收。", en: "The bottleneck moved from writing to review, testing and acceptance." },
+          { zh: "机器做第一轮审查，自家历史 bug 当评测集，变异测试守测试质量。", en: "Machine-first review, historical bugs as evals, mutation testing for test quality." },
+          { zh: "评测未跑通前，不要升级更贵模型或放开多智能体并发。", en: "Do not upgrade models or scale concurrency before evals pass." },
+        ],
+        {
+          zh: "收集 20 个历史 bug，建一个回归集；让 AI 修一个，机器先审，你再抽检。",
+          en: "Collect 20 historical bugs as a regression set; have AI fix one, machine-review, then spot-check.",
+        },
+        "16 min",
+        {
+          name: { zh: "WaytoAGI · AI 编程下半场", en: "WaytoAGI · AI coding's second half" },
+          url: "https://waytoagi.feishu.cn/wiki/I2N7wnS2fipGttkqr5TcllplnTe",
+        },
+        { zh: "评价", en: "Evaluate" },
+      ),
+      seed(
+        "s7-8",
+        { zh: "AI 写作 7 步：人机分工与本地优先", en: "Seven-step AI writing: division of labor, local first" },
+        {
+          zh: "人负责创意、判断与真实材料，AI 负责素材、整理与批量执行。用一份本地 Markdown 驱动多平台发布。",
+          en: "Humans own ideas, judgment and real material; AI handles sourcing, organizing and batch execution. One local Markdown source drives every platform.",
+        },
+        [
+          { zh: "选题与创意不交给 AI；真实经历是文章不可替代的部分。", en: "Do not outsource topic and ideas; lived experience cannot be replaced." },
+          { zh: "七步：选题 → 素材 → 行文 → 真实材料 → 配图 → 去 AI 味 → 多平台发布。", en: "Seven steps from topic to sourcing, drafting, real material, images, de-AI-ing and publishing." },
+          { zh: "本地单一源文件，多平台只做适配，不做多份维护。", en: "One local source file; platforms only adapt it." },
+        ],
+        {
+          zh: "按七步写一篇 800 字短文，至少补充一个只有你知道的真实细节。",
+          en: "Write an 800-word piece through the seven steps, adding at least one detail only you know.",
+        },
+        "16 min",
+        {
+          name: { zh: "WaytoAGI · AI 写作指南", en: "WaytoAGI · AI writing guide" },
+          url: "https://waytoagi.feishu.cn/wiki/YTrrwuxYIiet4PkxH8tcc1ZXn9c",
+        },
+        { zh: "创造", en: "Create" },
+      ),
+      seed(
+        "s7-9",
+        { zh: "AI 视频流水线：六个工具串起来", en: "An AI video pipeline: six tools in a line" },
+        {
+          zh: "画面、视频、声音、后期分别交给最擅长的工具，再用 Claude Code 做路由与调度。风格统一和声音重做是关键。",
+          en: "Give image, video, sound and post-production to the best tools, then route them with Claude Code. Style consistency and rebuilt sound matter most.",
+        },
+        [
+          { zh: "工具链：MJ 出图、Seedance 生成视频、Suno 配乐、豆包音效、Bandit 拆音轨、ffmpeg 后期。", en: "MJ, Seedance, Suno, Doubao audio, Bandit and ffmpeg each own one step." },
+          { zh: "风格统一靠 MJ 风格码与情绪板；视频自带声音经常要拆开重做。", en: "Style codes and moodboards keep visuals consistent; built-in audio often needs rebuilding." },
+          { zh: "机位、运镜、焦点、光线可以直接写进提示词。", en: "Camera position, movement, focus and lighting can go straight into prompts." },
+        ],
+        {
+          zh: "写一张 5 个镜头的镜头表，每个镜头标明景别、机位、光线和时长。",
+          en: "Write a five-shot list with framing, camera position, lighting and duration for each.",
+        },
+        "18 min",
+        {
+          name: { zh: "WaytoAGI · AI 视频制作实践", en: "WaytoAGI · AI video production" },
+          url: "https://waytoagi.feishu.cn/wiki/SSJnwNCrEiwzTAklDQgceFgJnyh",
+        },
+        { zh: "创造", en: "Create" },
+      ),
+      seed(
+        "s7-10",
+        { zh: "Google 视频五条路径：先选对，再开拍", en: "Five Google video paths: choose first, then shoot" },
+        {
+          zh: "Neon 不出视频，真正出视频的是 Omni Flash 1.2 与 Veo 3.1 Lite。按“真实感/代码动画”和“是否碰代码”选路径。",
+          en: "Neon does not generate video; Omni Flash 1.2 and Veo 3.1 Lite do. Choose by realism versus code animation and whether you touch code.",
+        },
+        [
+          { zh: "Gemini 4 Neon 主要输出文字和代码，不出视频。", en: "Gemini 4 Neon outputs text and code, not video." },
+          { zh: "五条路径：Gemini App、Flow、Neon 代码动画、Antigravity、Colab。", en: "Five paths: Gemini App, Flow, Neon code animation, Antigravity and Colab." },
+          { zh: "按是否碰代码、要真实感还是代码动画来选，不要按名字选。", en: "Choose by code and output type, not by product name." },
+        ],
+        {
+          zh: "用一个 15 秒片头需求，分别写出 App 路径与 Neon 代码动画路径的做法和成本。",
+          en: "For a 15-second intro, outline the App path and the Neon code-animation path with costs.",
+        },
+        "14 min",
+        {
+          name: { zh: "WaytoAGI · Google 视频生成", en: "WaytoAGI · Google video generation" },
+          url: "https://waytoagi.feishu.cn/wiki/Xp84wFOV2iYoO6kkK6tcsBYdnef",
+        },
+        { zh: "理解", en: "Understand" },
+      ),
+      seed(
+        "s7-11",
+        { zh: "NotebookLM 长文蒸馏：把资料炼成写作 Skill", en: "NotebookLM distillation: turn sources into a writing skill" },
+        {
+          zh: "用 NotebookLM 建作者资产库，通过 MCP 接入 Agent，再把内容风格、封面与配图风格蒸馏成可复用的写作 Skill。",
+          en: "Build an author corpus in NotebookLM, connect it through MCP, and distill content, cover and illustration style into a reusable writing skill.",
+        },
+        [
+          { zh: "双弹匣：NotebookLM 管资料，Gemini 4 管多模态理解与写作。", en: "Two magazines: NotebookLM for sources, Gemini 4 for multimodal understanding and writing." },
+          { zh: "官方 MCP 只返回来源元数据，正文、封面与配图要靠多模态 Agent 回抓。", en: "The official MCP returns source metadata only; a multimodal agent must fetch body, cover and images." },
+          { zh: "蒸馏的是结构、语气与论证方式，不是复制原文句子。", en: "Distill structure, tone and argument, not sentences." },
+        ],
+        {
+          zh: "选一位你喜欢的作者，收集 10 篇文章，写出 5 条可复用的风格规则，而不是摘抄句子。",
+          en: "Pick an author, collect ten pieces, and write five reusable style rules instead of copying sentences.",
+        },
+        "16 min",
+        {
+          name: { zh: "WaytoAGI · NotebookLM 蒸馏", en: "WaytoAGI · NotebookLM distillation" },
+          url: "https://waytoagi.feishu.cn/wiki/ZRmVwMDuMirHgOkgWqbcini2n1e",
+        },
+        { zh: "创造", en: "Create" },
+      ),
+      seed(
+        "s7-12",
+        { zh: "快速学习陌生领域：六步降维理解法", en: "Learn a strange field: a six-step reduction" },
+        {
+          zh: "不要一上来啃长文。先用科普动画立轮廓，再用互动网页和流程图摸机制，最后用大白话与联想记忆固定。",
+          en: "Do not start with long papers. Use explainer animation for the outline, interactive pages and diagrams for mechanism, plain language and associations for retention.",
+        },
+        [
+          { zh: "理解度 25% 靠科普动画，50% 靠互动网页，75% 靠可动流程图，100% 靠纯文字人话。", en: "Animation gets you to 25%, interaction to 50%, diagrams to 75%, plain text to 100%." },
+          { zh: "用记忆宫殿和任务分组，把对话、文件、疑问归到同一主题。", en: "Use memory palaces and task groups to keep conversations, files and questions together." },
+          { zh: "最后做一次跨目录联想串讲，把新知识绑到旧知识上。", en: "Finish with a cross-folder associative recap tying new knowledge to old." },
+        ],
+        {
+          zh: "选一个你一直没懂的概念，按六步各做一个产物，最后用 100 字讲给外行听。",
+          en: "Pick a concept you never understood, make one artifact per step, and explain it in 100 words to a layperson.",
+        },
+        "15 min",
+        {
+          name: { zh: "WaytoAGI · 快速学习陌生领域", en: "WaytoAGI · Learning a new field" },
+          url: "https://waytoagi.feishu.cn/wiki/YPmKw5is6iyGgjkR0fzcWcPYnIb",
+        },
+        { zh: "应用", en: "Apply" },
+      ),
+    ],
+  },
 ];
 
 const groupOf = (id: string) =>
@@ -1320,7 +1612,7 @@ export const courseParts: CoursePart[] = [
   }),
   {
     id: "curated",
-    num: { zh: "精选 08", en: "Curated 08" },
+    num: { zh: "精选 09", en: "Curated 09" },
     title: {
       zh: "精选聚合：全网只留最值得读的",
       en: "Curated: only the best from across the web",
