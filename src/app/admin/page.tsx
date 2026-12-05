@@ -13,12 +13,13 @@ import {
   Save,
   Settings,
   ShieldCheck,
+  Sparkles,
   Trash2,
   Users,
 } from "lucide-react";
 import { Logo } from "@/components/Logo";
 import { useApp } from "@/components/Providers";
-import type { NewsSource, SiteConfig } from "@/data/site";
+import type { NewsSource, ResourceSource, SiteConfig } from "@/data/site";
 
 interface Stats {
   users: number;
@@ -26,6 +27,8 @@ interface Stats {
   progress: number;
   lessons: number;
   creators: number;
+  resources: number;
+  resourceSources: number;
 }
 
 type Phase = "checking" | "login" | "ready";
@@ -209,6 +212,33 @@ export default function AdminPage() {
     setCfg((c) => (c ? { ...c, sources: c.sources.filter((_, i) => i !== index) } : c));
   };
 
+  const updateResourceSource = (index: number, p: Partial<ResourceSource>) => {
+    setCfg((c) => {
+      if (!c) return c;
+      const resourceSources = c.resourceSources.map((s, i) => (i === index ? { ...s, ...p } : s));
+      return { ...c, resourceSources };
+    });
+  };
+
+  const addResourceSource = () => {
+    setCfg((c) => {
+      if (!c) return c;
+      const source: ResourceSource = {
+        id: `res-${Date.now()}`,
+        name: lang === "zh" ? "新学习源" : "New source",
+        type: "rss",
+        url: "",
+        enabled: true,
+        limit: 10,
+      };
+      return { ...c, resourceSources: [...c.resourceSources, source] };
+    });
+  };
+
+  const removeResourceSource = (index: number) => {
+    setCfg((c) => (c ? { ...c, resourceSources: c.resourceSources.filter((_, i) => i !== index) } : c));
+  };
+
   if (phase === "checking") {
     return (
       <div className="container-x flex min-h-[60vh] items-center justify-center gap-2 text-sm text-muted">
@@ -273,7 +303,7 @@ export default function AdminPage() {
 
   const statCards = [
     { icon: BookOpen, label: t("admin.lessons"), value: stats?.lessons ?? 0 },
-    { icon: Users, label: t("admin.creators"), value: stats?.creators ?? 0 },
+    { icon: BarChart3, label: pick({ zh: "学习资源", en: "Resources" }), value: stats?.resources ?? 0 },
     { icon: Users, label: pick({ zh: "注册用户", en: "Users" }), value: stats?.users ?? 0 },
     { icon: Rss, label: t("admin.newsCount"), value: stats?.news ?? 0 },
   ];
@@ -488,6 +518,97 @@ export default function AdminPage() {
           </p>
         </section>
       </div>
+
+      <section className="card mt-6 p-5">
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h2 className="flex items-center gap-2 text-sm font-semibold">
+              <Sparkles size={15} className="text-accent" />
+              {pick({ zh: "学习资源采集源", en: "Learning resource sources" })}
+            </h2>
+            <p className="mt-1 text-[10.5px] text-muted/55">
+              {pick({
+                zh: `当前资源库 ${stats?.resources ?? 0} 篇 · 来自 ${stats?.resourceSources ?? 0} 个来源。保存后由采集任务读取配置。`,
+                en: `${stats?.resources ?? 0} resources from ${stats?.resourceSources ?? 0} sources. The crawler reads this config after saving.`,
+              })}
+            </p>
+          </div>
+          <button onClick={addResourceSource} className="inline-flex items-center gap-1 text-[11px] text-accent hover:underline">
+            <Plus size={12} />
+            {pick({ zh: "添加学习源", en: "Add source" })}
+          </button>
+        </div>
+
+        <div className="mt-3 grid gap-2 lg:grid-cols-2">
+          {cfg.resourceSources.map((s, i) => (
+            <div key={s.id} className="rounded-xl border border-line/[0.08] p-3">
+              <div className="flex items-center gap-2">
+                <button
+                  type="button"
+                  onClick={() => updateResourceSource(i, { enabled: !s.enabled })}
+                  className={`grid h-5 w-5 shrink-0 place-items-center rounded-md border transition-colors ${
+                    s.enabled
+                      ? "border-transparent bg-gradient-to-br from-accent to-accent2 text-[#06121a]"
+                      : "border-line/20 text-transparent"
+                  }`}
+                  aria-label={t("admin.enabled")}
+                >
+                  <Check size={11} strokeWidth={4} />
+                </button>
+                <input
+                  value={s.name}
+                  onChange={(e) => updateResourceSource(i, { name: e.target.value })}
+                  className="field !w-auto min-w-0 flex-1 !px-2.5 !py-1.5 text-xs"
+                  placeholder="Name"
+                />
+                <select
+                  value={s.type}
+                  onChange={(e) =>
+                    updateResourceSource(i, {
+                      type: e.target.value as ResourceSource["type"],
+                    })
+                  }
+                  className="field !w-auto !px-2 !py-1.5 text-[11px]"
+                >
+                  <option value="feishu">{pick({ zh: "飞书", en: "Feishu" })}</option>
+                  <option value="rss">RSS</option>
+                  <option value="web">{pick({ zh: "网页", en: "Web" })}</option>
+                  <option value="x">X</option>
+                </select>
+                <input
+                  type="number"
+                  min={1}
+                  max={200}
+                  value={s.limit ?? 10}
+                  onChange={(e) => updateResourceSource(i, { limit: Number(e.target.value) })}
+                  className="field !w-16 !px-2 !py-1.5 text-center text-[11px]"
+                  aria-label="limit"
+                />
+                <button
+                  onClick={() => removeResourceSource(i)}
+                  className="grid h-7 w-7 shrink-0 place-items-center rounded-md text-muted/50 hover:bg-red-500/10 hover:text-red-500"
+                  aria-label="remove"
+                >
+                  <Trash2 size={13} />
+                </button>
+              </div>
+              <input
+                value={s.url}
+                onChange={(e) => updateResourceSource(i, { url: e.target.value })}
+                className="field mt-2 !px-2.5 !py-1.5 font-mono text-[10.5px]"
+                placeholder="https://waytoagi.feishu.cn/wiki/... / https://x.com/handle"
+              />
+            </div>
+          ))}
+        </div>
+
+        <p className="mt-3 text-[10.5px] leading-relaxed text-muted/50">
+          {pick({
+            zh: "采集任务：npm run crawl（可加 --skip-feishu）。飞书源需要本机 lark-cli 登录；X 源使用公开镜像读取，仅采集长文与课程类内容并自动去重、打分、打标签。",
+            en: "Run npm run crawl (optionally --skip-feishu). Feishu needs local lark-cli auth; X uses a public mirror and only long-form posts are kept, then deduped, scored and tagged.",
+          })}
+        </p>
+      </section>
 
       <div className="mt-6 flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-line/[0.08] bg-panel/40 px-5 py-4">
         <p className="flex items-center gap-2 text-[11px] text-muted/60">

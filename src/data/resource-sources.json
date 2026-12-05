@@ -1,0 +1,130 @@
+[
+  {
+    "id": "waytoagi",
+    "name": "通往 AGI 之路 · 学习目录",
+    "type": "feishu",
+    "url": "https://waytoagi.feishu.cn/wiki/RpWvw3R8BiVVD6kfcSwcQcGznSb",
+    "enabled": true,
+    "limit": 10
+  },
+  {
+    "id": "waytoagi-main",
+    "name": "通往 AGI 之路",
+    "type": "feishu",
+    "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e",
+    "enabled": true,
+    "limit": 60
+  },
+  {
+    "id": "openai",
+    "name": "OpenAI Blog",
+    "type": "rss",
+    "url": "https://openai.com/blog/rss.xml",
+    "enabled": true,
+    "limit": 6
+  },
+  {
+    "id": "huggingface",
+    "name": "Hugging Face Blog",
+    "type": "rss",
+    "url": "https://huggingface.co/blog/feed.xml",
+    "enabled": true,
+    "limit": 8
+  },
+  {
+    "id": "googleai",
+    "name": "Google AI Blog",
+    "type": "rss",
+    "url": "https://blog.google/technology/ai/rss/",
+    "enabled": true,
+    "limit": 6
+  },
+  {
+    "id": "simonwillison",
+    "name": "Simon Willison",
+    "type": "rss",
+    "url": "https://simonwillison.net/atom/everything/",
+    "enabled": true,
+    "limit": 8
+  },
+  {
+    "id": "lilianweng",
+    "name": "Lilian Weng",
+    "type": "rss",
+    "url": "https://lilianweng.github.io/index.xml",
+    "enabled": true,
+    "limit": 6
+  },
+  {
+    "id": "eugeneyan",
+    "name": "Eugene Yan",
+    "type": "rss",
+    "url": "https://eugeneyan.com/rss/",
+    "enabled": true,
+    "limit": 6
+  },
+  {
+    "id": "sebastianraschka",
+    "name": "Sebastian Raschka",
+    "type": "rss",
+    "url": "https://magazine.sebastianraschka.com/feed",
+    "enabled": true,
+    "limit": 5
+  },
+  {
+    "id": "thegradient",
+    "name": "The Gradient",
+    "type": "rss",
+    "url": "https://thegradient.pub/rss/",
+    "enabled": true,
+    "limit": 5
+  },
+  {
+    "id": "msresearch",
+    "name": "Microsoft Research",
+    "type": "rss",
+    "url": "https://www.microsoft.com/en-us/research/feed/",
+    "enabled": true,
+    "limit": 5
+  },
+  {
+    "id": "qbitai",
+    "name": "量子位",
+    "type": "rss",
+    "url": "https://www.qbitai.com/feed",
+    "enabled": false,
+    "limit": 8
+  },
+  {
+    "id": "x-karpathy",
+    "name": "Andrej Karpathy · X",
+    "type": "x",
+    "url": "https://x.com/karpathy",
+    "enabled": true,
+    "limit": 8
+  },
+  {
+    "id": "x-AndrewYNg",
+    "name": "Andrew Ng · X",
+    "type": "x",
+    "url": "https://x.com/AndrewYNg",
+    "enabled": true,
+    "limit": 6
+  },
+  {
+    "id": "x-akshay",
+    "name": "Akshay Pachaar · X",
+    "type": "x",
+    "url": "https://x.com/akshay_pachaar",
+    "enabled": true,
+    "limit": 6
+  },
+  {
+    "id": "x-sama",
+    "name": "Sam Altman · X",
+    "type": "x",
+    "url": "https://x.com/sama",
+    "enabled": false,
+    "limit": 6
+  }
+]

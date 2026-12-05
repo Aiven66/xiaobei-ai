@@ -98,6 +98,14 @@ function parse(markdown: string): Block[] {
       continue;
     }
 
+    if (line.startsWith("# ")) {
+      h2 += 1;
+      h3 = 0;
+      blocks.push({ type: "h2", text: line.slice(2), id: `sec-${h2}` });
+      i += 1;
+      continue;
+    }
+
     if (line.startsWith("## ")) {
       h2 += 1;
       h3 = 0;
@@ -174,6 +182,10 @@ function parse(markdown: string): Block[] {
       lines[i].trim() !== "---"
     ) {
       buf.push(lines[i].trim());
+      i += 1;
+    }
+    if (buf.length === 0) {
+      buf.push(line);
       i += 1;
     }
     blocks.push({ type: "p", text: buf.join(" ") });

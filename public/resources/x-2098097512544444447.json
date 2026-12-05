@@ -1,0 +1,6 @@
+{
+  "id": "x-2098097512544444447",
+  "title": "We're publishing our most detailed threat intelligence report to date.",
+  "content": "# Andrej Karpathy · X\n\n> Anthropic (@AnthropicAI) · 2026-09-10\n\nWe're publishing our most detailed threat intelligence report to date.\n\nIt covers how people tried to misuse Claude—for cyberattacks, influence operations, surveillance, biology, and building weapons—and how we found and stopped them.\n\nWe disrupted every operation in the report, and used the lessons from them to strengthen our safeguards. Where appropriate, we also shared what we found with authorities and other AI companies.\n\nThese cases are not typical: we’re highlighting some of the most sophisticated misuse we’ve seen. But they’re especially important to discuss, because they show us where AI misuse is headed, where our safeguards work, and where they need to improve.\n\nWe’re publishing this report so others can spot the same activity on their own platforms, and so we can give the public a clearer view of how emerging threats develop.\n\nRead the report: https://www.anthropic.com/threat-intelligence-report-september-2026\n\n[查看原帖](https://x.com/AnthropicAI/status/2098097512544444447)",
+  "sourceUrl": "https://x.com/AnthropicAI/status/2098097512544444447"
+}

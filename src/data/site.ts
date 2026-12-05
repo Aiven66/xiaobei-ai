@@ -1,4 +1,5 @@
 import type { LText } from "@/lib/types";
+import resourceSourceDefaults from "./resource-sources.json";
 
 export interface NewsSource {
   id: string;
@@ -6,6 +7,17 @@ export interface NewsSource {
   type: "hn" | "rss";
   url: string;
   enabled: boolean;
+}
+
+/** 学习资源采集源：飞书知识库 / RSS / 普通网页 / X 账号或推文 */
+export interface ResourceSource {
+  id: string;
+  name: string;
+  type: "feishu" | "rss" | "web" | "x";
+  url: string;
+  enabled: boolean;
+  /** 单源单次最多抓取条数 */
+  limit?: number;
 }
 
 export interface SiteConfig {
@@ -18,6 +30,7 @@ export interface SiteConfig {
   showLeaderboard: boolean;
   featuredLessonSlugs: string[];
   sources: NewsSource[];
+  resourceSources: ResourceSource[];
 }
 
 export const defaultSources: NewsSource[] = [
@@ -51,6 +64,9 @@ export const defaultSources: NewsSource[] = [
   },
 ];
 
+export const defaultResourceSources: ResourceSource[] =
+  resourceSourceDefaults as ResourceSource[];
+
 export const defaultConfig: SiteConfig = {
   siteName: { zh: "小北学AI", en: "Xiaobei AI" },
   tagline: {
@@ -77,6 +93,7 @@ export const defaultConfig: SiteConfig = {
     "build-a-product",
   ],
   sources: defaultSources,
+  resourceSources: defaultResourceSources,
 };
 
 export const siteMeta = {

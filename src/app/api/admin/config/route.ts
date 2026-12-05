@@ -2,9 +2,10 @@ import { NextResponse } from "next/server";
 import { getAdmin } from "@/lib/admin-auth";
 import { getConfig, saveConfig } from "@/lib/config";
 import { supabaseAdmin, TABLES } from "@/lib/db";
-import { defaultConfig, type NewsSource, type SiteConfig } from "@/data/site";
+import { defaultConfig, type NewsSource, type ResourceSource, type SiteConfig } from "@/data/site";
 import { courseStats } from "@/data/course";
 import { creators } from "@/data/creators";
+import { resourceStats } from "@/data/resources";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -22,6 +23,8 @@ async function stats() {
     progress: progress.count ?? 0,
     lessons: courseStats.lessons,
     creators: creators.length,
+    resources: resourceStats.total,
+    resourceSources: resourceStats.sources,
   };
 }
 
@@ -61,6 +64,26 @@ function normalizeSources(value: unknown): NewsSource[] | undefined {
   return clean.length > 0 ? clean : defaultConfig.sources;
 }
 
+function normalizeResourceSources(value: unknown): ResourceSource[] | undefined {
+  if (!Array.isArray(value)) return undefined;
+  const clean = value
+    .filter((s) => s && typeof s === "object")
+    .map((s, i) => {
+      const row = s as Record<string, unknown>;
+      const type = row.type === "feishu" || row.type === "x" || row.type === "web" ? row.type : "rss";
+      return {
+        id: typeof row.id === "string" && row.id ? row.id.slice(0, 60) : `resource-${i + 1}`,
+        name: typeof row.name === "string" ? row.name.slice(0, 60) : "Source",
+        type: type as ResourceSource["type"],
+        url: typeof row.url === "string" ? row.url.trim().slice(0, 500) : "",
+        enabled: row.enabled !== false,
+        limit: Math.min(200, Math.max(1, Number(row.limit) || 10)),
+      };
+    })
+    .filter((s) => s.url.startsWith("http"));
+  return clean.length > 0 ? clean : undefined;
+}
+
 export async function POST(req: Request) {
   const admin = await getAdmin();
   if (!admin) return NextResponse.json({ error: "unauthorized" }, { status: 401 });
@@ -98,6 +121,9 @@ export async function POST(req: Request) {
 
   const sources = normalizeSources(body.sources);
   if (sources) patch.sources = sources;
+
+  const resourceSources = normalizeResourceSources(body.resourceSources);
+  if (resourceSources) patch.resourceSources = resourceSources;
 
   try {
     const config = await saveConfig(patch);

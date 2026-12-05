@@ -38,6 +38,7 @@ import { LessonQuiz } from "@/components/LessonQuiz";
 import { LessonNotes } from "@/components/LessonNotes";
 import { CourseAssistant } from "@/components/CourseAssistant";
 import { StudyPlanCard } from "@/components/StudyPlanCard";
+import { ForYou } from "@/components/ForYou";
 import { useLearning } from "@/components/useLearning";
 import { stageProjects } from "@/data/projects";
 import { pad } from "@/lib/format";
@@ -267,6 +268,7 @@ function Overview({ onStart, done }: { onStart: (id: string) => void; done: Set<
         </div>
       </div>
 
+      <ForYou />
       <StudyPlanCard onStart={onStart} done={done} />
 
       <div className="mt-8 grid gap-3 sm:grid-cols-2">

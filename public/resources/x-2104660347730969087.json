@@ -1,0 +1,6 @@
+{
+  "id": "x-2104660347730969087",
+  "title": "The OpenAI-Hugging Face hack was enabled by weak sandboxing.",
+  "content": "# Andrew Ng · X\n\n> Andrew Ng (@AndrewYNg) · 2026-09-28\n\nThe OpenAI-Hugging Face hack was enabled by weak sandboxing. It is great that Nvidia is releasing open source tools for sandboxing AI agents. OpenWorker, our open-source agent harness supporting cybersecurity workflows, is proud to support this.\n\nA sandbox gives an agent limited permissions. OpenWorker is building on Nvidia OpenShell and will support running each agent's commands inside a sandbox. Only the files relevant to the task go in. Secret API keys, your web browser login credentials, the ability to access arbitrary websites, are inaccessible to the agent by default. These restrictions are implemented in deterministic code rather than by prompting an LLM, which can make mistakes or be susceptible to prompt injections. Further, all actions are logged for monitoring and audit.\n\nI'm grateful for @JensenHuang's leadership making AI agents more secure. OpenWorker (which @rohitcprasad and I are working on) will continue to improve security for agents.\n\n[查看原帖](https://x.com/AndrewYNg/status/2104660347730969087)",
+  "sourceUrl": "https://x.com/AndrewYNg/status/2104660347730969087"
+}
