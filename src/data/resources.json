@@ -519,6 +519,23 @@
     "publishedAt": "2024-08-03"
   },
   {
+    "id": "web-23b0b78bf306",
+    "title": "Can AI help build a healthier future?",
+    "summary": "Technical advancement is moving at such a rapid pace that it can be challenging to define the tomorrow we’re working toward. In The Shape of Things to Come, Mic",
+    "source": "Microsoft Research",
+    "sourceUrl": "https://www.microsoft.com/en-us/research/podcast/can-ai-help-build-a-healthier-future/",
+    "author": "Microsoft Research",
+    "tags": [
+      "Agent"
+    ],
+    "format": "长文",
+    "level": 1,
+    "chars": 30000,
+    "quality": 67,
+    "crawledAt": "2026-12-06",
+    "publishedAt": "2026-11-17"
+  },
+  {
     "id": "way-OKphwmVpBiA4nokRmO5cmvO4nfc",
     "title": "当智能越来越便宜，企业手里什么东西会越来越值钱？从行业经验到商业定价权【AIE观察07】",
     "summary": "当智能越来越便宜，企业手里什么东西会越来越值钱？从行业经验到商业定价权【AIE观察07】 🔗 原文链接：[https://mp.weixin.qq.com/s/BxTyrAsDvOOqz...](https://mp.weixin.qq.com/s/BxTyrAsDvOOqze4b3aQTNQ?scene=1&click_id=1925209519) iaiuse · 公众号",
@@ -1213,6 +1230,40 @@
     "publishedAt": "2026-09-21"
   },
   {
+    "id": "x-2083749667410727319",
+    "title": "We're starting to leave the territory where you'd test an LLM by e.",
+    "summary": "Andrej Karpathy · X Andrej Karpathy (@karpathy) · 2026-08-02 We're starting to leave the territory where you'd test an LLM by e.g. \"create an svg of pelican on ",
+    "source": "Andrej Karpathy · X",
+    "sourceUrl": "https://x.com/karpathy/status/2083749667410727319",
+    "author": "Andrej Karpathy (@karpathy)",
+    "tags": [
+      "模型"
+    ],
+    "format": "文章",
+    "level": 1,
+    "chars": 1731,
+    "quality": 60,
+    "crawledAt": "2026-12-06",
+    "publishedAt": "2026-08-02"
+  },
+  {
+    "id": "x-2069547676849557725",
+    "title": "This is a new paradigm for interacting with Claude that is significantly more \"i",
+    "summary": "Andrej Karpathy · X Andrej Karpathy (@karpathy) · 2026-06-23 This is a new paradigm for interacting with Claude that is significantly more \"inline\" with all the",
+    "source": "Andrej Karpathy · X",
+    "sourceUrl": "https://x.com/karpathy/status/2069547676849557725",
+    "author": "Andrej Karpathy (@karpathy)",
+    "tags": [
+      "模型"
+    ],
+    "format": "文章",
+    "level": 1,
+    "chars": 979,
+    "quality": 60,
+    "crawledAt": "2026-12-06",
+    "publishedAt": "2026-06-23"
+  },
+  {
     "id": "x-2125779541952246039",
     "title": "I asked Claude to populate a Civilization-style game map with real data from the",
     "summary": "Andrej Karpathy · X Andrej Karpathy (@karpathy) · 2026-11-26 I asked Claude to populate a Civilization-style game map with real data from the US. Opus 5.5 downl",
@@ -1247,6 +1298,25 @@
     "publishedAt": "2026-11-01"
   },
   {
+    "id": "x-2125573832039891119",
+    "title": "Big moment for Local AI!",
+    "summary": "Akshay Pachaar · X Akshay 🚀 (@akshaypachaar) · 2026-11-25 Big moment for Local AI! running models locally always had one hard rule. if the weights didn't fit i",
+    "source": "Akshay Pachaar · X",
+    "sourceUrl": "https://x.com/akshay_pachaar/status/2125573832039891119",
+    "author": "Akshay 🚀 (@akshay_pachaar)",
+    "tags": [
+      "AI 编程",
+      "模型",
+      "提示词"
+    ],
+    "format": "文章",
+    "level": 1,
+    "chars": 3102,
+    "quality": 59,
+    "crawledAt": "2026-12-06",
+    "publishedAt": "2026-11-25"
+  },
+  {
     "id": "x-2098097512544444447",
     "title": "We're publishing our most detailed threat intelligence report to date.",
     "summary": "Andrej Karpathy · X Anthropic (@AnthropicAI) · 2026-09-10 We're publishing our most detailed threat intelligence report to date. It covers how people tried to m",
@@ -1264,6 +1334,44 @@
     "publishedAt": "2026-09-10"
   },
   {
+    "id": "web-83a0658b69c4",
+    "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
+    "summary": "At a glance When an AI model is asked to “forget” something, current tests mostly check with plain, straightforward questions. A model can pass those tests and ",
+    "source": "Microsoft Research",
+    "sourceUrl": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
+    "author": "Microsoft Research",
+    "tags": [
+      "提示词",
+      "模型",
+      "音频"
+    ],
+    "format": "长文",
+    "level": 1,
+    "chars": 10011,
+    "quality": 58,
+    "crawledAt": "2026-12-06",
+    "publishedAt": "2026-11-30"
+  },
+  {
+    "id": "x-2125947339739378081",
+    "title": "Google just showed why cache hits matter!",
+    "summary": "Akshay Pachaar · X Akshay 🚀 (@akshaypachaar) · 2026-11-26 Google just showed why cache hits matter! (cache-aware routing clearly explained) Varun Mohan from Go",
+    "source": "Akshay Pachaar · X",
+    "sourceUrl": "https://x.com/akshay_pachaar/status/2125947339739378081",
+    "author": "Akshay 🚀 (@akshay_pachaar)",
+    "tags": [
+      "提示词",
+      "Agent",
+      "模型"
+    ],
+    "format": "文章",
+    "level": 2,
+    "chars": 2734,
+    "quality": 58,
+    "crawledAt": "2026-12-06",
+    "publishedAt": "2026-11-26"
+  },
+  {
     "id": "web-cf4c73d79350",
     "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
     "summary": "As AI accelerates code production, it can become harder to stay on top of vulnerabilities across systems and workflows. Intuit and OpenAI collaborated to tackle",
@@ -1279,6 +1387,44 @@
     "quality": 58,
     "crawledAt": "2026-12-05",
     "publishedAt": "2026-12-03"
+  },
+  {
+    "id": "x-2080333504446108104",
+    "title": "Announcing OpenWorker!",
+    "summary": "Andrew Ng · X Andrew Ng (@AndrewYNg) · 2026-07-23 Announcing OpenWorker! An open-source agent that doesn't just chat with you, but delivers finished work -- lik",
+    "source": "Andrew Ng · X",
+    "sourceUrl": "https://x.com/AndrewYNg/status/2080333504446108104",
+    "author": "Andrew Ng (@AndrewYNg)",
+    "tags": [
+      "模型",
+      "Agent",
+      "AI 编程"
+    ],
+    "format": "文章",
+    "level": 2,
+    "chars": 1257,
+    "quality": 57,
+    "crawledAt": "2026-12-06",
+    "publishedAt": "2026-07-23"
+  },
+  {
+    "id": "x-2129197875880174051",
+    "title": "Another big update coming from China!",
+    "summary": "Akshay Pachaar · X Akshay 🚀 (@akshaypachaar) · 2026-12-05 Another big update coming from China! Running an agent on a laptop or phone forces a trade-off. A mod",
+    "source": "Akshay Pachaar · X",
+    "sourceUrl": "https://x.com/akshay_pachaar/status/2129197875880174051",
+    "author": "Akshay 🚀 (@akshay_pachaar)",
+    "tags": [
+      "模型",
+      "Agent",
+      "提示词"
+    ],
+    "format": "文章",
+    "level": 2,
+    "chars": 2310,
+    "quality": 57,
+    "crawledAt": "2026-12-06",
+    "publishedAt": "2026-12-05"
   },
   {
     "id": "x-2128475224190636051",
@@ -1336,6 +1482,60 @@
     "quality": 57,
     "crawledAt": "2026-12-05",
     "publishedAt": "2026-11-30"
+  },
+  {
+    "id": "x-2127047136789557369",
+    "title": "Looped transformers are probably the biggest breakthrough in model architecture",
+    "summary": "Akshay Pachaar · X Akshay 🚀 (@akshaypachaar) · 2026-11-29 Looped transformers are probably the biggest breakthrough in model architecture since MoEs. More and ",
+    "source": "Akshay Pachaar · X",
+    "sourceUrl": "https://x.com/akshay_pachaar/status/2127047136789557369",
+    "author": "Akshay 🚀 (@akshay_pachaar)",
+    "tags": [
+      "提示词",
+      "模型"
+    ],
+    "format": "文章",
+    "level": 1,
+    "chars": 2476,
+    "quality": 56,
+    "crawledAt": "2026-12-06",
+    "publishedAt": "2026-11-29"
+  },
+  {
+    "id": "x-2126673279369003451",
+    "title": "RAG vs.",
+    "summary": "Akshay Pachaar · X Akshay 🚀 (@akshaypachaar) · 2026-11-28 RAG vs. MeMo RAG, clearly explained! (brilliant new research from MIT) RAG is great, but it has a maj",
+    "source": "Akshay Pachaar · X",
+    "sourceUrl": "https://x.com/akshay_pachaar/status/2126673279369003451",
+    "author": "Akshay 🚀 (@akshay_pachaar)",
+    "tags": [
+      "模型"
+    ],
+    "format": "文章",
+    "level": 1,
+    "chars": 2355,
+    "quality": 56,
+    "crawledAt": "2026-12-06",
+    "publishedAt": "2026-11-28"
+  },
+  {
+    "id": "x-2126292505826398508",
+    "title": "Anthropic did something you'll regret ignoring:",
+    "summary": "Akshay Pachaar · X Akshay 🚀 (@akshaypachaar) · 2026-11-27 Anthropic did something you'll regret ignoring: In one experiment, they split agents by software deve",
+    "source": "Akshay Pachaar · X",
+    "sourceUrl": "https://x.com/akshay_pachaar/status/2126292505826398508",
+    "author": "Akshay 🚀 (@akshay_pachaar)",
+    "tags": [
+      "Agent",
+      "AI 编程",
+      "模型"
+    ],
+    "format": "文章",
+    "level": 2,
+    "chars": 2097,
+    "quality": 56,
+    "crawledAt": "2026-12-06",
+    "publishedAt": "2026-11-27"
   },
   {
     "id": "x-2128835706965651752",
