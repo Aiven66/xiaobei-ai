@@ -1,0 +1,6 @@
+{
+  "id": "x-2129327785533444505",
+  "title": "AI 原生开发，像 Anthropic 这样没什么历史包袱，Token 无限是摸索了很多经典实践的，其中软件生命周期相关的两篇推荐阅读：",
+  "content": "# 宝玉 · X\n\n> 宝玉 (@dotey) · 2026-12-05\n\nAI 原生开发，像 Anthropic 这样没什么历史包袱，Token 无限是摸索了很多经典实践的，其中软件生命周期相关的两篇推荐阅读：\n《The AI-native SDLC playbook》\n《How Anthropic secures its AI-native software development lifecycle》\n\n在软件工程中，无论你采用瀑布模型还是敏捷开发，每个软件项目或者迭代都有一个生命周期：计划、设计、构建（编码）、测试、部署和维护。\n\n以前构建是耗时最多成本最高的，但随着 AI 编程能力突飞猛进，构建成本大幅降低，时间也急剧缩短，但是其他阶段比如计划、设计、测试的时间并没有大幅缩短。\n\n这意味着其他阶段就成了瓶颈，需要相应的作出改变。\n\nAnthropic 的做法就是把整个周期接成一个环，每个阶段完成后通过文档和共享代码库传递给下一个阶段，让这个环能自动运转起来。\n\n一些规则放在 Skill 里面让 AI 遵守，同时要有 Hooks 在关键阶段让脚本去强制验证，确保 AI 严格遵守文档的约束。\n\n人的作用则变成了：\n1. 定方向：决定做什么和怎么做\n2. 验收：看 AI 做的结果对不对\n3. 把关（背锅）：一些敏感或重要的操作（比如生产环境的部署）要人确认\n4. 盯着环转的对不对：这个环的运转还是需要人盯着，有问题卡住了要及时排除，有问题也要调整。\n\n《The AI-native SDLC playbook》https://claude.com/resources/articles/the-ai-native-sdlc-playbook\n《How Anthropic secures its AI-native software development lifecycle》\nhttps://claude.com/resources/articles/how-anthropic-secures-its-ai-native-software-development-lifecycle\n\n[查看原帖](https://x.com/dotey/status/2129327785533444505)",
+  "sourceUrl": "https://x.com/dotey/status/2129327785533444505"
+}

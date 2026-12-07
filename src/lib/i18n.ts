@@ -6,6 +6,8 @@ export const dict = {
   "nav.projects": { zh: "实战项目", en: "Projects" },
   "nav.creators": { zh: "口碑榜单", en: "Creators" },
   "nav.news": { zh: "每日热点", en: "Daily AI" },
+  "nav.discover": { zh: "发现", en: "Discover" },
+  "nav.map": { zh: "学习地图", en: "Map" },
   "nav.search": { zh: "搜索", en: "Search" },
   "nav.login": { zh: "登录", en: "Sign in" },
   "nav.account": { zh: "我的学习", en: "My learning" },

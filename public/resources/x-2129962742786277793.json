@@ -1,0 +1,6 @@
+{
+  "id": "x-2129962742786277793",
+  "title": "MCP 解决了工具调用的统一标准",
+  "content": "# 宝玉 · X\n\n> 宝玉 (@dotey) · 2026-12-07\n\nMCP 解决了工具调用的统一标准\nSkill 解决了 LLM 专业领域技能不足的问题\nArtifacts 要解决的是所见即所得编辑以及 Agent 和人一起协作的问题。\n\n1. 所见即所得\n\nSkill 很好，但是它的结果除非你起个浏览器页面，否则看不到。\n\n比如你让 Agent 做一个视频，你希望马上就能看到做成了什么样子，而不是等半小时以上才看到最终成品视频，这时候想调整已经烧了很多 Token 了。\n\n2. Agent 和 人一起更好的协作\n\n比如说你让 Agent 帮你写一篇文章，你需要修改，最佳交互不是你截图或者写一堆提示词，而是像 word 里面的批注，写几句评论让 Agent 去修改，Agent 可以给你建议，并且 Agent 修改的记录在 History 里面可以查可以看。\n\n比如说团队设计师做好了设计稿，除了可以让 Agent 修改，还应该可以让团队其他同事在设计稿上评论批注给出反馈，最后设计师让 Agent 直接去基于批注去统一调整修改。\n\n3. Agent 友好的作品\n\n所有传统软件都是为人设计的，就算你加上 MCP，Agent 用起来并不一定顺手。\n\n让 Agent 直接操作 PowerPoint，做出来的多半不好看，因为这不是它熟悉的格式，而 HTML 就不一样，它有足够的训练，能做的很漂亮，并且生成的结果交给其他 Agent 也很容易读取和修改。\n\nFigma 很专业，通过 MCP 也能操作，但是当 AI 把有效的注意力都花在怎么操作时，就难用它做出好看的页面。\n\n剪映很专业，通过 MCP 也能操作，但是不如 Agent 自己写脚本编辑视频高效。\n\n4. 本地优先\n\nClaude Artifacts 做的最好，但是你所有的数据都在它的云端，你无法本地做版本管理，你的账号一被封就都没有了。\n\n所以 Artifacts 作品应该是你本地的资产，让你随时随地可以访问和管理。\n\n这就是 Open Artifacts 在做的事情。\n\n你可能不需要再多一个 Agent Harness 了，但每个 Harness 都需要 Artifacts。\n\nhttps://github.com/openartifactsai/open-artifacts\n\n[查看原帖](https://x.com/dotey/status/2129962742786277793)",
+  "sourceUrl": "https://x.com/dotey/status/2129962742786277793"
+}

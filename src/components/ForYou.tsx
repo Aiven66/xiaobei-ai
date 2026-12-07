@@ -149,8 +149,8 @@ export function ForYou({ limit = 6 }: { limit?: number }) {
       )}
 
       <div className="mt-4 flex items-center justify-between">
-        <Link href="/resources" className="inline-flex items-center gap-1 text-[11px] text-accent">
-          {pick({ zh: "查看全部资源流", en: "Browse the full feed" })}
+        <Link href="/discover" className="inline-flex items-center gap-1 text-[11px] text-accent">
+          {pick({ zh: "进入个性化发现流", en: "Open the discovery feed" })}
           <ArrowRight size={11} />
         </Link>
         <span className="text-[9.5px] text-muted/35">

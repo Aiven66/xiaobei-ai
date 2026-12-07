@@ -28,6 +28,8 @@ export interface FeedItem {
 
 type FeedBase = Omit<FeedItem, "reason">;
 
+export type { FeedBase };
+
 const TAG_RULES: [string, string[]][] = [
   ["Agent", ["agent", "智能体", "harness", "编排", "mcp"]],
   ["AI 编程", ["编程", "codex", "claude code", "trae", "cursor", "vibe coding", "vibe"]],
@@ -80,7 +82,7 @@ function levelOf(partId: string): 1 | 2 | 3 {
   return 3;
 }
 
-function lessonItems(): FeedBase[] {
+export function lessonItems(): FeedBase[] {
   return allLessons.map((l) => {
     const part = partMap.get(l.partId);
     const hay = [
@@ -107,7 +109,7 @@ function lessonItems(): FeedBase[] {
   });
 }
 
-function resourceItems(): FeedBase[] {
+export function resourceItems(): FeedBase[] {
   return resources.map((r: Resource) => ({
     id: r.id,
     kind: "resource",

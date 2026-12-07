@@ -132,6 +132,13 @@ export default function HomePage() {
                   {pick({ zh: "浏览课程目录", en: "Browse the catalog" })}
                   <ArrowUpRight size={14} />
                 </Link>
+                <Link
+                  href="/discover"
+                  className="mono flex items-center gap-1.5 px-1 text-[10px] uppercase tracking-[0.14em] text-muted transition-colors hover:text-accent sm:px-2"
+                >
+                  {pick({ zh: "发现好内容", en: "Discover" })}
+                  <ArrowRight size={12} />
+                </Link>
               </div>
             </Reveal>
 

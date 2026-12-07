@@ -1,0 +1,6 @@
+{
+  "id": "x-2129061565135818895",
+  "title": "🆕 Deep Dive: @ArtificialAnlys’s Intelligence Index!",
+  "content": "# swyx · X\n\n> Latent.Space (@latentspacepod) · 2026-12-05\n\n🆕 Deep Dive: @ArtificialAnlys’s Intelligence Index!\n\nFull episode + show notes: https://l.sc/aav5\n\nCofounders @_micah_h and @grmcameron are back on the pod to break down AAIIv5 and what it takes to benchmark an agent that works for hours.\n\n• Why v5 now gives coding, science, knowledge work, and general capability equal weight\n• Private tests and held-out answers now account for 60% of the index\n• Why cheaper tokens can still mean a bigger bill once you count reasoning, caching, and every turn\n• How AA-Briefcase grades an investment-committee deck after an agent takes hundreds of steps through a data room\n• What a model can do with a real robot arm and a marker\n• How to shortlist models with public scores, then test them on your own workload\n\nSince we recorded, AA shipped Tokedex, its open-source router. You can use it to pick the cheapest model that clears a minimum Intelligence Index score!\n\n[查看原帖](https://x.com/latentspacepod/status/2129061565135818895)",
+  "sourceUrl": "https://x.com/latentspacepod/status/2129061565135818895"
+}

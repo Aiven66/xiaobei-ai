@@ -92,8 +92,48 @@
     "name": "量子位",
     "type": "rss",
     "url": "https://www.qbitai.com/feed",
-    "enabled": false,
+    "enabled": true,
     "limit": 8
+  },
+  {
+    "id": "sspai",
+    "name": "少数派",
+    "type": "rss",
+    "url": "https://sspai.com/feed",
+    "enabled": true,
+    "limit": 6
+  },
+  {
+    "id": "deepmind",
+    "name": "Google DeepMind",
+    "type": "rss",
+    "url": "https://deepmind.google/blog/rss.xml",
+    "enabled": true,
+    "limit": 6
+  },
+  {
+    "id": "x-op7418",
+    "name": "歸藏 · X",
+    "type": "x",
+    "url": "https://x.com/op7418",
+    "enabled": true,
+    "limit": 6
+  },
+  {
+    "id": "x-dotey",
+    "name": "宝玉 · X",
+    "type": "x",
+    "url": "https://x.com/dotey",
+    "enabled": true,
+    "limit": 6
+  },
+  {
+    "id": "x-swyx",
+    "name": "swyx · X",
+    "type": "x",
+    "url": "https://x.com/swyx",
+    "enabled": true,
+    "limit": 5
   },
   {
     "id": "x-karpathy",

@@ -26,6 +26,8 @@ export function Nav() {
   const links = [
     { href: "/", label: t("nav.home") },
     { href: "/learn", label: t("nav.learn") },
+    { href: "/discover", label: t("nav.discover") },
+    { href: "/map", label: t("nav.map") },
     { href: "/projects", label: t("nav.projects") },
     { href: "/creators", label: t("nav.creators") },
   ];
@@ -59,7 +61,7 @@ export function Nav() {
             </span>
           </Link>
 
-          <nav className="hidden h-16 items-center md:flex">
+          <nav className="hidden h-16 items-center lg:flex">
             {links.map((l, i) => (
               <Link
                 key={l.href}
@@ -128,7 +130,7 @@ export function Nav() {
             </Link>
 
             <button
-              className="grid h-9 w-9 place-items-center rounded-full text-ink md:hidden"
+              className="grid h-9 w-9 place-items-center rounded-full text-ink lg:hidden"
               onClick={() => setOpen(true)}
               aria-label={t("nav.menu")}
             >
@@ -139,7 +141,7 @@ export function Nav() {
       </div>
 
       {open && (
-        <div className="fixed inset-0 z-50 md:hidden">
+        <div className="fixed inset-0 z-50 lg:hidden">
           <div className="absolute inset-0 bg-black/60 backdrop-blur-sm" onClick={() => setOpen(false)} />
           <div className="absolute right-0 top-0 flex h-full w-[86%] max-w-sm flex-col border-l border-line/[0.12] bg-canvas p-5">
             <div className="flex items-center justify-between">
@@ -171,7 +173,7 @@ export function Nav() {
                 </Link>
               ))}
               <Link href="/search" className="flex items-center gap-3 border-b border-line/[0.08] py-4 text-[15px] text-muted">
-                <span className="mono text-[10px] text-accent">04</span>
+                <span className="mono text-[10px] text-accent">{String(links.length + 1).padStart(2, "0")}</span>
                 {t("nav.search")}
                 <Search size={14} className="ml-auto text-muted/30" />
               </Link>
