@@ -21,8 +21,8 @@ export default function AboutPage() {
         </h1>
         <p className="mt-5 text-[15px] leading-relaxed text-muted">
           {pick({
-            zh: "小北学AI 是一个为普通人设计的 AI 学习信息聚合平台。我们不追求内容数量，而是把真正值得学的课程、真正值得跟的博主、每天真正重要的热点筛选出来，组织成一条能走完的学习路线。",
-            en: "Xiaobei AI is an AI learning hub built for ordinary learners. Instead of maximizing content volume, we curate lessons worth studying, creators worth following and news that actually matters, then organize them into a roadmap you can finish.",
+            zh: "小北学AI 是一个为普通人设计的 AI 学习信息聚合平台。我们不追求内容数量，而是把真正值得学的课程、真正值得跟的博主筛选出来，组织成一条能走完的学习路线。",
+            en: "Xiaobei AI is an AI learning hub built for ordinary learners. Instead of maximizing content volume, we curate lessons worth studying and creators worth following, then organize them into a roadmap you can finish.",
           })}
         </p>
 
@@ -44,16 +44,16 @@ export default function AboutPage() {
           <h3>{pick({ zh: "内容从哪来", en: "Where the content comes from" })}</h3>
           <p>
             {pick({
-              zh: "课程框架来自「小北学AI知识库」与「通往 AGI 之路（WaytoAGI）」，我们参考布鲁姆分类法重新梳理成 8 个阶段、60 篇核心课；另从知乎、X（推特）与一线工程博客中筛出 14 篇全网精选，逐篇核对后重写为站内精读。第 8 阶段来自两份知识库 2026 年 11–12 月的最新子页面，覆盖 AI 担当、Agent 架构、AI 编程、写作、视频与学习方法。每篇都经过重写与结构化，包含方法、模板、检查清单和练习，打开即可读完；原始出处只放在文末，供核对与延伸。口碑博主与每日热点则来自 B 站、X（推特）、知乎及公开信息源。",
-              en: "The curriculum is distilled from the Xiaobei AI and WaytoAGI knowledge bases into eight stages and 60 core lessons; a further 14 pieces are selected from Zhihu, X and first-party engineering blogs, verified and rewritten in-platform. Stage 8 comes from the knowledge bases' latest 2026 subpages, covering the AI person at work, agent architecture, AI coding, writing, video and learning methods. Each article is structured with methods, templates, checklists and practice; original sources sit at the end for verification and further reading. Creator picks and daily news come from Bilibili, X, Zhihu and public sources.",
+              zh: "课程框架来自「小北学AI知识库」与「通往 AGI 之路（WaytoAGI）」，我们参考布鲁姆分类法重新梳理成 8 个阶段、60 篇核心课；另从知乎、X（推特）与一线工程博客中筛出 14 篇全网精选，逐篇核对后重写为站内精读。第 8 阶段来自两份知识库 2026 年 11–12 月的最新子页面，覆盖 AI 担当、Agent 架构、AI 编程、写作、视频与学习方法。每篇都经过重写与结构化，包含方法、模板、检查清单和练习，打开即可读完；原始出处只放在文末，供核对与延伸。口碑博主则来自 B 站、X（推特）、知乎及公开信息源。",
+              en: "The curriculum is distilled from the Xiaobei AI and WaytoAGI knowledge bases into eight stages and 60 core lessons; a further 14 pieces are selected from Zhihu, X and first-party engineering blogs, verified and rewritten in-platform. Stage 8 comes from the knowledge bases' latest 2026 subpages, covering the AI person at work, agent architecture, AI coding, writing, video and learning methods. Each article is structured with methods, templates, checklists and practice; original sources sit at the end for verification and further reading. Creator picks come from Bilibili, X, Zhihu and public sources.",
             })}
           </p>
 
           <h3>{pick({ zh: "我们怎么筛选", en: "How we filter" })}</h3>
           <p>
             {pick({
-              zh: "课程必须能解决一个具体问题，博主必须长期稳定输出且内容可验证。榜单不看粉丝量，也不接受付费上榜。每日热点只聚合公开信息源，保留原标题与原文链接。",
-              en: "Every lesson must solve a concrete problem. Creators must publish consistently with verifiable substance. The leaderboard ignores follower counts and paid placement. Daily news only aggregates public sources with original links.",
+              zh: "课程必须能解决一个具体问题，博主必须长期稳定输出且内容可验证。榜单不看粉丝量，也不接受付费上榜。",
+              en: "Every lesson must solve a concrete problem. Creators must publish consistently with verifiable substance. The leaderboard ignores follower counts and paid placement.",
             })}
           </p>
 
