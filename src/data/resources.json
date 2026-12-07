@@ -1334,6 +1334,25 @@
     "publishedAt": "2026-09-10"
   },
   {
+    "id": "x-2124118137671155887",
+    "title": "how to write Agent SKILLS that actually work:",
+    "summary": "Akshay Pachaar · X Akshay 🚀 (@akshaypachaar) · 2026-11-21 how to write Agent SKILLS that actually work: 1. watch the agent fail before you write anything (run ",
+    "source": "Akshay Pachaar · X",
+    "sourceUrl": "https://x.com/akshay_pachaar/status/2124118137671155887",
+    "author": "Akshay 🚀 (@akshay_pachaar)",
+    "tags": [
+      "Agent",
+      "提示词",
+      "模型"
+    ],
+    "format": "教程",
+    "level": 2,
+    "chars": 3234,
+    "quality": 58,
+    "crawledAt": "2026-12-07",
+    "publishedAt": "2026-11-21"
+  },
+  {
     "id": "web-83a0658b69c4",
     "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
     "summary": "At a glance When an AI model is asked to “forget” something, current tests mostly check with plain, straightforward questions. A model can pass those tests and ",
@@ -1484,6 +1503,24 @@
     "publishedAt": "2026-11-30"
   },
   {
+    "id": "x-2123783051344011770",
+    "title": "Another brilliant paper from Google on RSI.",
+    "summary": "Akshay Pachaar · X Akshay 🚀 (@akshaypachaar) · 2026-11-20 Another brilliant paper from Google on RSI. (bookmark it) In RSI, an agent edits its own harness from",
+    "source": "Akshay Pachaar · X",
+    "sourceUrl": "https://x.com/akshay_pachaar/status/2123783051344011770",
+    "author": "Akshay 🚀 (@akshay_pachaar)",
+    "tags": [
+      "Agent",
+      "提示词"
+    ],
+    "format": "论文",
+    "level": 2,
+    "chars": 2692,
+    "quality": 56,
+    "crawledAt": "2026-12-07",
+    "publishedAt": "2026-11-20"
+  },
+  {
     "id": "x-2127047136789557369",
     "title": "Looped transformers are probably the biggest breakthrough in model architecture",
     "summary": "Akshay Pachaar · X Akshay 🚀 (@akshaypachaar) · 2026-11-29 Looped transformers are probably the biggest breakthrough in model architecture since MoEs. More and ",
@@ -1572,6 +1609,44 @@
     "quality": 56,
     "crawledAt": "2026-12-05",
     "publishedAt": "2026-12-01"
+  },
+  {
+    "id": "x-2078144569594761591",
+    "title": "New course: Build LLM applications that respond to user requests quickly by runn",
+    "summary": "Andrew Ng · X Andrew Ng (@AndrewYNg) · 2026-07-17 New course: Build LLM applications that respond to user requests quickly by running on hardware designed for f",
+    "source": "Andrew Ng · X",
+    "sourceUrl": "https://x.com/AndrewYNg/status/2078144569594761591",
+    "author": "Andrew Ng (@AndrewYNg)",
+    "tags": [
+      "模型",
+      "Agent",
+      "AI 编程"
+    ],
+    "format": "文章",
+    "level": 2,
+    "chars": 1526,
+    "quality": 55,
+    "crawledAt": "2026-12-07",
+    "publishedAt": "2026-07-17"
+  },
+  {
+    "id": "x-2124910327867511229",
+    "title": "Big upgrade for agent memory!",
+    "summary": "Akshay Pachaar · X Akshay 🚀 (@akshaypachaar) · 2026-11-23 Big upgrade for agent memory! Agent memory has mostly been built around text, since that's what agent",
+    "source": "Akshay Pachaar · X",
+    "sourceUrl": "https://x.com/akshay_pachaar/status/2124910327867511229",
+    "author": "Akshay 🚀 (@akshay_pachaar)",
+    "tags": [
+      "Agent",
+      "提示词",
+      "模型"
+    ],
+    "format": "文章",
+    "level": 2,
+    "chars": 1697,
+    "quality": 55,
+    "crawledAt": "2026-12-07",
+    "publishedAt": "2026-11-23"
   },
   {
     "id": "x-2104660347730969087",
