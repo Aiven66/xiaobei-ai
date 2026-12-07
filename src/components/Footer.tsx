@@ -21,10 +21,7 @@ export function Footer() {
     },
     {
       title: t("footer.community"),
-      links: [
-        { href: "/creators", label: t("nav.creators") },
-        { href: "/news", label: t("nav.news") },
-      ],
+      links: [{ href: "/creators", label: t("nav.creators") }],
     },
     {
       title: pick({ zh: "更多", en: "More" }),

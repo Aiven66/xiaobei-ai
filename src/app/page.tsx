@@ -1,14 +1,12 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useState } from "react";
 import { ArrowRight, ArrowUpRight, BookOpen, Layers, Users } from "lucide-react";
 import { useApp } from "@/components/Providers";
 import { Reveal } from "@/components/Reveal";
 import { homeTracks, homeStats, featuredCourses } from "@/data/course-home";
 import { creators, platformMeta } from "@/data/creators";
-import type { NewsItem } from "@/lib/types";
-import { pad, timeAgo } from "@/lib/format";
+import { pad } from "@/lib/format";
 
 function SectionHead({
   index,
@@ -47,15 +45,7 @@ function SectionHead({
 }
 
 export default function HomePage() {
-  const { t, pick, lang, site } = useApp();
-  const [news, setNews] = useState<NewsItem[]>([]);
-
-  useEffect(() => {
-    fetch("/api/news?limit=5", { cache: "no-store" })
-      .then((r) => (r.ok ? r.json() : null))
-      .then((d) => setNews(d?.items ?? []))
-      .catch(() => {});
-  }, []);
+  const { t, pick, site } = useApp();
 
   const allParts = homeTracks.flatMap((tr) => tr.parts);
   const topCreators = creators.slice(0, 6);
@@ -126,8 +116,8 @@ export default function HomePage() {
             <Reveal delay={130}>
               <p className="mt-7 max-w-xl text-[14px] leading-relaxed text-muted/85 sm:text-[15px]">
                 {pick({
-                  zh: "你好，这里是小北学AI。60 节核心课 + 14 篇全网精选、8 个学习阶段，加上 30 位口碑博主与每日热点，帮你从看懂到做出来。内容提炼自两份飞书知识库与知乎、X、一线工程博客，不跳转、不堆链接。",
-                  en: "Hi, this is Xiaobei AI. 60 core lessons plus 14 curated deep reads across eight stages, alongside 30 trusted creators and daily AI news. Distilled from two Feishu knowledge bases, Zhihu, X and first-party engineering blogs, with no link dumps.",
+                  zh: "你好，这里是小北学AI。60 节核心课 + 14 篇全网精选、8 个学习阶段，加上 30 位口碑博主，帮你从看懂到做出来。内容提炼自两份飞书知识库与知乎、X、一线工程博客，不跳转、不堆链接。",
+                  en: "Hi, this is Xiaobei AI. 60 core lessons plus 14 curated deep reads across eight stages, alongside 30 trusted creators. Distilled from two Feishu knowledge bases, Zhihu, X and first-party engineering blogs, with no link dumps.",
                 })}
               </p>
             </Reveal>
@@ -141,13 +131,6 @@ export default function HomePage() {
                 <Link href="/learn?p=p-start" className="btn btn-ghost">
                   {pick({ zh: "浏览课程目录", en: "Browse the catalog" })}
                   <ArrowUpRight size={14} />
-                </Link>
-                <Link
-                  href="/news"
-                  className="mono flex items-center gap-1.5 px-1 text-[10px] uppercase tracking-[0.14em] text-muted transition-colors hover:text-accent sm:px-2"
-                >
-                  {pick({ zh: "看今日热点", en: "Today's AI" })}
-                  <ArrowRight size={12} />
                 </Link>
               </div>
             </Reveal>
@@ -464,54 +447,6 @@ export default function HomePage() {
               </Link>
             ))}
           </div>
-        </section>
-      )}
-
-      {/* ---------------- NEWS ---------------- */}
-      {site.showNews && (
-        <section className="container-x border-b border-line/[0.08] py-16 sm:py-24">
-          <Reveal>
-            <div className="flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between">
-              <SectionHead
-                index="05"
-                eyebrow={pick({ zh: "每日更新", en: "Daily" })}
-                title={t("home.news.title")}
-                desc={t("home.news.desc")}
-              />
-              <Link
-                href="/news"
-                className="mono inline-flex shrink-0 items-center gap-1.5 text-[10px] uppercase tracking-[0.16em] text-muted hover:text-accent"
-              >
-                {t("home.news.cta")}
-                <ArrowRight size={12} />
-              </Link>
-            </div>
-          </Reveal>
-
-          <Reveal delay={80}>
-            <div className="mt-8 border-t border-line/[0.08]">
-              {news.length === 0 ? (
-                <p className="py-10 text-center text-sm text-muted">{t("home.news.empty")}</p>
-              ) : (
-                <ul className="divide-y divide-line/[0.08]">
-                  {news.map((n) => (
-                    <li key={n.id}>
-                      <a href={n.url} target="_blank" rel="noreferrer" className="group flex items-center gap-4 py-4">
-                        <span className="mono hidden w-24 shrink-0 truncate text-[9px] uppercase tracking-[0.1em] text-muted/40 sm:block">
-                          {n.source}
-                        </span>
-                        <span className="min-w-0 flex-1 truncate text-[13.5px] text-ink/85 transition-colors group-hover:text-accent">
-                          {n.title}
-                        </span>
-                        <span className="mono shrink-0 text-[9px] text-muted/35">{timeAgo(n.publishedAt, lang)}</span>
-                        <ArrowUpRight size={13} className="shrink-0 text-muted/20 transition-all group-hover:-translate-y-0.5 group-hover:text-accent" />
-                      </a>
-                    </li>
-                  ))}
-                </ul>
-              )}
-            </div>
-          </Reveal>
         </section>
       )}
 

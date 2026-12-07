@@ -28,7 +28,6 @@ export function Nav() {
     { href: "/learn", label: t("nav.learn") },
     { href: "/projects", label: t("nav.projects") },
     { href: "/creators", label: t("nav.creators") },
-    { href: "/news", label: t("nav.news") },
   ];
 
   const isActive = (href: string) => pathname === href || pathname.startsWith(href + "/");
@@ -172,7 +171,7 @@ export function Nav() {
                 </Link>
               ))}
               <Link href="/search" className="flex items-center gap-3 border-b border-line/[0.08] py-4 text-[15px] text-muted">
-                <span className="mono text-[10px] text-accent">05</span>
+                <span className="mono text-[10px] text-accent">04</span>
                 {t("nav.search")}
                 <Search size={14} className="ml-auto text-muted/30" />
               </Link>
