@@ -1,5 +1,5 @@
-const CACHE = "xb-shell-v1";
-const SHELL = ["/", "/learn", "/projects", "/creators", "/manifest.webmanifest", "/icon.svg"];
+const CACHE = "xb-shell-v2";
+const SHELL = ["/", "/learn", "/projects", "/creators", "/manifest.webmanifest", "/icon-192.png"];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(SHELL)).catch(() => undefined));
