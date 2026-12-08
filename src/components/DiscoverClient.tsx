@@ -231,7 +231,7 @@ export function DiscoverClient() {
               </button>
             </div>
           ) : (
-            <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-3">
+            <div className="grid grid-cols-1 items-start gap-4 sm:grid-cols-2 xl:grid-cols-3">
               {shown.map((item, index) => {
                 const video = isVideo(item.format, item.id);
                 const isSaved = saved.includes(item.id) || favorites.includes(item.id);
@@ -285,13 +285,13 @@ export function DiscoverClient() {
                       <Link
                         href={item.href}
                         onClick={() => recordView(item.id)}
-                        className={`mt-2.5 line-clamp-2 font-display tracking-[-0.01em] text-ink transition-colors group-hover:text-accent ${
+                        className={`mt-2.5 line-clamp-3 font-display tracking-[-0.01em] text-ink transition-colors group-hover:text-accent ${
                           video ? "text-[19px] leading-[1.28]" : "text-[20px] leading-[1.24]"
                         }`}
                       >
                         {item.title}
                       </Link>
-                      <p className={`mt-2 text-[12.5px] leading-relaxed text-muted/75 ${video ? "line-clamp-3" : "line-clamp-2"}`}>{item.desc}</p>
+                      <p className="mt-2 line-clamp-3 text-[12.5px] leading-relaxed text-muted/75">{item.desc}</p>
 
                       <div className="mt-auto pt-4">
                         <div className="flex flex-wrap items-center gap-1.5">
