@@ -1,0 +1,6 @@
+{
+  "id": "bili-BV1tn4y1f7pn",
+  "title": "入门Dify工作流 | 基于爬虫与LLM的新闻编辑助手",
+  "content": "# 入门Dify工作流 | 基于爬虫与LLM的新闻编辑助手\n\n> 五里墩茶社 · 2024-08-10 · 5.2 万 次播放 · 12:30\n\n推荐一个目前全网价格最实惠的合租平台，ChatGPT，MidJourney，奈飞，迪士尼，苹果TV等热门软件应有尽有 - https://dub.sh/unibus ，首单9折优惠 - 优惠码 01Coder Dify Workflow是Dify平台中的一个核心功能，允许用户通过可视化界面创建和管理自动化工作流程。 用户可以将多个任务和工具集成到一个工作流程中，自动化执行复杂的业务操作。 本期视频我将分享如何利用Dify Workflow创建一个新闻编辑助手，通过爬虫抓取新闻数据，然后使用LLM模型生成\n\n[在 B 站观看原视频](https://www.bilibili.com/video/BV1tn4y1f7pn)",
+  "sourceUrl": "https://www.bilibili.com/video/BV1tn4y1f7pn"
+}
