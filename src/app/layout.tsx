@@ -35,7 +35,7 @@ export const metadata: Metadata = {
     description: siteMeta.description.zh,
   },
   icons: {
-    icon: "/favicon.png",
+    icon: "/favicon-v2.png",
     apple: "/icon-192.png",
   },
   manifest: "/manifest.webmanifest",
