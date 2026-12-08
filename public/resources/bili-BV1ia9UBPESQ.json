@@ -1,0 +1,6 @@
+{
+  "id": "bili-BV1ia9UBPESQ",
+  "title": "在VScode中配置Claude Code并接入DeepSeek V4 Pro【oo唠嗑教程】",
+  "content": "# 在VScode中配置Claude Code并接入DeepSeek V4 Pro【oo唠嗑教程】\n\n> 沉默的羔丸ovo · 2026-04-29 · 38 万 次播放 · 31:17\n\n配置方法如下： (想用真心换取你的关注...蟹蟹泥...) setting.json添加： { \"name\": \"ANTHROPICBASEURL\", \"value\": \"https://xxxx\" }, { \"name\": \"ANTHROPICAUTHTOKEN\", \"value\": \"xxxx\" } deepseek: www.deepseek.com https://api-docs.deepseek.com/zh-cn/quickstart/pricing github link:\n\n[在 B 站观看原视频](https://www.bilibili.com/video/BV1ia9UBPESQ)",
+  "sourceUrl": "https://www.bilibili.com/video/BV1ia9UBPESQ"
+}

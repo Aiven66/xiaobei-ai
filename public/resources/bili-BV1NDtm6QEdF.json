@@ -1,0 +1,6 @@
+{
+  "id": "bili-BV1NDtm6QEdF",
+  "title": "本地模型开发FPS游戏，0元享上亿Token，Qwen3.8‑27B完整实操，VibeCoding教程",
+  "content": "# 本地模型开发FPS游戏，0元享上亿Token，Qwen3.8‑27B完整实操，VibeCoding教程\n\n> ZZ是画渣 · 2026-09-02 · 19 万 次播放 · 10:34\n\n0 成本！完全本地部署 Qwen3.8‑27B，用 VibeCoding 从零开发 FPS 射击游戏。 很多人说本地大模型上下文不够，做不了复杂程序，长对话容易失忆。本期完整演示模块化架构思路：把项目拆分为极简主程序 + 独立模块，不需要拉满 256K 超大上下文，全程实际占用不超过 150K token。 工具栈：DeepSeekHarness Agent 框架 + LM‑Studio + Qwen3.8‑27B‑IQ4XS。 硬件参考：IQ4 量化版本起步 16G 显存；16G 显存需要将 KV 缓\n\n[在 B 站观看原视频](https://www.bilibili.com/video/BV1NDtm6QEdF)",
+  "sourceUrl": "https://www.bilibili.com/video/BV1NDtm6QEdF"
+}

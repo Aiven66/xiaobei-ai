@@ -619,6 +619,26 @@
     "publishedAt": "2026-09-09"
   },
   {
+    "id": "bili-BV1D7421N7xN",
+    "title": "ComfyUI全球爆红，AI绘画进入“工作流时代”？做最好懂的Comfy UI入门教程：Stable Diffusion专业节点式界面新手教学",
+    "summary": "ComfyUI全球爆红，AI绘画进入“工作流时代”？做最好懂的Comfy UI入门教程：Stable Diffusion专业节点式界面新手教学 Nenly同学 · 2024-02-06 · 182 万 次播放 · 23:36 为什么说Comfy UI是你2024年必须掌握的一个新的生成式AI工具？这个系列，希望可以成为",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1D7421N7xN",
+    "author": "Nenly同学",
+    "tags": [
+      "图像",
+      "学习",
+      "Agent"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 434,
+    "quality": 69,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2024-02-06",
+    "cover": "https://i0.hdslb.com/bfs/archive/c7886ed98bba8a30a305e52f8865a980b2cf0915.jpg"
+  },
+  {
     "id": "bili-BV1eNGR6rETx",
     "title": "Codex 零基础实战教程，夯爆了！15 种玩法带你速通",
     "summary": "Codex 零基础实战教程，夯爆了！15 种玩法带你速通 程序员鱼皮 · 2026-05-25 · 47 万 次播放 · 31:53 带你从安装到进阶玩转 Codex 桌面 APP，零基础也能学会的 AI 编程保姆级教程！包含 10 多个实战案例，看完就能直接上手用 AI 帮你编程开发、办公提效。 编程学习教程+实战项",
@@ -790,6 +810,46 @@
     "crawledAt": "2026-12-08",
     "publishedAt": "2026-05-29",
     "cover": "https://i2.hdslb.com/bfs/archive/6fe5a2792f48d2b5375ec20991bb448faf420f1a.jpg"
+  },
+  {
+    "id": "bili-BV1oP411o7Q6",
+    "title": "sd教程零基础入门，零基础学sd必备教程！4个sd+comfyui零基础入门案例拆解教程！【sd教程|sd教程教程入门|sd教程零基础|sd教程初学|ai绘画】",
+    "summary": "sd教程零基础入门，零基础学sd必备教程！4个sd+comfyui零基础入门案例拆解教程！【sd教程|sd教程教程入门|sd教程零基础|sd教程初学|ai绘画】 梨子格格 · 2023-03-14 · 314 万 次播放 · 29:23 AI高级人才培训课：戳👉https://www.bilibili.com/rea",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1oP411o7Q6",
+    "author": "梨子格格",
+    "tags": [
+      "学习",
+      "图像",
+      "产品"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 432,
+    "quality": 68,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2023-03-14",
+    "cover": "https://i2.hdslb.com/bfs/archive/fd70ab343188c2b1cf3637e1c8cf48fc0e793085.jpg"
+  },
+  {
+    "id": "bili-BV1NDtm6QEdF",
+    "title": "本地模型开发FPS游戏，0元享上亿Token，Qwen3.8‑27B完整实操，VibeCoding教程",
+    "summary": "本地模型开发FPS游戏，0元享上亿Token，Qwen3.8‑27B完整实操，VibeCoding教程 ZZ是画渣 · 2026-09-02 · 19 万 次播放 · 10:34 0 成本！完全本地部署 Qwen3.8‑27B，用 VibeCoding 从零开发 FPS 射击游戏。 很多人说本地大模型上下文不够，做不了",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1NDtm6QEdF",
+    "author": "ZZ是画渣",
+    "tags": [
+      "模型",
+      "AI 编程",
+      "学习"
+    ],
+    "format": "视频",
+    "level": 3,
+    "chars": 409,
+    "quality": 68,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2026-09-02",
+    "cover": "https://i2.hdslb.com/bfs/archive/b3b08873e78912c3caba3c2ac959efabd9263f2d.jpg"
   },
   {
     "id": "bili-BV1TTR8BaEnL",
@@ -983,6 +1043,66 @@
     "crawledAt": "2026-12-08",
     "publishedAt": "2026-06-05",
     "cover": "https://i2.hdslb.com/bfs/archive/12991041adbd3ca96c192cadb94e79e595f7006f.jpg"
+  },
+  {
+    "id": "bili-BV18Z4y1C7kk",
+    "title": "Stable Diffusion+Comfyui初学者教程【sd教程|sd下载|sd模型|sd视频生成|sdcomfy|sd手机版|sd使用教程|sd训练模型】",
+    "summary": "Stable Diffusion+Comfyui初学者教程【sd教程|sd下载|sd模型|sd视频生成|sdcomfy|sd手机版|sd使用教程|sd训练模型】 梨子格格 · 2022-05-02 · 539 万 次播放 · 13:58 AI高级人才培训课：戳👉https://www.bilibili.com/rea",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV18Z4y1C7kk",
+    "author": "梨子格格",
+    "tags": [
+      "图像",
+      "视频",
+      "模型"
+    ],
+    "format": "视频",
+    "level": 3,
+    "chars": 337,
+    "quality": 67,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2022-05-02",
+    "cover": "https://i1.hdslb.com/bfs/archive/4c8bede93e9f419ef905dcdae3863de1058dc097.jpg"
+  },
+  {
+    "id": "bili-BV139bD6gEa8",
+    "title": "Pi 大道至简，超越Codex和Claude Code的极简Agent，保姆级全攻略， 一期视频精通",
+    "summary": "Pi 大道至简，超越Codex和Claude Code的极简Agent，保姆级全攻略， 一期视频精通 技术爬爬虾 · 2026-08-16 · 95 万 次播放 · 44:38 Pi是近期热度超高的AI Agent。用四个字形容那就是大道至简。 Pi只有四个默认工具，（读文件，写文件，改文件，运行命令），系统提示词也仅",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV139bD6gEa8",
+    "author": "技术爬爬虾",
+    "tags": [
+      "Agent",
+      "视频",
+      "模型"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 343,
+    "quality": 67,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2026-08-16",
+    "cover": "https://i2.hdslb.com/bfs/archive/0c723b49f9257609dec1809758396473c36962b9.jpg"
+  },
+  {
+    "id": "bili-BV1h3W76wEem",
+    "title": "Claude(Code)桌面APP，保姆级全攻略，一期视频精通，顶级Agent软件长什么样？",
+    "summary": "Claude(Code)桌面APP，保姆级全攻略，一期视频精通，顶级Agent软件长什么样？ 技术爬爬虾 · 2026-11-08 · 51 万 次播放 · 47:14 最近Claude桌面端（Claude Desktop） 有了一大波功能更新。随着一步步的迭代，它已经把 Claude Code 的编程、Claude ",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1h3W76wEem",
+    "author": "技术爬爬虾",
+    "tags": [
+      "模型",
+      "Agent",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 359,
+    "quality": 67,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2026-11-08",
+    "cover": "https://i2.hdslb.com/bfs/archive/ae3810e456ee7ec8b6e5a86bbc4a2a6aa70bd709.jpg"
   },
   {
     "id": "web-0c3c8b23c6ca",
@@ -1369,6 +1489,106 @@
     "crawledAt": "2026-12-08",
     "publishedAt": "2025-03-06",
     "cover": "https://i0.hdslb.com/bfs/archive/ca9fb27a1ca7e01fa1884e22e4594d43bfaead74.png"
+  },
+  {
+    "id": "bili-BV1UytNexEUk",
+    "title": "一口气了解FLUX.1：AI生图的“新王”，凭什么震惊世界？FLUX模型使用教程，基本用法到进阶应用，一网打尽！（含SD Forge与ComfyUI整合包）",
+    "summary": "一口气了解FLUX.1：AI生图的“新王”，凭什么震惊世界？FLUX模型使用教程，基本用法到进阶应用，一网打尽！（含SD Forge与ComfyUI整合包） Nenly同学 · 2024-09-14 · 58 万 次播放 · 20:45 能是目前最强大的开源AI图像生成模型：生成质量堪比MidJourney，却免费向所",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1UytNexEUk",
+    "author": "Nenly同学",
+    "tags": [
+      "模型",
+      "学习",
+      "图像"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 434,
+    "quality": 66,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2024-09-14",
+    "cover": "https://i2.hdslb.com/bfs/archive/4bf54d0aef40e91dd42f6c7607636371e860db34.jpg"
+  },
+  {
+    "id": "bili-BV1MryrBkEuT",
+    "title": "【最强Lora训练全集+ComfyUI+四种训练方法】建议AI模型训练新人 死磕这条视频，2025年AI绘画大佬花一周时间整理的LORA模型训练保姆级教程",
+    "summary": "【最强Lora训练全集+ComfyUI+四种训练方法】建议AI模型训练新人 死磕这条视频，2025年AI绘画大佬花一周时间整理的LORA模型训练保姆级教程 comfyui · 2025-10-28 · 15 万 次播放 · 28:24 陆陆续续也整理了不少资源，希望能帮大家少走一些弯路！无论是学业还是事业，都希望你顺顺",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1MryrBkEuT",
+    "author": "comfyui",
+    "tags": [
+      "学习",
+      "图像",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 3,
+    "chars": 404,
+    "quality": 66,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2025-10-28",
+    "cover": "https://i2.hdslb.com/bfs/archive/110a539dc1f75255fbfc9815492aaa96442c7fa7.jpg"
+  },
+  {
+    "id": "bili-BV1NvRyBzEhq",
+    "title": "全网最全！60分钟全面掌握Claude Code～【附完整文档】",
+    "summary": "全网最全！60分钟全面掌握Claude Code～【附完整文档】 秋芝2046 · 2026-05-05 · 166 万 次播放 · 56:9 Claude Code保姆级教学【收藏起来不会错！】 从上手安装，到高级用法，这期一次讲全～ 花了三周做教程，希望能帮到你嘻嘻，感谢朋友们的三连+关注啦～ 在 B 站观看原视频",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1NvRyBzEhq",
+    "author": "秋芝2046",
+    "tags": [
+      "模型",
+      "学习",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 1,
+    "chars": 214,
+    "quality": 66,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2026-05-05",
+    "cover": "https://i0.hdslb.com/bfs/archive/4ef379f4341e05c09ba920b4a4ccc6d6cf54f076.jpg"
+  },
+  {
+    "id": "bili-BV1TpAZzeEiZ",
+    "title": "【保姆级】OpenClaw 全网最细教学：安装→Skills实战→多Agent协作，1 小时全精通！",
+    "summary": "【保姆级】OpenClaw 全网最细教学：安装→Skills实战→多Agent协作，1 小时全精通！ AI学长小林 · 2026-03-03 · 59 万 次播放 · 53:25 视频笔记：https://ai.linbintalk.com/article/ytopenclaw 春节期间我深度体验了一下 OpenCla",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1TpAZzeEiZ",
+    "author": "AI学长小林",
+    "tags": [
+      "Agent",
+      "学习",
+      "AI 编程"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 409,
+    "quality": 66,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2026-03-03",
+    "cover": "https://i0.hdslb.com/bfs/archive/81ec397414ac83536089ff9ba370ed7c9cb5ae8f.jpg"
+  },
+  {
+    "id": "bili-BV1ia9UBPESQ",
+    "title": "在VScode中配置Claude Code并接入DeepSeek V4 Pro【oo唠嗑教程】",
+    "summary": "在VScode中配置Claude Code并接入DeepSeek V4 Pro【oo唠嗑教程】 沉默的羔丸ovo · 2026-04-29 · 38 万 次播放 · 31:17 配置方法如下： (想用真心换取你的关注...蟹蟹泥...) setting.json添加： { \"name\": \"ANTHROPICBASEU",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1ia9UBPESQ",
+    "author": "沉默的羔丸ovo",
+    "tags": [
+      "模型",
+      "学习",
+      "AI 编程"
+    ],
+    "format": "视频",
+    "level": 1,
+    "chars": 401,
+    "quality": 66,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2026-04-29",
+    "cover": "https://i2.hdslb.com/bfs/archive/219ecd46a31892c1d261cbebf4ed60c4c9a15c87.jpg"
   },
   {
     "id": "x-2129777851583070332",
@@ -1794,6 +2014,86 @@
     "cover": "https://i0.hdslb.com/bfs/archive/ca62ddd5cec382be1d6abac08db2fef42f5d028f.jpg"
   },
   {
+    "id": "bili-BV1H2FWefEVq",
+    "title": "DeepSeek R1 推理模型 一键包答疑2 完全本地部署 保姆级教程 断网运行 无惧隐私威胁 大语言模型推理时调参 3050显卡4G显存本地32B模型跑通",
+    "summary": "DeepSeek R1 推理模型 一键包答疑2 完全本地部署 保姆级教程 断网运行 无惧隐私威胁 大语言模型推理时调参 3050显卡4G显存本地32B模型跑通 NathMath · 2025-01-28 · 23 万 次播放 · 34:44 DeepSeek R1 推理模型的蒸馏模型通过LM Studio完全断网地本地",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1H2FWefEVq",
+    "author": "NathMath",
+    "tags": [
+      "模型",
+      "学习",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 440,
+    "quality": 65,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2025-01-28",
+    "cover": "https://i0.hdslb.com/bfs/archive/ee857a7fa3cf6f122314e5228b713c7d66679a08.jpg"
+  },
+  {
+    "id": "bili-BV1BFDiBdEX9",
+    "title": "2026年本地多模态/语言/龙虾AI保姆级部署创作指南",
+    "summary": "2026年本地多模态/语言/龙虾AI保姆级部署创作指南 阿狸才不是受 · 2026-04-08 · 104 万 次播放 · 14:32 喜欢我的视频记得一键三连哦 在 B 站观看原视频",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1BFDiBdEX9",
+    "author": "阿狸才不是受",
+    "tags": [
+      "学习",
+      "模型",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 146,
+    "quality": 65,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2026-04-08",
+    "cover": "https://i2.hdslb.com/bfs/archive/1711c6c6c9b15742bb0c5b1b1ed9562530c24439.jpg"
+  },
+  {
+    "id": "bili-BV1s142187Yx",
+    "title": "Comfyui从小白到大神，必须经历的5个学习阶段",
+    "summary": "Comfyui从小白到大神，必须经历的5个学习阶段 CG迷李辰 · 2024-07-30 · 34 万 次播放 · 12:56 在我们学习comfyui的过程中，大致会经历以下这五个阶段。 阶段1：直接套用工作流； 阶段2：学习安装插件和解决报错问题； 阶段3：深入了解Comfyui的工作原理和逻辑； 阶段4：深入研究",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1s142187Yx",
+    "author": "CG迷李辰",
+    "tags": [
+      "学习",
+      "Agent",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 3,
+    "chars": 382,
+    "quality": 65,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2024-07-30",
+    "cover": "https://i1.hdslb.com/bfs/archive/208a5ceacf4a4139552c45aaa85662eb5fa6f2d6.jpg"
+  },
+  {
+    "id": "bili-BV1sG411X7Kz",
+    "title": "AnimateDiff丝滑动画教程 ComfyUI StableDiffusion版本详细对比测试",
+    "summary": "AnimateDiff丝滑动画教程 ComfyUI StableDiffusion版本详细对比测试 CG迷李辰 · 2023-11-01 · 16 万 次播放 · 13:59 AnimateDiff是一款能制作丝滑动画视频效果的插件，主要有3个不同的版本，stablediffusion-webui版animatedif",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1sG411X7Kz",
+    "author": "CG迷李辰",
+    "tags": [
+      "视频",
+      "学习",
+      "AI 编程"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 376,
+    "quality": 65,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2023-11-01",
+    "cover": "https://i0.hdslb.com/bfs/archive/9e64591088483ec9dac7446c3f4261269ff2a1b0.jpg"
+  },
+  {
     "id": "bili-BV1pYNm69EPm",
     "title": "Windows跑AI Agent，WSL才是终极答案，别羡慕Mac了， WSL保姆级全攻略，海量实战教程，一期视频精通",
     "summary": "Windows跑AI Agent，WSL才是终极答案，别羡慕Mac了， WSL保姆级全攻略，海量实战教程，一期视频精通 技术爬爬虾 · 2026-07-13 · 27 万 次播放 · 31:32 AI Agent 在Windows上表现不如MacOS，主要原因就是Windows的命令行工具PowerShell对AI不够",
@@ -2119,6 +2419,145 @@
     "crawledAt": "2026-12-08",
     "publishedAt": "2025-01-08",
     "cover": "https://i0.hdslb.com/bfs/archive/0617a6d8cb43fd0f2d73a424c2281d9e4df713d4.jpg"
+  },
+  {
+    "id": "bili-BV1eKWkzQE35",
+    "title": "大佬更新！12月最新Wan2.2图生视频 + 文生视频本地部署工作流！ 这可能是目前最详细的一键AI视频制作工作流 安装教程",
+    "summary": "大佬更新！12月最新Wan2.2图生视频 + 文生视频本地部署工作流！ 这可能是目前最详细的一键AI视频制作工作流 安装教程 AIGC教学 · 2025-10-17 · 29 万 次播放 · 11:7 制作不易，大家记得点个关注自动获取模型 制作不易，大家记得点个关注自动获取模型 制作不易，大家记得点个关注自动获取模型",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1eKWkzQE35",
+    "author": "AIGC教学",
+    "tags": [
+      "Agent",
+      "视频",
+      "学习"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 285,
+    "quality": 64,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2025-10-17",
+    "cover": "https://i2.hdslb.com/bfs/archive/5eecb356dfe413c4af46aabacead318802f2a9ad.jpg"
+  },
+  {
+    "id": "bili-BV1ykcMzSE6h",
+    "title": "OpenClaw + Ollama 本地部署！无需 API，断网可用，多模型自由切换（GPT-OSS / Qwen 3 / GLM 4.7）",
+    "summary": "OpenClaw + Ollama 本地部署！无需 API，断网可用，多模型自由切换（GPT-OSS / Qwen 3 / GLM 4.7） 零度解说 · 2026-02-09 · 27 万 次播放 · 12:2 Ollama + OpenClaw 本地部署命令：https://bittly.cc/iEbay 在 B ",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1ykcMzSE6h",
+    "author": "零度解说",
+    "tags": [
+      "模型",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 220,
+    "quality": 64,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2026-02-09",
+    "cover": "https://i2.hdslb.com/bfs/archive/7cb9379875c3f84852855bfb0af7bc20e63c7cb7.jpg"
+  },
+  {
+    "id": "bili-BV1S79vYdENT",
+    "title": "【喂饭教程】30分钟学会Qwen2.5-7B微调行业大模型，环境配置+模型微调+模型部署+效果展示详细教程！草履虫都能学会",
+    "summary": "【喂饭教程】30分钟学会Qwen2.5-7B微调行业大模型，环境配置+模型微调+模型部署+效果展示详细教程！草履虫都能学会 大模型微调教程 · 2025-03-03 · 21 万 次播放 · 27:41 （该视频暂无文字简介，可直接在站内播放器观看。） 在 B 站观看原视频",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1S79vYdENT",
+    "author": "大模型微调教程",
+    "tags": [
+      "模型",
+      "学习",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 3,
+    "chars": 194,
+    "quality": 64,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2025-03-03",
+    "cover": "https://i0.hdslb.com/bfs/archive/aa0cab99f2ce6dcd58f4c816aa1fb7a34cd5639b.jpg"
+  },
+  {
+    "id": "bili-BV1n9PXeHETm",
+    "title": "【全网最详细】Word内置DeepSeek-R1大模型教程！",
+    "summary": "【全网最详细】Word内置DeepSeek-R1大模型教程！ AI博士嗨嗨 · 2025-02-03 · 9.3 万 次播放 · 15:52 独家首发：一键在Word中调用DeepSeek-R1和通义千问2.5 Max模型！本教程手把手教你配置API，实现文档翻译、智能对话等功能，让你的Word秒变AI助手。无需频繁切",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1n9PXeHETm",
+    "author": "AI博士嗨嗨",
+    "tags": [
+      "模型",
+      "学习",
+      "AI 编程"
+    ],
+    "format": "视频",
+    "level": 3,
+    "chars": 299,
+    "quality": 64,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2025-02-03",
+    "cover": "https://i0.hdslb.com/bfs/archive/5876d5e3fd8c9904bda5548ba3abce7a69a3d514.jpg"
+  },
+  {
+    "id": "bili-BV1qr6iBaEaQ",
+    "title": "一个视频教你弄清楚市面上所有的大模型（gpt，gemini，deepseek，qwen，kimi...）",
+    "summary": "一个视频教你弄清楚市面上所有的大模型（gpt，gemini，deepseek，qwen，kimi...） 日新月异max · 2026-01-30 · 8.0 万 次播放 · 22:58 今天想通过这个视频教你弄清楚市面上所有的大模型（gpt，gemini，deepseek，qwen，kimi...），这也是完全从零开",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1qr6iBaEaQ",
+    "author": "日新月异max",
+    "tags": [
+      "模型",
+      "视频",
+      "学习"
+    ],
+    "format": "视频",
+    "level": 3,
+    "chars": 238,
+    "quality": 64,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2026-01-30",
+    "cover": "https://i2.hdslb.com/bfs/archive/fa8add0e04f045a8afd1e69f8f2977446761cab5.jpg"
+  },
+  {
+    "id": "bili-BV1hdEX6nEsQ",
+    "title": "最强Qwen3.6 “突破上限模型”+漫剧工作流】B站最详细Agent模型手把手教你搭建音画同步工作流 一个视频最直接教会你（附现成工作流+模型+插件）双击启动",
+    "summary": "最强Qwen3.6 “突破上限模型”+漫剧工作流】B站最详细Agent模型手把手教你搭建音画同步工作流 一个视频最直接教会你（附现成工作流+模型+插件）双击启动 comfyui · 2026-06-10 · 7.0 万 次播放 · 19:5 1.共三集 第一集主要是Agent的本地部署 ， 第二集 讲解 零成本制作AI",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1hdEX6nEsQ",
+    "author": "comfyui",
+    "tags": [
+      "Agent",
+      "模型",
+      "学习"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 333,
+    "quality": 64,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2026-06-10",
+    "cover": "https://i0.hdslb.com/bfs/archive/d1155c10b09ebf86be919f0f70b6ebb3bfe2bf2d.jpg"
+  },
+  {
+    "id": "bili-BV1EZd3BBEB5",
+    "title": "手把手实战教学：我是如何用一个周末掌握Claude Code的",
+    "summary": "手把手实战教学：我是如何用一个周末掌握Claude Code的 AliAbdaal · 2026-05-09 · 4.0 万 次播放 · 47:15 朋友们，有个叫Claude Code的工具，过去两个月我用它做了很多事情，它真的改变了我的整个工作方式，而且我感觉到Claude Code让人与人之间的差距加速变大。。。",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1EZd3BBEB5",
+    "author": "AliAbdaal",
+    "tags": [
+      "学习",
+      "模型",
+      "AI 编程"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 395,
+    "quality": 64,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2026-05-09",
+    "cover": "https://i0.hdslb.com/bfs/archive/b8f8b0520a9d34eadb3a3e7ecbfa5dea863dbed0.jpg"
   },
   {
     "id": "web-a5f5c3f4a122",
@@ -2642,6 +3081,124 @@
     "crawledAt": "2026-12-08",
     "publishedAt": "2024-11-27",
     "cover": "https://i1.hdslb.com/bfs/archive/2e96311e8bd1068ca2ca687e99a55b91cba4454e.png"
+  },
+  {
+    "id": "bili-BV1sU1NYyEHH",
+    "title": "【干货】从0开始制作AI动画短片全流程思路拆解（上）",
+    "summary": "【干货】从0开始制作AI动画短片全流程思路拆解（上） 朱雷蒙Remo · 2024-10-24 · 20 万 次播放 · 27:36 完全没有动画基础的情况下利用AI工具制作一部动画短片？ AI动画短片制作全流程系列的第一期：思路拆解。 如果看完之后对您有所帮助，还请关注、点赞、收藏 支持一下Remo谢谢啦！ 在 B ",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1sU1NYyEHH",
+    "author": "朱雷蒙Remo",
+    "tags": [
+      "视频",
+      "产品"
+    ],
+    "format": "视频",
+    "level": 1,
+    "chars": 220,
+    "quality": 63,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2024-10-24",
+    "cover": "https://i0.hdslb.com/bfs/archive/8316b2160a8b487db1e828a453ed4ad5cfd6093e.jpg"
+  },
+  {
+    "id": "bili-BV1CwGGzXEnz",
+    "title": "【comfyui】免费云端部署--只要能上网就能畅快使用comfyui了",
+    "summary": "【comfyui】免费云端部署--只要能上网就能畅快使用comfyui了 Time-AI · 2025-07-10 · 17 万 次播放 · 19:45 comfyui最新版教程，保姆级教程，小白也能轻松掌握 能上网就能免费畅玩comfyui，每月160核时H20顶级显卡免费用 【本期的资料+课堂笔记】在这里——无套路",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1CwGGzXEnz",
+    "author": "Time-AI",
+    "tags": [
+      "学习",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 263,
+    "quality": 63,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2025-07-10",
+    "cover": "https://i2.hdslb.com/bfs/archive/96978112fc2dca1067014170ede29dcf5f42343d.jpg"
+  },
+  {
+    "id": "bili-BV1Yc411g78a",
+    "title": "【入门】大语言模型常用微调框架介绍｜LoRA&Prefix-Tuning&Prompt-Tuning&P-Tuning v2&RLHF微调原理简介",
+    "summary": "【入门】大语言模型常用微调框架介绍｜LoRA&Prefix-Tuning&Prompt-Tuning&P-Tuning v2&RLHF微调原理简介 九天Hector · 2023-06-16 · 3.3 万 次播放 · 33:33 大模型入门系列公开课第三弹《大语言模型常用微调框架介绍》来啦！大模型微调作为大语言模型定",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1Yc411g78a",
+    "author": "九天Hector",
+    "tags": [
+      "学习",
+      "提示词",
+      "模型"
+    ],
+    "format": "视频",
+    "level": 3,
+    "chars": 435,
+    "quality": 63,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2023-06-16",
+    "cover": "https://i2.hdslb.com/bfs/archive/a890901c44eb765f1d80b274b1080669a03d83eb.jpg"
+  },
+  {
+    "id": "bili-BV1C33kzNEGf",
+    "title": "【有手就会】10分钟带你用Qwen3+Dify快速造一个超强AI股票分析系统，轻松构建高效智能体，小白也能快速学会（附教程文档）",
+    "summary": "【有手就会】10分钟带你用Qwen3+Dify快速造一个超强AI股票分析系统，轻松构建高效智能体，小白也能快速学会（附教程文档） 智泊AI官网 · 2025-07-07 · 6.3 万 次播放 · 14:12 视频配套仔料+大模型入门到进阶全套仔料 已经整理打包好 如果视频对你有用的话请一键三连【长按点赞】支持一下up",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1C33kzNEGf",
+    "author": "智泊AI官网",
+    "tags": [
+      "模型",
+      "学习",
+      "Agent"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 226,
+    "quality": 63,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2025-07-07",
+    "cover": "https://i0.hdslb.com/bfs/archive/d083acb00acd438ddf9272aa4a733e6a289f0fdb.jpg"
+  },
+  {
+    "id": "bili-BV1eGUPYwEGe",
+    "title": "喂饭教程！25分钟本地部署Qwen2大模型：配置、微调、部署+效果展示，带你训练自己的行业大模型！",
+    "summary": "喂饭教程！25分钟本地部署Qwen2大模型：配置、微调、部署+效果展示，带你训练自己的行业大模型！ 吴恩达机器学习 · 2024-11-13 · 7.4 万 次播放 · 25:3 • 资源：代码和大模型礼包评论区自取 • 老师：紫陌洛西 • 简介： qwen系列大模型本地部署，法律大模型训练， 只需要5G内存部署本地大",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1eGUPYwEGe",
+    "author": "吴恩达机器学习",
+    "tags": [
+      "模型",
+      "学习",
+      "AI 编程"
+    ],
+    "format": "视频",
+    "level": 3,
+    "chars": 278,
+    "quality": 63,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2024-11-13",
+    "cover": "https://i2.hdslb.com/bfs/archive/087dbdf37957c00b5ba361f1d64245aee90a62b1.jpg"
+  },
+  {
+    "id": "bili-BV1HTzEYbEv3",
+    "title": "练习两周半，使用Qwen2.5-0.5B和SigLIP从零开始训练多模态大模型，从预训练到SFT完整流程，让你真正搞懂多模态大模型",
+    "summary": "练习两周半，使用Qwen2.5-0.5B和SigLIP从零开始训练多模态大模型，从预训练到SFT完整流程，让你真正搞懂多模态大模型 偷星九月333 · 2024-11-30 · 5.2 万 次播放 · 27:12 使用Qwen2.5-0.5B和SigLIP从零开始训练多模态大模型，训练和推理代码完全使用transfor",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1HTzEYbEv3",
+    "author": "偷星九月333",
+    "tags": [
+      "模型",
+      "学习",
+      "AI 编程"
+    ],
+    "format": "视频",
+    "level": 3,
+    "chars": 243,
+    "quality": 63,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2024-11-30",
+    "cover": "https://i0.hdslb.com/bfs/archive/b676d103f169e444daaa27cb72434d020b71e547.jpg"
   },
   {
     "id": "bili-BV12LR1B3EUt",
@@ -3390,6 +3947,264 @@
     "cover": "https://i0.hdslb.com/bfs/archive/b0b9da0de06fe8b30f6d48fe873574e2cd82a0a0.jpg"
   },
   {
+    "id": "bili-BV1SqAVzLEci",
+    "title": "2026 AI Agent框架终极指南：从入门到生产部署的选型地图，10大框架五大范式，一期全讲透",
+    "summary": "2026 AI Agent框架终极指南：从入门到生产部署的选型地图，10大框架五大范式，一期全讲透 唐国梁Tommy · 2026-03-19 · 4.6 万 次播放 · 17:14 2024年GitHub上Agent框架从14个暴增到89个，到2026年3月只剩10个主力玩家。这期视频不逐个念介绍，而是从底层架构范式",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1SqAVzLEci",
+    "author": "唐国梁Tommy",
+    "tags": [
+      "学习",
+      "Agent",
+      "AI 编程"
+    ],
+    "format": "视频",
+    "level": 3,
+    "chars": 289,
+    "quality": 62,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2026-03-19",
+    "cover": "https://i1.hdslb.com/bfs/archive/64b1630f2c6e4d0f797d3abe4f1fdaac793550da.jpg"
+  },
+  {
+    "id": "bili-BV1ntQBBuEBK",
+    "title": "掌握 OpenClaw 完全接管 Chrome 浏览器，Chrome MCP 协议使用，OpenClaw 控制浏览器实操案例分享！",
+    "summary": "掌握 OpenClaw 完全接管 Chrome 浏览器，Chrome MCP 协议使用，OpenClaw 控制浏览器实操案例分享！ 余子越Talk · 2026-03-24 · 3.8 万 次播放 · 14:3 Chrome 浏览器与 MCP 协议的结合，主要体现在将浏览器作为一个“数据源”或“操作接口”，让 AI 能",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1ntQBBuEBK",
+    "author": "余子越Talk",
+    "tags": [
+      "Agent",
+      "产品",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 374,
+    "quality": 62,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2026-03-24",
+    "cover": "https://i0.hdslb.com/bfs/archive/a1d8d128c39133626c754eb675032e29e9fce42d.jpg"
+  },
+  {
+    "id": "bili-BV1p24y1q7NU",
+    "title": "大模型技术综述一览-北大博士后人工智能专家卢菁博士授课 1.大模型的技术架构 2.大模型微调的主流方法集合 3.大模型和大数据的关系 4.GPU并行计算以及如何",
+    "summary": "大模型技术综述一览-北大博士后人工智能专家卢菁博士授课 1.大模型的技术架构 2.大模型微调的主流方法集合 3.大模型和大数据的关系 4.GPU并行计算以及如何 卢菁博士 · 2023-02-08 · 37 万 次播放 · 59:49 大模型技术综述一览-北大博士后人工智能专家卢菁博士授课 1.大模型的技术架构 2.大",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1p24y1q7NU",
+    "author": "卢菁博士",
+    "tags": [
+      "模型",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 3,
+    "chars": 273,
+    "quality": 62,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2023-02-08",
+    "cover": "https://i0.hdslb.com/bfs/archive/311d28190fe0362e803c44e880439046e133e015.jpg"
+  },
+  {
+    "id": "bili-BV1hSyoz3EH9",
+    "title": "11月25日最新Codex使用安装教程，手把手教你在国内怎么免费安装使用Codex和接入deepseek，零基础快速上手codex实战案例！",
+    "summary": "11月25日最新Codex使用安装教程，手把手教你在国内怎么免费安装使用Codex和接入deepseek，零基础快速上手codex实战案例！ codex安装教程 · 2026-11-24 · 4.9 万 次播放 · 30:49 一个冷知识:点赞是免费的!！ 但是可以让辛苦做视频的UP主开心快乐一整天!!! 视频配套的操",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1hSyoz3EH9",
+    "author": "codex安装教程",
+    "tags": [
+      "学习",
+      "模型",
+      "产品"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 240,
+    "quality": 62,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2026-11-24",
+    "cover": "https://i2.hdslb.com/bfs/archive/cf21126dcd8e493eede7471bba4915452f2c9ceb.jpg"
+  },
+  {
+    "id": "bili-BV1LmHq6HEKb",
+    "title": "最开放版来了！Qwen3.8-Flash-Next Strata版 AI 大模型本地部署教程｜MTP 加速 8GB 显卡就能跑",
+    "summary": "最开放版来了！Qwen3.8-Flash-Next Strata版 AI 大模型本地部署教程｜MTP 加速 8GB 显卡就能跑 X超哥来了 · 2026-10-04 · 8.9 万 次播放 · 18:31 视频中相关资料地址：👉https://www.xgdn.com/90.html 【Strata 项目下载】 夸克",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1LmHq6HEKb",
+    "author": "X超哥来了",
+    "tags": [
+      "模型",
+      "学习",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 418,
+    "quality": 62,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2026-10-04",
+    "cover": "https://i2.hdslb.com/bfs/archive/bcc55bc15dcf35a1fa571300065d6745af266f44.jpg"
+  },
+  {
+    "id": "bili-BV13saX6UEvg",
+    "title": "Qwen image 2.1 文生图/图像编辑 多功能一体化 提速50%，最人性化流程 用这一个就够了",
+    "summary": "Qwen image 2.1 文生图/图像编辑 多功能一体化 提速50%，最人性化流程 用这一个就够了 孤海FOTO · 2026-09-29 · 4.7 万 次播放 · 19:21 开源最强！低显存可玩。文生图，图像编辑，反推洗图，抠图去背景，透明图生成，移除、扩图、局部重绘，画圈编辑，遮罩编辑，多图融合，高清修复，",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV13saX6UEvg",
+    "author": "孤海FOTO",
+    "tags": [
+      "图像",
+      "模型",
+      "Agent"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 411,
+    "quality": 62,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2026-09-29",
+    "cover": "https://i2.hdslb.com/bfs/archive/ab85d32222382ad13b6330d3f6700bc99412ac0e.jpg"
+  },
+  {
+    "id": "bili-BV12LN3zzE71",
+    "title": "【OpenClaw】本地/云服安装+免费无限Qwen3.5模型全避坑 不用1000花钱装 震撼首发免费token自用生产全够用",
+    "summary": "【OpenClaw】本地/云服安装+免费无限Qwen3.5模型全避坑 不用1000花钱装 震撼首发免费token自用生产全够用 Syskuku暮雪逢樱 · 2026-03-08 · 7.0 万 次播放 · 11:8 视频简介（B站） 这期教你 不花钱 把 OpenClaw 跑起来，并完成 接入 Qwen3.5：从环境准",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV12LN3zzE71",
+    "author": "Syskuku_暮雪逢樱",
+    "tags": [
+      "模型",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 1,
+    "chars": 394,
+    "quality": 62,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2026-03-08",
+    "cover": "https://i2.hdslb.com/bfs/archive/f7f0e437bf62973b89587adb1fb91882427bf735.jpg"
+  },
+  {
+    "id": "bili-BV1MdhJzvEB5",
+    "title": "个人电脑最强AI模型，Qwen3-30B本地部署全网最详细教程！",
+    "summary": "个人电脑最强AI模型，Qwen3-30B本地部署全网最详细教程！ AI博士嗨嗨 · 2025-08-01 · 9.3 万 次播放 · 12:42 Qwen3-30B作为个人电脑本地部署的强力模型，含思考与非思考两版本，性能顶尖。本教程详解Ollama和LM Studio两大平台的部署步骤，从安装到使用，小白也能轻松掌握",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1MdhJzvEB5",
+    "author": "AI博士嗨嗨",
+    "tags": [
+      "模型",
+      "学习",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 237,
+    "quality": 62,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2025-08-01",
+    "cover": "https://i0.hdslb.com/bfs/archive/753e70fb86f12c12f7a89f09379ff1fba649e72d.jpg"
+  },
+  {
+    "id": "bili-BV1Q7fiYVExW",
+    "title": "【喂饭教程】30分钟学会Qwen2.5-7B从零微调行业大模型实战，全程干货，手把手教学，环境配置+模型微调+模型部署+效果展示详细教程！草履虫都能学会！",
+    "summary": "【喂饭教程】30分钟学会Qwen2.5-7B从零微调行业大模型实战，全程干货，手把手教学，环境配置+模型微调+模型部署+效果展示详细教程！草履虫都能学会！ Agent产品经理 · 2025-01-23 · 2.2 万 次播放 · 27:59 视频配套Qwen2.5-7B微调操作手册和源码，以及大模型相关资源打包好了！ ",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1Q7fiYVExW",
+    "author": "Agent产品经理",
+    "tags": [
+      "学习",
+      "模型",
+      "Agent"
+    ],
+    "format": "视频",
+    "level": 3,
+    "chars": 224,
+    "quality": 62,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2025-01-23",
+    "cover": "https://i2.hdslb.com/bfs/archive/5e7c8e1a5fdc40b98e5226f119ada72e268faa8c.jpg"
+  },
+  {
+    "id": "bili-BV1ugdgBQED4",
+    "title": "【小白教程】手摸手彻底掌握 Agent Skills！让你少走99%的弯路！",
+    "summary": "【小白教程】手摸手彻底掌握 Agent Skills！让你少走99%的弯路！ iwenwiki · 2026-05-08 · 8.5 万 次播放 · 55:3 一次搞懂Agent Skills原理 还有技能生成器～ 将Agent Skills从入门到实战讲透的教程，小白也能轻松学会，少走99%的弯路！ 在 B 站观看原",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1ugdgBQED4",
+    "author": "iwenwiki",
+    "tags": [
+      "学习",
+      "Agent",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 3,
+    "chars": 216,
+    "quality": 62,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2026-05-08",
+    "cover": "https://i0.hdslb.com/bfs/archive/a0afece85811c61ecfe0554248379d22445a8de2.jpg"
+  },
+  {
+    "id": "bili-BV1CwGJ6dEF8",
+    "title": "Claude Cowork 30分钟超全教程，全球强者都在用。",
+    "summary": "Claude Cowork 30分钟超全教程，全球强者都在用。 檀东东Tango · 2026-05-24 · 4.5 万 次播放 · 30:14 30min 学透！Claude Cowork，应该是当下最强的全能办公Agent，用了十几个实用案例把MCP、Connectors、Skills、Memory、定时任务、远",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1CwGJ6dEF8",
+    "author": "檀东东Tango",
+    "tags": [
+      "模型",
+      "学习",
+      "Agent"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 251,
+    "quality": 62,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2026-05-24",
+    "cover": "https://i2.hdslb.com/bfs/archive/a11e921d8de1c228cfe0d23d30b23344e6a3755f.jpg"
+  },
+  {
+    "id": "bili-BV1Nv1zzQE88",
+    "title": "Claude真那么容易封？极简防封+被封全额退，GPT和Gemini这么强，Claude真比它们弱了吗？顺手教你搭Personal Agent【无引流纯免费】",
+    "summary": "Claude真那么容易封？极简防封+被封全额退，GPT和Gemini这么强，Claude真比它们弱了吗？顺手教你搭Personal Agent【无引流纯免费】 电子雪貂饲养员 · 2026-12-02 · 4.6 万 次播放 · 39:2 本期为纯个人实测与主观体感分享，不卖号、不接代充、不帮代注册、不推中转站，也不推",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1Nv1zzQE88",
+    "author": "电子雪貂饲养员",
+    "tags": [
+      "模型",
+      "Agent",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 368,
+    "quality": 62,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2026-12-02",
+    "cover": "https://i2.hdslb.com/bfs/archive/ee163e27de1501e06f65cf633960cbacc0dec7ef.jpg"
+  },
+  {
+    "id": "bili-BV1m9r7BeE4s",
+    "title": "Claude Skills 零基础入门安装+实际案例演示【Claude Skills 实战营直播课 01 】【Vibe Coding】",
+    "summary": "Claude Skills 零基础入门安装+实际案例演示【Claude Skills 实战营直播课 01 】【Vibe Coding】 ai798Lab · 2026-01-13 · 1.5 万 次播放 · 49:55 如果你想拿直播里的 SOP 文档、实操步骤文本教程，以及 Skill 文件可以看一下我的个人简介联系",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1m9r7BeE4s",
+    "author": "ai798Lab",
+    "tags": [
+      "AI 编程",
+      "学习",
+      "产品"
+    ],
+    "format": "视频",
+    "level": 3,
+    "chars": 426,
+    "quality": 62,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2026-01-13",
+    "cover": "https://i0.hdslb.com/bfs/archive/791014ed651833db1de3b03ded7f34acb1279be9.jpg"
+  },
+  {
     "id": "web-f3e30d8cdb28",
     "title": "百万美金“掀翻”大模型牌桌！这家AI初创让搞模型不再是大厂专利",
     "summary": "< img id=\"wximg\" src=\"https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png\" width=\"400\" height=\"400\" 2026-12-07 12:55:49 来源：量子位 模型、数据、训练框架都开源了 一水 发自",
@@ -3857,6 +4672,84 @@
     "cover": "https://i0.hdslb.com/bfs/archive/6cce74d470814d5ed3ab5f7b25d17f17b91adf9a.jpg"
   },
   {
+    "id": "bili-BV1CbAczAEYH",
+    "title": "【VCP】本地部署Qwen3.5 未删减版，隐私安全的角色扮演神器！",
+    "summary": "【VCP】本地部署Qwen3.5 未删减版，隐私安全的角色扮演神器！ 惫懒の欧阳川 · 2026-03-21 · 12 万 次播放 · 13:29 欧阳又来送福利了！这次跟大家分享如何把Qwen3.5部署到本地，配合VCP进行酣畅淋漓的角色扮演～ 如果对你还有什么想看的评论区留言，最后不要忘记三连支持一下下啦😋～ 在",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1CbAczAEYH",
+    "author": "惫懒の欧阳川",
+    "tags": [
+      "模型",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 223,
+    "quality": 61,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2026-03-21",
+    "cover": "https://i2.hdslb.com/bfs/archive/ccaa20f90cb7342468dd869126ffeda441af245e.jpg"
+  },
+  {
+    "id": "bili-BV1xQpZ6AEjX",
+    "title": "仅 3.34GB 大小！Qwen-Image-2.1-Turbo 最开放版 AI 大模型本地部署教程｜图片生成，效果炸裂！",
+    "summary": "仅 3.34GB 大小！Qwen-Image-2.1-Turbo 最开放版 AI 大模型本地部署教程｜图片生成，效果炸裂！ X超哥来了 · 2026-10-13 · 6.8 万 次播放 · 22:58 视频中相关资料地址：👉 https://www.xgdn.com/96.html 【大模型下载地址】 夸克网盘下载地",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1xQpZ6AEjX",
+    "author": "X超哥来了",
+    "tags": [
+      "模型",
+      "学习",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 340,
+    "quality": 61,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2026-10-13",
+    "cover": "https://i2.hdslb.com/bfs/archive/06a74b35b5a0557e63fdcc00d9309f85c39a77f2.jpg"
+  },
+  {
+    "id": "bili-BV1BNzFB4EFU",
+    "title": "【ComfyUi 】AI漫剧 | 短剧手搓版本地教程 | 一键生成剧本+角色+场景+分镜+视频 | 手把手从零开始全流程教学，真正打通AI短剧全链路",
+    "summary": "【ComfyUi 】AI漫剧 | 短剧手搓版本地教程 | 一键生成剧本+角色+场景+分镜+视频 | 手把手从零开始全流程教学，真正打通AI短剧全链路 WorkFisher · 2026-01-22 · 6.4 万 次播放 · 26:46 RunningHub：一键漫剧 | 分镜流（免费版） 体验地址：https://w",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1BNzFB4EFU",
+    "author": "WorkFisher",
+    "tags": [
+      "学习",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 1,
+    "chars": 437,
+    "quality": 61,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2026-01-22",
+    "cover": "https://i0.hdslb.com/bfs/archive/029ce8011ba09770f4c747b29a59eba2cb4c2cb0.jpg"
+  },
+  {
+    "id": "bili-BV1sMBfBiEx5",
+    "title": "让 Claude Skills 把科普类视频自动化跑通 【 Claude Skills 让一切自动化 01 】【Vibe Coding】",
+    "summary": "让 Claude Skills 把科普类视频自动化跑通 【 Claude Skills 让一切自动化 01 】【Vibe Coding】 ai798Lab · 2026-01-22 · 2.8 万 次播放 · 53:53 如果你想拿视频里的 SOP 文档、实操步骤文本教程，以及 Skill 文件可以看一下我的个人简介联",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1sMBfBiEx5",
+    "author": "ai798Lab",
+    "tags": [
+      "AI 编程",
+      "视频",
+      "模型"
+    ],
+    "format": "视频",
+    "level": 1,
+    "chars": 234,
+    "quality": 61,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2026-01-22",
+    "cover": "https://i1.hdslb.com/bfs/archive/ccfb2dd571b940cdab745fb2fadf44573c8c404e.jpg"
+  },
+  {
     "id": "x-2129365734069329958",
     "title": "美东时间 12 月 5 日，Anthropic 和 OpenAI 两家公司罕见地在官网发了同一份联合声明。",
     "summary": "宝玉 · X 宝玉 (@dotey) · 2026-12-06 美东时间 12 月 5 日，Anthropic 和 OpenAI 两家公司罕见地在官网发了同一份联合声明。两家测试未发布的 AI 模型时，各自在保护日常互联网的部分加密算法里，找到了底层数学弱点。 核心信息有三点： 1. 弱点藏在底层数学公式里，不是新造出",
@@ -4168,6 +5061,106 @@
     "cover": "https://i0.hdslb.com/bfs/archive/568b343083c33ba82a49d25ec0e4e63244b1b738.jpg"
   },
   {
+    "id": "bili-BV1Xwc6eoEW5",
+    "title": "DeepSeek v3+GraphRAG技术实战｜DeepSeek v3知识图谱检索增强技术实战",
+    "summary": "DeepSeek v3+GraphRAG技术实战｜DeepSeek v3知识图谱检索增强技术实战 九天Hector · 2025-01-16 · 3.9 万 次播放 · 44:1 DeepSeek v3+GraphRAG技术实战教程来啦！一站式详解DeepSeek v3接入最强检索增强系统GraphRAG全流程！ ✅置",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1Xwc6eoEW5",
+    "author": "九天Hector",
+    "tags": [
+      "模型",
+      "视频",
+      "学习"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 289,
+    "quality": 60,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2025-01-16",
+    "cover": "https://i1.hdslb.com/bfs/archive/7ebd9fcf48e4d1207874e7d4c47dacfe9d35f5a2.jpg"
+  },
+  {
+    "id": "bili-BV1FJ8Z66EfF",
+    "title": "🚀OpenAI划时代独创新协议：WebMCP让网站主动暴露工具给AI Agent调用！新浏览器插件深度实测：Codex直接进入Chrome侧边栏！实测论文分析",
+    "summary": "🚀OpenAI划时代独创新协议：WebMCP让网站主动暴露工具给AI Agent调用！新浏览器插件深度实测：Codex直接进入Chrome侧边栏！实测论文分析 AI超元域 · 2026-08-26 · 3.0 万 次播放 · 11:51 视频简介： WebMCP 到底是什么？我实测 OpenAI 官方 Demo，网站",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1FJ8Z66EfF",
+    "author": "AI超元域",
+    "tags": [
+      "Agent",
+      "产品",
+      "AI 编程"
+    ],
+    "format": "视频",
+    "level": 3,
+    "chars": 438,
+    "quality": 60,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2026-08-26",
+    "cover": "https://i0.hdslb.com/bfs/archive/0dffbbfc06a9b210df4e7c9c8fbf9e218b161139.jpg"
+  },
+  {
+    "id": "bili-BV1HjjozdEdA",
+    "title": "【AI聊天机器人搭建教程】1小时学会完整搭建一个基于大语言模型的AI聊天机器人，Spring AI + DeepSeek + Ollama + Vue全栈实战",
+    "summary": "【AI聊天机器人搭建教程】1小时学会完整搭建一个基于大语言模型的AI聊天机器人，Spring AI + DeepSeek + Ollama + Vue全栈实战 AI小羊失棉了 · 2025-05-27 · 1.3 万 次播放 · 56:35 1小时学会完整搭建一个基于大语言模型的AI聊天机器人，涵盖前后端开发、模型部署",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1HjjozdEdA",
+    "author": "AI小羊失棉了",
+    "tags": [
+      "模型",
+      "AI 编程",
+      "学习"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 263,
+    "quality": 60,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2025-05-27",
+    "cover": "https://i2.hdslb.com/bfs/archive/797a057a79955c8571bee329d76d5c6ec428ac4d.jpg"
+  },
+  {
+    "id": "bili-BV1usg56UEKT",
+    "title": "Anthropic 官方：37分钟教你写出全自动 AI 员工",
+    "summary": "Anthropic 官方：37分钟教你写出全自动 AI 员工 YouTube精彩视频- · 2026-08-12 · 1.5 万 次播放 · 36:50 【Anthropic 官方：37分钟教你写出全自动 AI 员工】Anthropic 办了一场含金量极高的“Code w/ Claude”大会，官方工程师手把手教学，搞",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1usg56UEKT",
+    "author": "YouTube精彩视频-",
+    "tags": [
+      "Agent",
+      "学习",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 396,
+    "quality": 60,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2026-08-12",
+    "cover": "https://i1.hdslb.com/bfs/archive/d7ee5b3f891ce914959e0013bec47c5184b314f9.jpg"
+  },
+  {
+    "id": "bili-BV1kMex6aEEY",
+    "title": "Matt Pocock 直播：/retro丨从 grill 到 retro 的工作流全流程 —— GitHub Copilot Day",
+    "summary": "Matt Pocock 直播：/retro丨从 grill 到 retro 的工作流全流程 —— GitHub Copilot Day ChHsich · 2026-09-15 · 1.7 万 次播放 · 41:6 Matt Pocock（mattpocock/skills 作者，仓库已 25.9 万 star）在 G",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1kMex6aEEY",
+    "author": "ChHsich",
+    "tags": [
+      "AI 编程",
+      "Agent",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 425,
+    "quality": 60,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2026-09-15",
+    "cover": "https://i0.hdslb.com/bfs/archive/e476a2259e008a1884cdf0961d4705349a49847f.jpg"
+  },
+  {
     "id": "x-2129962742786277793",
     "title": "MCP 解决了工具调用的统一标准",
     "summary": "宝玉 · X 宝玉 (@dotey) · 2026-12-07 MCP 解决了工具调用的统一标准 Skill 解决了 LLM 专业领域技能不足的问题 Artifacts 要解决的是所见即所得编辑以及 Agent 和人一起协作的问题。 1. 所见即所得 Skill 很好，但是它的结果除非你起个浏览器页面，否则看不到。 比",
@@ -4453,6 +5446,106 @@
     "cover": "https://i0.hdslb.com/bfs/archive/559b2ab15280267f59ab4d873af86645430c7380.jpg"
   },
   {
+    "id": "bili-BV1jP386GELD",
+    "title": "【AI实战】AI Agent智能电商导购平台，基于SpringAI+RAG+Springboot的智能商城导购和运营增长平台",
+    "summary": "【AI实战】AI Agent智能电商导购平台，基于SpringAI+RAG+Springboot的智能商城导购和运营增长平台 武哥聊编程 · 2026-07-30 · 2.6 万 次播放 · 44:49 完整项目资料：https://aigcbaba.com/course/99 在 B 站观看原视频",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1jP386GELD",
+    "author": "武哥聊编程",
+    "tags": [
+      "Agent",
+      "企业",
+      "AI 编程"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 204,
+    "quality": 59,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2026-07-30",
+    "cover": "https://i0.hdslb.com/bfs/archive/3213fdbc348234bf7ae71f3260bc45f9cb8b8e7e.jpg"
+  },
+  {
+    "id": "bili-BV18DAnegE49",
+    "title": "Cline MCP MarketPlace：替代人的AI员工人才市场来了，cline开放MCP开源AI应用商店，这次的发布开启了Agent互联网协议的第一步",
+    "summary": "Cline MCP MarketPlace：替代人的AI员工人才市场来了，cline开放MCP开源AI应用商店，这次的发布开启了Agent互联网协议的第一步 AIGCLINK · 2025-02-20 · 1.7 万 次播放 · 12:29 Cline MCP MarketPlace：替代人的AI员工人才市场来了，cl",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV18DAnegE49",
+    "author": "AIGCLINK",
+    "tags": [
+      "Agent",
+      "AI 编程",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 3,
+    "chars": 311,
+    "quality": 59,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2025-02-20",
+    "cover": "https://i2.hdslb.com/bfs/archive/417c931395f8a404bb778e22ea1ed739cb3c6156.jpg"
+  },
+  {
+    "id": "bili-BV11VdDYaESW",
+    "title": "MCP+DeepSeek，AI自动做爬虫逆向，抢饭碗的来了？",
+    "summary": "MCP+DeepSeek，AI自动做爬虫逆向，抢饭碗的来了？ 图灵AI大模型 · 2025-04-11 · 1.5 万 次播放 · 41:21 人工智能做爬虫逆向开始变得可能了，视频中的【开源项目源代码+完整配置JSON文件+爬虫实战demo】已打包好！ 【视频配套籽料+问题解答请看”平论区置顶”自取哦】允许礼貌白嫖 ",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV11VdDYaESW",
+    "author": "图灵AI大模型",
+    "tags": [
+      "模型",
+      "Agent",
+      "AI 编程"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 275,
+    "quality": 59,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2025-04-11",
+    "cover": "https://i0.hdslb.com/bfs/archive/16326e7bbd1c55da167ba0277cb521bbdea8d34e.jpg"
+  },
+  {
+    "id": "bili-BV1gWbR67EwN",
+    "title": "DeepSeek Harness实战与原理详解：一切皆插件到底有多强？四大运行模式、时空任务编排与 Agent生态壁垒实战！AI Agent开发",
+    "summary": "DeepSeek Harness实战与原理详解：一切皆插件到底有多强？四大运行模式、时空任务编排与 Agent生态壁垒实战！AI Agent开发 卢菁博士 · 2026-08-16 · 2.1 万 次播放 · 33:54 主题：DeepSeek Harness 核心能力讲解——从 Plugin 生态到 Agent 护城",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1gWbR67EwN",
+    "author": "卢菁博士",
+    "tags": [
+      "Agent",
+      "AI 编程",
+      "模型"
+    ],
+    "format": "视频",
+    "level": 3,
+    "chars": 430,
+    "quality": 59,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2026-08-16",
+    "cover": "https://i1.hdslb.com/bfs/archive/b5e87d29a617d224e0e7662e7512eb6eb076a8d4.jpg"
+  },
+  {
+    "id": "bili-BV1fcEr6tEcY",
+    "title": "CodeX 进阶教程：模型变强后，开发流程该怎么重做？",
+    "summary": "CodeX 进阶教程：模型变强后，开发流程该怎么重做？ 废才俱乐部Club · 2026-06-12 · 1.4 万 次播放 · 40:13 Fable 5 已经上线，GPT-5.5 和 Opus 4.8 也在逼近新的能力边界，接下来 GPT-5.6 可能还会继续爆发；当大模型已经足够自主时，AI 开发的 Harnes",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1fcEr6tEcY",
+    "author": "废才俱乐部Club",
+    "tags": [
+      "模型",
+      "AI 编程",
+      "学习"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 249,
+    "quality": 59,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2026-06-12",
+    "cover": "https://i0.hdslb.com/bfs/archive/658b49161732a05c23a46cdae0ba773171ce31c9.jpg"
+  },
+  {
     "id": "web-18cd3fb0e4dd",
     "title": "高考志愿填报进入AI助理时代：一个AI如何串起升学规划全流程？",
     "summary": "< img id=\"wximg\" src=\"https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png\" width=\"400\" height=\"400\" 2026-12-07 18:21:18 来源：量子位 20万用户验证、覆盖29省招录库 允中 ",
@@ -4684,6 +5777,65 @@
     "cover": "https://i1.hdslb.com/bfs/archive/d1471fd3fa807fb8cbf9e8693d0f1bf7ffaf4478.jpg"
   },
   {
+    "id": "bili-BV12JQEYYEG6",
+    "title": "白话讲解 mcp 协议(下)",
+    "summary": "白话讲解 mcp 协议(下) 葬爱非主流小明 · 2025-03-12 · 2.1 万 次播放 · 12:58 面向开发者的大白话讲解MCP科谱的完结篇来了，ppt和录制太花时间了，希望这些知识能帮到你，这是我参考开源积累的知识 在 B 站观看原视频",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV12JQEYYEG6",
+    "author": "葬爱非主流小明",
+    "tags": [
+      "Agent",
+      "AI 编程",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 179,
+    "quality": 58,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2025-03-12",
+    "cover": "https://i1.hdslb.com/bfs/archive/64324e16ef56f0184c0266eb1dd56ac2e1cf40f7.jpg"
+  },
+  {
+    "id": "bili-BV1HmojYNE76",
+    "title": "15分钟Java快速构建MCP Server",
+    "summary": "15分钟Java快速构建MCP Server 有趣程序员的boredlife · 2025-04-14 · 1.9 万 次播放 · 15:27 15分钟Java快速构建MCP Server 在 B 站观看原视频",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1HmojYNE76",
+    "author": "有趣程序员的boredlife",
+    "tags": [
+      "Agent",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 159,
+    "quality": 58,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2025-04-14",
+    "cover": "https://i1.hdslb.com/bfs/archive/a90856708f1f32273c5fc76e11e82bdac053c78a.jpg"
+  },
+  {
+    "id": "bili-BV1dRTRzUED3",
+    "title": "A2A协议深度解析 - 第 2 部分：流式返回 + 多Agent场景",
+    "summary": "A2A协议深度解析 - 第 2 部分：流式返回 + 多Agent场景 马克的技术工作坊 · 2025-06-08 · 2.4 万 次播放 · 17:18 A2A 协议深度解析 (2) - 流式返回 + 多 Agent 场景 a2a Google LLM Agent AI 编程 时间轴： 00:00 视频内容介绍 00:",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1dRTRzUED3",
+    "author": "马克的技术工作坊",
+    "tags": [
+      "Agent",
+      "AI 编程",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 281,
+    "quality": 58,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2025-06-08",
+    "cover": "https://i2.hdslb.com/bfs/archive/1bbdb18367ffe540e0685f4b75cbbc2171c1e066.jpg"
+  },
+  {
     "id": "x-2124118137671155887",
     "title": "how to write Agent SKILLS that actually work:",
     "summary": "Akshay Pachaar · X Akshay 🚀 (@akshaypachaar) · 2026-11-21 how to write Agent SKILLS that actually work: 1. watch the agent fail before you write anything (run ",
@@ -4775,6 +5927,24 @@
     "quality": 58,
     "crawledAt": "2026-12-05",
     "publishedAt": "2026-12-03"
+  },
+  {
+    "id": "bili-BV1ANkAYxELX",
+    "title": "2025年最火的AI赛道？！",
+    "summary": "2025年最火的AI赛道？！ 黑皮诺NULL · 2024-12-18 · 2.4 万 次播放 · 11:44 （该视频暂无文字简介，可直接在站内播放器观看。） 在 B 站观看原视频",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1ANkAYxELX",
+    "author": "黑皮诺NULL",
+    "tags": [
+      "视频"
+    ],
+    "format": "视频",
+    "level": 1,
+    "chars": 145,
+    "quality": 57,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2024-12-18",
+    "cover": "https://i1.hdslb.com/bfs/archive/934452786af1d13aa20f8dc65f5461d8e6249b5a.jpg"
   },
   {
     "id": "x-2080333504446108104",

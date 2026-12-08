@@ -48,9 +48,19 @@ export function discoverFeed(profile: DiscoverProfile, n = 60): DiscoverItem[] {
 
   // 从收藏内容里学习兴趣：收藏过的标签权重更高
   const savedTags = new Map<string, number>();
+  let savedVideo = 0;
   for (const id of profile.saved) {
     const item = byId.get(id);
-    item?.tags.forEach((t) => savedTags.set(t, (savedTags.get(t) ?? 0) + 1));
+    if (!item) continue;
+    item.tags.forEach((t) => savedTags.set(t, (savedTags.get(t) ?? 0) + 1));
+    if (item.format === "视频" || item.id.startsWith("bili-")) savedVideo += 1;
+  }
+  const savedVideoRatio = profile.saved.length ? savedVideo / profile.saved.length : 0.4;
+
+  // 负反馈：用户点过「不感兴趣」的内容，其标签也要降权
+  const hiddenTags = new Map<string, number>();
+  for (const id of profile.hidden) {
+    byId.get(id)?.tags.forEach((t) => hiddenTags.set(t, (hiddenTags.get(t) ?? 0) + 1));
   }
 
   const scored = pool
@@ -114,6 +124,17 @@ export function discoverFeed(profile: DiscoverProfile, n = 60): DiscoverItem[] {
       // 图文 / 视频配比：视频池偏少，低于 40% 时优先补视频
       if (video && videoRatio < 0.4) adjusted += 0.08;
       if (!video && videoRatio > 0.65) adjusted += 0.05;
+      // 形态偏好：按收藏结构微调（爱看视频的人更多推视频）
+      if (savedVideo > 0) {
+        if (video && savedVideoRatio > 0.55) adjusted += 0.04;
+        if (!video && savedVideoRatio < 0.25) adjusted += 0.03;
+      }
+      // 负反馈标签：点过不感兴趣的同类内容降权
+      const negHits = item.tags.filter((t) => hiddenTags.has(t)).length;
+      if (negHits) adjusted -= Math.min(0.18, negHits * 0.06);
+      // 新品窗口与低质兜底
+      if (daysSince(item.crawledAt) < 7) adjusted += 0.05;
+      if (item.quality < 58 && !video) adjusted -= 0.12;
       // 冷启动：无兴趣时更看重质量与热度
       if (!interests.size && !savedTags.size && item.quality >= 80) adjusted += 0.04;
 

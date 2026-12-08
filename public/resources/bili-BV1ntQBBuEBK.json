@@ -1,0 +1,6 @@
+{
+  "id": "bili-BV1ntQBBuEBK",
+  "title": "掌握 OpenClaw 完全接管 Chrome 浏览器，Chrome MCP 协议使用，OpenClaw 控制浏览器实操案例分享！",
+  "content": "# 掌握 OpenClaw 完全接管 Chrome 浏览器，Chrome MCP 协议使用，OpenClaw 控制浏览器实操案例分享！\n\n> 余子越Talk · 2026-03-24 · 3.8 万 次播放 · 14:3\n\nChrome 浏览器与 MCP 协议的结合，主要体现在将浏览器作为一个“数据源”或“操作接口”，让 AI 能够直接读取网页内容、管理书签或执行自动化操作。让每个支持mcp的代理agent都能独立于底层模型使用 DevTools 的强大功能。 官网： https://openclaw.ai/ 余子越的博客： https://yuziyue.com/ 黄金工具箱： https://goldtools.cn/\n\n[在 B 站观看原视频](https://www.bilibili.com/video/BV1ntQBBuEBK)",
+  "sourceUrl": "https://www.bilibili.com/video/BV1ntQBBuEBK"
+}

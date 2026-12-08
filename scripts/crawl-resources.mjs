@@ -279,6 +279,9 @@ function isLearningWorthy(item) {
   if (item._type === "zhihu") {
     return item.chars >= 120 && (titleHit || hits >= 2) && item.quality >= 50;
   }
+  if (item._type === "youtube") {
+    return item.chars >= 60 && (titleHit || hits >= 1) && item.quality >= 46;
+  }
 
   if (item.chars < 900) return false;
   if (hits < 2) return false;
@@ -812,6 +815,80 @@ async function crawlZhihu(source, existingUrls) {
   return out;
 }
 
+/* ----------------------------- YouTube 适配器 ----------------------------- */
+
+async function resolveYoutubeChannel(url) {
+  if (/^UC[\w-]{22}$/.test(url)) return url;
+  const html = await getText(url, 30000);
+  const m = html.match(/"channelId":"(UC[\w-]{22})"/);
+  if (!m) throw new Error("未找到 channelId");
+  return m[1];
+}
+
+/**
+ * YouTube 源：RSS 无播放量，按频道最新视频入库，正文为视频描述。
+ * url 可配置多个频道（@handle 或 channel_id），逗号分隔。
+ */
+async function crawlYoutube(source, existingUrls) {
+  const channels = String(source.url || "")
+    .split(/[,，]/)
+    .map((s) => s.trim())
+    .filter(Boolean);
+  if (!channels.length) throw new Error("未配置 YouTube 频道");
+
+  const limit = source.limit ?? 12;
+  const per = Math.max(2, Math.ceil(limit / channels.length));
+  const out = [];
+
+  for (const channel of channels) {
+    if (out.length >= limit) break;
+    try {
+      const id = await resolveYoutubeChannel(channel);
+      const xml = await getText(`https://www.youtube.com/feeds/videos.xml?channel_id=${id}`, 30000);
+      const feed = await new Parser().parseString(xml);
+      const channelName = plain(feed.title || source.name);
+      for (const it of (feed.items || []).slice(0, per)) {
+        if (out.length >= limit) break;
+        const link = it.link || "";
+        if (!link || (!refresh && existingUrls.has(link))) continue;
+        const title = plain(it.title || "");
+        const desc = plain(it.contentSnippet || it.summary || "");
+        if (!titleHasAi(title) && aiKeywordHits(title, desc) < 1) continue;
+        const vid = String(it.id || "").replace("yt:video:", "");
+        if (!vid) continue;
+        const publishedAt = it.isoDate ? it.isoDate.slice(0, 10) : null;
+        out.push(
+          buildResource({
+            id: `yt-${vid}`,
+            title,
+            content: [
+              `# ${title}`,
+              "",
+              `> ${channelName} · ${publishedAt ?? ""}`,
+              "",
+              desc || "（该视频暂无文字描述，可直接在播放器中观看。）",
+              "",
+              `[在 YouTube 观看](${link})`,
+            ].join("\n"),
+            source: source.name,
+            sourceUrl: link,
+            author: channelName,
+            publishedAt,
+            type: "youtube",
+            format: "视频",
+            boost: 10,
+            cover: `https://i.ytimg.com/vi/${vid}/hqdefault.jpg`,
+          }),
+        );
+      }
+      await sleep(300);
+    } catch (e) {
+      console.warn(`  ! YouTube 频道「${channel}」失败：${e.message}`);
+    }
+  }
+  return out;
+}
+
 /* ----------------------------- 配置 / 主流程 ----------------------------- */
 
 async function loadSources() {
@@ -868,6 +945,7 @@ async function main() {
       else if (source.type === "x") items = await crawlX(source, existingUrls);
       else if (source.type === "bilibili") items = await crawlBilibili(source, existingUrls);
       else if (source.type === "zhihu") items = await crawlZhihu(source, existingUrls);
+      else if (source.type === "youtube") items = await crawlYoutube(source, existingUrls);
       else throw new Error(`未知类型 ${source.type}`);
 
       const before = items.length;

@@ -51,6 +51,7 @@ export default function ResourceDetailPage() {
   const isSaved = saved.includes(meta.id);
   const related = relatedResources(meta.id, 3);
   const bvid = meta.id.startsWith("bili-") ? meta.id.slice(5) : "";
+  const ytId = meta.id.startsWith("yt-") ? meta.id.slice(3) : "";
 
   return (
     <div className="container-x py-8 sm:py-12">
@@ -106,6 +107,20 @@ export default function ResourceDetailPage() {
                   className="absolute inset-0 h-full w-full"
                   allowFullScreen
                   scrolling="no"
+                  frameBorder="0"
+                />
+              </div>
+            </div>
+          )}
+          {ytId && (
+            <div className="mb-6 overflow-hidden rounded-lg border border-line/[0.1] bg-black">
+              <div className="relative aspect-video">
+                <iframe
+                  src={`https://www.youtube.com/embed/${ytId}`}
+                  title={meta.title}
+                  className="absolute inset-0 h-full w-full"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowFullScreen
                   frameBorder="0"
                 />
               </div>
