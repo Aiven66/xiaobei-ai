@@ -280,7 +280,7 @@ function isLearningWorthy(item) {
     return item.chars >= 120 && (titleHit || hits >= 2) && item.quality >= 50;
   }
   if (item._type === "youtube") {
-    return item.chars >= 60 && (titleHit || hits >= 1) && item.quality >= 46;
+    return item.chars >= 20 && (titleHit || hits >= 1);
   }
 
   if (item.chars < 900) return false;
@@ -819,10 +819,30 @@ async function crawlZhihu(source, existingUrls) {
 
 async function resolveYoutubeChannel(url) {
   if (/^UC[\w-]{22}$/.test(url)) return url;
-  const html = await getText(url, 30000);
-  const m = html.match(/"channelId":"(UC[\w-]{22})"/);
-  if (!m) throw new Error("未找到 channelId");
-  return m[1];
+  const fetchHtml = async (u) => {
+    const res = await fetch(u, {
+      headers: {
+        "user-agent": UA,
+        "accept-language": "en-US,en;q=0.9",
+        cookie: "CONSENT=YES+1; SOCS=CAI",
+      },
+      signal: AbortSignal.timeout(30000),
+    });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    return res.text();
+  };
+  const pick = (html) => {
+    const m = html.match(/(?:"channelId"|"externalId")":"(UC[\w-]{22})"/) || html.match(/channel\/(UC[\w-]{22})/);
+    return m?.[1];
+  };
+  const html = await fetchHtml(url);
+  let id = pick(html);
+  if (!id) {
+    const about = await fetchHtml(`${url.replace(/\/$/, "")}/about`).catch(() => "");
+    id = pick(about);
+  }
+  if (!id) throw new Error("未找到 channelId");
+  return id;
 }
 
 /**
