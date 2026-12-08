@@ -124,7 +124,7 @@
     "name": "歸藏 · X",
     "type": "x",
     "url": "https://x.com/op7418",
-    "enabled": false,
+    "enabled": true,
     "limit": 6
   },
   {
@@ -132,7 +132,7 @@
     "name": "宝玉 · X",
     "type": "x",
     "url": "https://x.com/dotey",
-    "enabled": false,
+    "enabled": true,
     "limit": 6
   },
   {
