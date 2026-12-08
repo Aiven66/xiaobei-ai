@@ -226,7 +226,7 @@ export function discoverFeed(profile: DiscoverProfile, n = 60): DiscoverItem[] {
 }
 
 export function discoverStats() {
-  const pool = discoverPool();
+  const pool = discoverPool().filter(isMostlyChinese);
   return {
     total: pool.length,
     lessons: pool.filter((i) => i.kind === "lesson").length,
