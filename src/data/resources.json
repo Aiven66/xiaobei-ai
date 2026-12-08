@@ -8964,5 +8964,161 @@
     "crawledAt": "2026-12-08",
     "publishedAt": "2026-03-30",
     "cover": "https://i.ytimg.com/vi/Ll-wk8x3G_g/hqdefault.jpg"
+  },
+  {
+    "id": "wx-82291de60c5b",
+    "title": "实测Midjourney Niji V8，依旧插画审美天花板。",
+    "summary": "嗨大家好！我是阿真！\n\nMidjourney 终于上线了 Niji V8 模型，实测下来确实有实打实的进步。既然我 V6、V7 都写过，V8 自然也不能错过。\n\n首先要说的是，大家不要对 Niji V8 抱有美感提升以外的过多期待，带着这个心态继续看下去就心平气和了哈哈哈。\n\n经常有朋友问我到底该怎",
+    "source": "微信公众号",
+    "sourceUrl": "https://mp.weixin.qq.com/s/4N9WfTqWBGI-rje99BnPGQ",
+    "author": "阿真",
+    "tags": [
+      "Agent",
+      "RAG",
+      "提示词"
+    ],
+    "format": "图文",
+    "level": 2,
+    "chars": 35933,
+    "quality": 78,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2026-12-02",
+    "_type": "wechat"
+  },
+  {
+    "id": "wx-e4e604811e15",
+    "title": "分享6个快速学习陌生领域的新技巧，黎曼猜想我都能看懂了。",
+    "summary": "这两天应该没有人没看过黎曼猜想被攻克的消息吧，\n\n前情提要一下，11 月 20 号，Anthropic数学家 Alpöge放出一份证明，说自己和Claude合作攻克了黎曼猜想。\n\n只隔了一天，Lean和Mathlib社区就发联合声明正式背书。\n\n确认是真的。\n\n但离谱的地方来了。\n\nAlpöge交出",
+    "source": "微信公众号",
+    "sourceUrl": "https://mp.weixin.qq.com/s/AOzbkjSG4LitswF8F2EzOA",
+    "author": "AI沃茨",
+    "tags": [
+      "提示词"
+    ],
+    "format": "图文",
+    "level": 2,
+    "chars": 5641,
+    "quality": 64,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2026-11-26",
+    "_type": "wechat"
+  },
+  {
+    "id": "wx-a40dcaaf0471",
+    "title": "横评Step5、GLM-5.4、DeepSeek V4.1 Flash，究竟谁更强？",
+    "summary": "大家好，我是冷逸。\n\n还记得上周爆火的HungerG吗？今天正式揭晓答案，原来是阶跃星辰的Step 5。\n\n两个月前，他们发布了Step 5 Preview，今天是Step 5的正式版。\n\n一句话认识这个模型：依旧是MoE稀疏架构，1M上下文，原生多模态，支持文/图/视频输入，最大输出64K tok",
+    "source": "微信公众号",
+    "sourceUrl": "https://mp.weixin.qq.com/s/A_73w8wuxoKKjRC8LtVadQ",
+    "author": "冷逸",
+    "tags": [
+      "Agent",
+      "提示词"
+    ],
+    "format": "图文",
+    "level": 2,
+    "chars": 4868,
+    "quality": 64,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2026-12-01",
+    "_type": "wechat"
+  },
+  {
+    "id": "wx-9cb7ce7c9b2c",
+    "title": "Seed Audio 1.5 最懂视频的声音模型",
+    "summary": "半年之前，Seed Audio 1.0 横空出世，这是人类第一次将声音赋予智能，当时我对它的评价是「声音模型的 Seedance 时刻」。\n\n这个模型可以根据你的想象，生成一切你所需要的声音，包括角色对白、情绪演绎、空间环境声、动作音效与背景配乐。\n\n但声音看不见摸不着，要用好这个模型，需要学会一套",
+    "source": "微信公众号",
+    "sourceUrl": "https://mp.weixin.qq.com/s/BF8F5DPEjKmxNdiMpfZh7w",
+    "author": "橘AI",
+    "tags": [
+      "Agent",
+      "提示词",
+      "语音"
+    ],
+    "format": "图文",
+    "level": 2,
+    "chars": 4390,
+    "quality": 63,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2026-12-01",
+    "_type": "wechat"
+  },
+  {
+    "id": "wx-74fcadc92ffc",
+    "title": "当智能越来越便宜，企业手里什么东西会越来越值钱？从行业经验到商业定价权【AIE观察07】",
+    "summary": "写在前面\n\n企业经营中有一个长期存在的矛盾：越有价值的经验，往往越难复制。一个老师傅能解决整条产线的难题，一个老销售能听出客户的真实需求，一个经营多年的老板知道什么订单能接、什么钱不能赚。可这些能力很难传给新人，更难复制到一百家门店、一千个客户身上。\n\nAI 正在改变这种限制。从美妆、传统制造到跨境",
+    "source": "微信公众号",
+    "sourceUrl": "https://mp.weixin.qq.com/s/BxTyrAsDvOOqze4b3aQTNQ",
+    "author": "iaiuse",
+    "tags": [
+      "Agent",
+      "大模型",
+      "AI 编程"
+    ],
+    "format": "图文",
+    "level": 2,
+    "chars": 15667,
+    "quality": 73,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2026-12-03",
+    "_type": "wechat"
+  },
+  {
+    "id": "wx-cb622c0b7b98",
+    "title": "后 AI 时代最重要的问题",
+    "summary": "（全文约8000字，读完大约需要15~30分钟）\n\n当人工智能（AI）在生产端大规模取代人类劳动后，整个社会应该如何看待人的价值？\n\n这个问题听上去像一句书斋里的哲学清谈，但只要顺着现实往下稍作推演，很快就会撞上千家万户的饭碗与迫在眉睫的抉择，最终变成一道决定财富与尊严如何分配的政经必答题。\n\n如果",
+    "source": "微信公众号",
+    "sourceUrl": "https://mp.weixin.qq.com/s/Cx4glqRTxpIbUv6MiAA-9w",
+    "author": "冯骥",
+    "tags": [
+      "提示词",
+      "大模型",
+      "AI 编程"
+    ],
+    "format": "图文",
+    "level": 2,
+    "chars": 9540,
+    "quality": 67,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2026-11-27",
+    "_type": "wechat"
+  },
+  {
+    "id": "wx-7a49530098c8",
+    "title": "模型越来越便宜，为什么企业AI账单反而越来越贵？Agent时代，钱到底该花在哪里？【AIE观察03】",
+    "summary": "写在前面\n\n过去企业早把架构打磨到了极致：程序挂了就地重启，数据库按活跃规格养着，接口返回成功码就算完事。可一旦把 Agent 放进这套老地基，很快发现越顺手的第一反应，往往埋着最贵的学费。\n\n公司的 K8s，接不住会过夜的 Agent；真正拉开差距的，是沙箱快照、存储分层、网关粘性和越降越贵的推理",
+    "source": "微信公众号",
+    "sourceUrl": "https://mp.weixin.qq.com/s/Gl1suADz5Nonb9NYjZHK9g",
+    "author": "iaiuse",
+    "tags": [
+      "Agent",
+      "提示词",
+      "大模型"
+    ],
+    "format": "图文",
+    "level": 2,
+    "chars": 14336,
+    "quality": 71,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2026-11-30",
+    "_type": "wechat"
+  },
+  {
+    "id": "wx-aa64a82ee7a9",
+    "title": "公开1个能给你任何常用Agent装上AI视频工作流的新技巧",
+    "summary": "我发现一个痛点，\n\n不少Agent都自带视频生成能力，Muse能生，Grok Bot也能生。\n\n但真的很少有人提这件事，或者说要整一个工作流出来。我用了一阵子之后理解了原因。在这俩 Agent里生视频，感觉就像临时接了一个接口。你说一句话，它给你一段片子，然后就没了。\n\n想传一张参考图让它照着来？想",
+    "source": "微信公众号",
+    "sourceUrl": "https://mp.weixin.qq.com/s/MYpWpRwIcpOjBiaUeauQbA",
+    "author": "AI沃茨",
+    "tags": [
+      "Agent",
+      "提示词"
+    ],
+    "format": "图文",
+    "level": 2,
+    "chars": 3227,
+    "quality": 62,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2026-11-30",
+    "_type": "wechat"
   }
 ]

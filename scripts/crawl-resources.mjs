@@ -282,6 +282,9 @@ function isLearningWorthy(item) {
   if (item._type === "youtube") {
     return item.chars >= 20 && (titleHit || hits >= 1);
   }
+  if (item._type === "wechat") {
+    return item.chars >= 600 && (titleHit || hits >= 2);
+  }
 
   if (item.chars < 900) return false;
   if (hits < 2) return false;
@@ -923,6 +926,67 @@ async function crawlYoutube(source, existingUrls) {
   return out;
 }
 
+/* ----------------------------- 微信公众号适配器 ----------------------------- */
+
+function decodeEntities(s) {
+  return s
+    .replace(/&nbsp;/g, " ")
+    .replace(/&amp;/g, "&")
+    .replace(/&lt;/g, "<")
+    .replace(/&gt;/g, ">")
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;/g, "'");
+}
+
+/**
+ * 微信公众号：无公开列表接口，source.url 配置文章链接列表（逗号分隔），逐篇抓正文。
+ */
+async function crawlWechat(source, existingUrls) {
+  const urls = String(source.url || "")
+    .split(/[,，\s]+/)
+    .filter((u) => /mp\.weixin\.qq\.com\/s\//.test(u));
+  const limit = source.limit ?? 10;
+  const out = [];
+
+  for (const url of urls) {
+    if (out.length >= limit) break;
+    if (!refresh && existingUrls.has(url)) continue;
+    try {
+      const html = await getText(url, 40000);
+      const m = html.match(/id="js_content"[^>]*>([\s\S]*?)(?:<script|<\/div>\s*<div)/);
+      if (!m) continue;
+      let body = m[1]
+        .replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/g, "")
+        .replace(/<br\s*\/?>|<\/p>|<\/section>|<\/h\d>/g, "\n\n")
+        .replace(/<[^>]+>/g, "");
+      body = decodeEntities(body).replace(/[ \t]+/g, " ").replace(/\n{3,}/g, "\n\n").trim();
+      if (body.length < 800) continue;
+      const title = decodeEntities((html.match(/property="og:title" content="([^"]+)"/) || [])[1] || "未命名文章").trim();
+      const author = decodeEntities((html.match(/property="og:article:author" content="([^"]+)"/) || [])[1] || "微信公众号");
+      const ct = (html.match(/var ct = "(\d+)"/) || [])[1];
+      const publishedAt = ct ? new Date(Number(ct) * 1000).toISOString().slice(0, 10) : null;
+      out.push(
+        buildResource({
+          id: `wx-${sha1(url).slice(0, 12)}`,
+          title,
+          content: `# ${title}\n\n> ${author} · ${publishedAt ?? ""}\n\n${body.slice(0, 20000)}\n\n[阅读原文](${url})`,
+          source: source.name,
+          sourceUrl: url,
+          author,
+          publishedAt,
+          type: "wechat",
+          format: "图文",
+          boost: 6,
+        }),
+      );
+      await sleep(800);
+    } catch (e) {
+      console.warn(`  ! 微信文章失败 ${url.slice(-14)}：${e.message}`);
+    }
+  }
+  return out;
+}
+
 /* ----------------------------- 配置 / 主流程 ----------------------------- */
 
 async function loadSources() {
@@ -980,6 +1044,7 @@ async function main() {
       else if (source.type === "bilibili") items = await crawlBilibili(source, existingUrls);
       else if (source.type === "zhihu") items = await crawlZhihu(source, existingUrls);
       else if (source.type === "youtube") items = await crawlYoutube(source, existingUrls);
+      else if (source.type === "wechat") items = await crawlWechat(source, existingUrls);
       else throw new Error(`未知类型 ${source.type}`);
 
       const before = items.length;

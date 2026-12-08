@@ -30,6 +30,21 @@ function daysSince(date?: string): number {
   return Math.max(0, (Date.now() - t) / 86_400_000);
 }
 
+const channelKey = (i: FeedBase): string =>
+  i.id.startsWith("x-")
+    ? "x"
+    : i.id.startsWith("bili-")
+      ? "bili"
+      : i.id.startsWith("yt-")
+        ? "yt"
+        : i.id.startsWith("zh-")
+          ? "zhihu"
+          : i.id.startsWith("wx-")
+            ? "wechat"
+            : i.kind === "lesson"
+              ? "lesson"
+              : "blog";
+
 export function discoverPool(): FeedBase[] {
   return [...lessonItems(), ...resourceItems()];
 }
@@ -49,6 +64,7 @@ export function discoverFeed(profile: DiscoverProfile, n = 60): DiscoverItem[] {
   // 从收藏内容里学习兴趣：收藏过的标签权重更高
   const savedTags = new Map<string, number>();
   const savedSources = new Map<string, number>();
+  const savedChannels = new Map<string, number>();
   let savedVideo = 0;
   let savedMinutes = 0;
   for (const id of profile.saved) {
@@ -56,6 +72,7 @@ export function discoverFeed(profile: DiscoverProfile, n = 60): DiscoverItem[] {
     if (!item) continue;
     item.tags.forEach((t) => savedTags.set(t, (savedTags.get(t) ?? 0) + 1));
     savedSources.set(item.source, (savedSources.get(item.source) ?? 0) + 1);
+    savedChannels.set(channelKey(item), (savedChannels.get(channelKey(item)) ?? 0) + 1);
     savedMinutes += Math.max(2, Math.ceil(item.chars / 500));
     if (item.format === "视频" || item.id.startsWith("bili-")) savedVideo += 1;
   }
@@ -82,6 +99,8 @@ export function discoverFeed(profile: DiscoverProfile, n = 60): DiscoverItem[] {
       const seenPenalty = seen.has(item.id) ? 0.38 : 0;
       // 来源亲和：收藏过同一来源的内容，偏好微调
       const sourceFit = Math.min(0.06, (savedSources.get(item.source) ?? 0) * 0.03);
+      // 渠道亲和：常收藏 X / B 站 / 公众号等某类渠道时，同类内容加权
+      const channelFit = Math.min(0.05, (savedChannels.get(channelKey(item)) ?? 0) * 0.025);
       // 长度偏好：与已收藏内容的平均阅读时长接近时略加
       const readMin = Math.max(2, Math.ceil(item.chars / 500));
       const lenFit =
@@ -96,6 +115,7 @@ export function discoverFeed(profile: DiscoverProfile, n = 60): DiscoverItem[] {
         0.12 * fresh +
         0.16 * explore +
         sourceFit +
+        channelFit +
         (profile.saved.length >= 3 ? 0.04 * lenFit : 0) -
         seenPenalty;
       return { item, score, direct };

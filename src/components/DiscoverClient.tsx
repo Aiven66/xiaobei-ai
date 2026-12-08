@@ -20,13 +20,28 @@ import { useFeed } from "@/components/useFeed";
 import { useLearning } from "@/components/useLearning";
 import { useProgress } from "@/components/useProgress";
 import { discoverFeed, discoverStats } from "@/lib/discover";
-import { INTEREST_OPTIONS } from "@/lib/recommend";
+import { INTEREST_OPTIONS, type FeedItem } from "@/lib/recommend";
 
 const PAGE = 10;
 
 type Mode = "all" | "article" | "video";
+type Channel = "all" | "x" | "bili" | "yt" | "zhihu" | "wechat" | "blog" | "lesson";
 
 const isVideo = (format: string, id: string) => format === "视频" || id.startsWith("bili-");
+const channelOf = (i: FeedItem): Channel =>
+  i.id.startsWith("x-")
+    ? "x"
+    : i.id.startsWith("bili-")
+      ? "bili"
+      : i.id.startsWith("yt-")
+        ? "yt"
+        : i.id.startsWith("zh-")
+          ? "zhihu"
+          : i.id.startsWith("wx-")
+            ? "wechat"
+            : i.kind === "lesson"
+              ? "lesson"
+              : "blog";
 
 export function DiscoverClient() {
   const { pick } = useApp();
@@ -35,6 +50,7 @@ export function DiscoverClient() {
   const { interests, saved, hidden, seen, seed, ready, toggleInterest, setInterests, toggleSave, hide, recordView, shuffle } =
     useFeed();
   const [mode, setMode] = useState<Mode>("all");
+  const [channel, setChannel] = useState<Channel>("all");
   const [activeTags, setActiveTags] = useState<string[]>([]);
   const [visible, setVisible] = useState(PAGE);
   const [showPicker, setShowPicker] = useState(false);
@@ -75,13 +91,14 @@ export function DiscoverClient() {
 
   const filtered = useMemo(() => {
     const byMode = items.filter((i) => (mode === "all" ? true : mode === "video" ? isVideo(i.format, i.id) : !isVideo(i.format, i.id)));
-    if (!activeTags.length) return byMode;
-    return byMode.filter((i) => i.tags.some((t) => activeTags.includes(t)));
-  }, [items, mode, activeTags]);
+    const byChannel = channel === "all" ? byMode : byMode.filter((i) => channelOf(i) === channel);
+    if (!activeTags.length) return byChannel;
+    return byChannel.filter((i) => i.tags.some((t) => activeTags.includes(t)));
+  }, [items, mode, channel, activeTags]);
 
   const shown = filtered.slice(0, visible);
 
-  useEffect(() => setVisible(PAGE), [mode, activeTags.join(",")]);
+  useEffect(() => setVisible(PAGE), [mode, channel, activeTags.join(",")]);
 
   useEffect(() => {
     const el = sentinel.current;
@@ -100,6 +117,17 @@ export function DiscoverClient() {
     { id: "all", label: pick({ zh: "全部", en: "All" }), count: items.length, icon: LayoutGrid },
     { id: "article", label: pick({ zh: "图文", en: "Articles" }), count: counts.article, icon: BookOpen },
     { id: "video", label: pick({ zh: "视频", en: "Videos" }), count: counts.video, icon: Film },
+  ];
+
+  const channels: { id: Channel; label: string }[] = [
+    { id: "all", label: pick({ zh: "全部渠道", en: "All sources" }) },
+    { id: "x", label: pick({ zh: "X 长文", en: "X threads" }) },
+    { id: "bili", label: "B 站" },
+    { id: "yt", label: "YouTube" },
+    { id: "zhihu", label: pick({ zh: "知乎", en: "Zhihu" }) },
+    { id: "wechat", label: pick({ zh: "公众号", en: "WeChat" }) },
+    { id: "blog", label: pick({ zh: "博客", en: "Blogs" }) },
+    { id: "lesson", label: pick({ zh: "站内课", en: "Courses" }) },
   ];
 
   return (
@@ -137,7 +165,7 @@ export function DiscoverClient() {
 
       <div className="sticky top-16 z-30 mt-6 border-y border-line/[0.08] bg-canvas/85 backdrop-blur-xl">
         <div className="container-x flex flex-col gap-3 py-3 xl:flex-row xl:items-center xl:justify-between">
-          <div className="flex items-center gap-3">
+          <div className="flex flex-wrap items-center gap-2">
             <div className="flex rounded-full border border-line/[0.12] p-0.5">
               {modes.map((m) => (
                 <button
@@ -156,6 +184,25 @@ export function DiscoverClient() {
             <span className="mono hidden text-[9px] uppercase tracking-[0.14em] text-muted/35 sm:inline">
               {pick({ zh: "按内容形态筛选", en: "Filter by format" })}
             </span>
+            <div className="flex items-center gap-0.5 rounded-full border border-line/[0.08] p-0.5">
+              {channels.map((c) => {
+                const on = channel === c.id;
+                const n = c.id === "all" ? items.length : items.filter((i) => channelOf(i) === c.id).length;
+                if (c.id !== "all" && n === 0) return null;
+                return (
+                  <button
+                    key={c.id}
+                    onClick={() => setChannel(c.id)}
+                    className={`shrink-0 whitespace-nowrap rounded-full px-2 py-1 text-[10px] transition-colors ${
+                      on ? "bg-ink/10 text-ink" : "text-muted/50 hover:text-ink"
+                    }`}
+                  >
+                    {c.label}
+                    <span className="mono ml-1 text-[8px] opacity-50">{n}</span>
+                  </button>
+                );
+              })}
+            </div>
           </div>
 
           <div className="flex items-center gap-2 overflow-x-auto pb-0.5">

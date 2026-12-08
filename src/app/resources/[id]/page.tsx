@@ -113,17 +113,19 @@ export default function ResourceDetailPage() {
             </div>
           )}
           {ytId && (
-            <div className="mb-6 overflow-hidden rounded-lg border border-line/[0.1] bg-black">
-              <div className="relative aspect-video">
-                <iframe
-                  src={`https://www.youtube.com/embed/${ytId}`}
-                  title={meta.title}
-                  className="absolute inset-0 h-full w-full"
-                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                  allowFullScreen
-                  frameBorder="0"
-                />
-              </div>
+            <div className="mb-6 rounded-lg border border-line/[0.1] bg-panel/40 p-5">
+              <p className="mono text-[9px] uppercase tracking-[0.16em] text-muted/50">YouTube</p>
+              <p className="mt-2 text-[13px] leading-relaxed text-muted/80">
+                该视频托管在 YouTube，站内不嵌入播放器，避免网络受限时加载失败。
+              </p>
+              <a
+                href={meta.sourceUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="btn btn-primary mt-3 !px-4 !py-2 text-[12px]"
+              >
+                在 YouTube 观看
+              </a>
             </div>
           )}
           {error ? (

@@ -232,6 +232,14 @@
     "limit": 6
   },
   {
+    "id": "wechat-ai",
+    "name": "微信公众号 · AI 精选",
+    "type": "wechat",
+    "url": "https://mp.weixin.qq.com/s/4N9WfTqWBGI-rje99BnPGQ,https://mp.weixin.qq.com/s/AOzbkjSG4LitswF8F2EzOA,https://mp.weixin.qq.com/s/A_73w8wuxoKKjRC8LtVadQ,https://mp.weixin.qq.com/s/BF8F5DPEjKmxNdiMpfZh7w,https://mp.weixin.qq.com/s/BxTyrAsDvOOqze4b3aQTNQ,https://mp.weixin.qq.com/s/Cx4glqRTxpIbUv6MiAA-9w,https://mp.weixin.qq.com/s/Gl1suADz5Nonb9NYjZHK9g,https://mp.weixin.qq.com/s/MYpWpRwIcpOjBiaUeauQbA",
+    "enabled": true,
+    "limit": 10
+  },
+  {
     "id": "youtube-ai",
     "name": "YouTube · AI 课程",
     "type": "youtube",
