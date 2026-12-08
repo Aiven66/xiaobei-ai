@@ -102,6 +102,36 @@ function persist(next: LearningState) {
   }
 }
 
+const lessonKind = (id: string) => (/^(s\d+-|c-)/.test(id) ? "lesson" : "resource");
+
+let cloudSynced = false;
+
+/** 登录后把云端收藏与本地合并，并把本地独有的收藏补传上去 */
+async function syncCloudFavorites() {
+  try {
+    const r = await fetch("/api/favorites");
+    if (!r.ok) return;
+    const data = (await r.json()) as { items?: string[] };
+    const remote = data.items ?? [];
+    const local = load();
+    const merged = Array.from(new Set([...local.favorites, ...remote]));
+    if (merged.length !== local.favorites.length) persist({ ...local, favorites: merged });
+
+    const onlyLocal = local.favorites.filter((id) => !remote.includes(id));
+    await Promise.all(
+      onlyLocal.map((itemId) =>
+        fetch("/api/favorites", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ itemId, kind: lessonKind(itemId), action: "add" }),
+        }).catch(() => undefined),
+      ),
+    );
+  } catch {
+    /* 未登录或网络异常时静默失败 */
+  }
+}
+
 function addActivity(
   activity: Record<string, DayActivity>,
   patch: Partial<DayActivity>,
@@ -129,6 +159,10 @@ export function useLearning() {
     const sync = () => setState(load());
     window.addEventListener(EVENT, sync);
     window.addEventListener("storage", sync);
+    if (!cloudSynced) {
+      cloudSynced = true;
+      void syncCloudFavorites().then(() => setState(load()));
+    }
     return () => {
       window.removeEventListener(EVENT, sync);
       window.removeEventListener("storage", sync);
@@ -215,12 +249,22 @@ export function useLearning() {
 
   const toggleFavorite = useCallback(
     (lessonId: string) => {
+      const willRemove = load().favorites.includes(lessonId);
       mutate((s) => ({
         ...s,
         favorites: s.favorites.includes(lessonId)
           ? s.favorites.filter((id) => id !== lessonId)
           : [...s.favorites, lessonId],
       }));
+      void fetch("/api/favorites", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          itemId: lessonId,
+          kind: lessonKind(lessonId),
+          action: willRemove ? "remove" : "add",
+        }),
+      }).catch(() => undefined);
     },
     [mutate],
   );

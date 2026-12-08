@@ -7,13 +7,16 @@ import { ArrowRight, Award, Brain, Check, Flame, FolderKanban, LogOut, RotateCcw
 import { useApp } from "@/components/Providers";
 import { useProgress } from "@/components/useProgress";
 import { useLearning } from "@/components/useLearning";
+import { useFeed } from "@/components/useFeed";
 import { allLessons, courseStats, findLesson } from "@/data/course";
 import { homeTracks } from "@/data/course-home";
+import { resourceMap } from "@/data/resources";
 
 export default function AccountPage() {
   const { t, pick, lang, user, userLoading, setUser, refreshUser } = useApp();
   const { done, ready } = useProgress();
   const { streak, weekMinutes, quizAvg, quizCount, projectsDone, review, favorites, notes } = useLearning();
+  const { saved } = useFeed();
   const router = useRouter();
   const [loggingOut, setLoggingOut] = useState(false);
 
@@ -40,6 +43,27 @@ export default function AccountPage() {
   const completed = allLessons.filter((l) => done.has(l.id));
   const pct = Math.round((completed.length / courseStats.lessons) * 100);
   const nextLesson = allLessons.find((l) => !done.has(l.id));
+
+  const allFavorites = Array.from(new Set([...favorites, ...saved]));
+  const favoriteItems = allFavorites
+    .map((id) => {
+      const lesson = findLesson(id);
+      if (lesson) {
+        return { id, href: `/learn?l=${id}`, title: pick(lesson.navTitle), badge: pick({ zh: "课程", en: "Course" }), tone: "lesson" as const };
+      }
+      const res = resourceMap.get(id);
+      if (res) {
+        return {
+          id,
+          href: `/resources/${id}`,
+          title: res.title,
+          badge: res.format,
+          tone: res.format === "视频" ? ("video" as const) : ("article" as const),
+        };
+      }
+      return null;
+    })
+    .filter((x): x is NonNullable<typeof x> => x !== null);
 
   return (
     <div className="container-x py-12 sm:py-16">
@@ -107,30 +131,50 @@ export default function AccountPage() {
         <ArrowRight size={13} className="text-muted/35" />
       </Link>
 
-      {(favorites.length > 0 || Object.keys(notes).length > 0) && (
+      {(allFavorites.length > 0 || Object.keys(notes).length > 0) && (
         <div className="mt-6 rounded-lg border border-line/[0.08] bg-panel/40 p-5">
           <h2 className="flex items-center gap-1.5 text-sm font-semibold">
             <Sparkles size={13} className="text-accent" />
-            {pick({ zh: `收藏与笔记 · ${favorites.length} / ${Object.keys(notes).length}`, en: `Favorites & notes · ${favorites.length} / ${Object.keys(notes).length}` })}
+            {pick({ zh: `收藏与笔记 · ${allFavorites.length} / ${Object.keys(notes).length}`, en: `Favorites & notes · ${allFavorites.length} / ${Object.keys(notes).length}` })}
           </h2>
           <div className="mt-3 grid gap-3 sm:grid-cols-2">
-            {favorites.length > 0 && (
-              <div>
-                <p className="text-[10px] uppercase tracking-[0.12em] text-muted/40">{pick({ zh: "收藏课程", en: "Favorites" })}</p>
-                <ul className="mt-2 space-y-1.5">
-                  {favorites.slice(0, 8).map((id) => {
-                    const l = findLesson(id);
-                    if (!l) return null;
-                    return (
-                      <li key={id}>
-                        <Link href={`/learn?l=${id}`} className="flex items-center gap-2 text-[11.5px] text-muted/75 hover:text-accent">
-                          <span className="h-1 w-1 rounded-full bg-accent/60" />
-                          <span className="truncate">{pick(l.navTitle)}</span>
+            {allFavorites.length > 0 && (
+              <div className="sm:col-span-2">
+                <div className="flex items-center justify-between">
+                  <p className="text-[10px] uppercase tracking-[0.12em] text-muted/40">
+                    {pick({ zh: `我的收藏 · ${allFavorites.length}`, en: `My favorites · ${allFavorites.length}` })}
+                  </p>
+                  <Link href="/discover" className="text-[10px] text-muted/45 hover:text-accent">
+                    {pick({ zh: "去发现更多", en: "Discover more" })}
+                  </Link>
+                </div>
+                {favoriteItems.length > 0 ? (
+                  <ul className="mt-2 grid gap-1.5 sm:grid-cols-2">
+                    {favoriteItems.slice(0, 20).map((it) => (
+                      <li key={it.id}>
+                        <Link
+                          href={it.href}
+                          className="flex items-center gap-2 rounded border border-transparent px-1.5 py-1 text-[11.5px] text-muted/75 transition-colors hover:border-accent/20 hover:text-accent"
+                        >
+                          <span
+                            className={`shrink-0 rounded px-1.5 py-0.5 text-[9px] leading-none ${
+                              it.tone === "lesson"
+                                ? "bg-accent/[0.14] text-accent"
+                                : it.tone === "video"
+                                  ? "bg-accent2/[0.14] text-accent2"
+                                  : "bg-line/[0.08] text-muted/60"
+                            }`}
+                          >
+                            {it.badge}
+                          </span>
+                          <span className="truncate">{it.title}</span>
                         </Link>
                       </li>
-                    );
-                  })}
-                </ul>
+                    ))}
+                  </ul>
+                ) : (
+                  <p className="mt-2 text-[11px] text-muted/45">{pick({ zh: "已收藏的内容已失效", en: "Saved items are no longer available" })}</p>
+                )}
               </div>
             )}
             {Object.keys(notes).length > 0 && (

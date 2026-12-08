@@ -15,4 +15,5 @@ export const TABLES = {
   news: "xb_news",
   newsMeta: "xb_news_meta",
   emailCodes: "xb_email_codes",
+  favorites: "xb_favorites",
 } as const;

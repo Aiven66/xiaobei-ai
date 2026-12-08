@@ -45,6 +45,36 @@ function persist(state: FeedState) {
   }
 }
 
+const kindOf = (id: string) => (/^(s\d+-|c-)/.test(id) ? "lesson" : "resource");
+
+let cloudSynced = false;
+
+/** 登录后合并云端收藏到 saved，并把本地独有的收藏补传上去 */
+async function syncCloudSaves() {
+  try {
+    const r = await fetch("/api/favorites");
+    if (!r.ok) return;
+    const data = (await r.json()) as { items?: string[] };
+    const remote = data.items ?? [];
+    const local = load();
+    const merged = Array.from(new Set([...local.saved, ...remote]));
+    if (merged.length !== local.saved.length) persist({ ...local, saved: merged });
+
+    const onlyLocal = local.saved.filter((id) => !remote.includes(id));
+    await Promise.all(
+      onlyLocal.map((itemId) =>
+        fetch("/api/favorites", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ itemId, kind: kindOf(itemId), action: "add" }),
+        }).catch(() => undefined),
+      ),
+    );
+  } catch {
+    /* 未登录或网络异常时静默失败 */
+  }
+}
+
 export function useFeed() {
   const [state, setState] = useState<FeedState>(empty);
   const [ready, setReady] = useState(false);
@@ -55,6 +85,10 @@ export function useFeed() {
     const sync = () => setState(load());
     window.addEventListener(EVENT, sync);
     window.addEventListener("storage", sync);
+    if (!cloudSynced) {
+      cloudSynced = true;
+      void syncCloudSaves().then(() => setState(load()));
+    }
     return () => {
       window.removeEventListener(EVENT, sync);
       window.removeEventListener("storage", sync);
@@ -94,10 +128,16 @@ export function useFeed() {
 
   const toggleSave = useCallback(
     (id: string) => {
+      const willRemove = load().saved.includes(id);
       mutate((s) => ({
         ...s,
         saved: s.saved.includes(id) ? s.saved.filter((x) => x !== id) : [id, ...s.saved].slice(0, 200),
       }));
+      void fetch("/api/favorites", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ itemId: id, kind: kindOf(id), action: willRemove ? "remove" : "add" }),
+      }).catch(() => undefined);
     },
     [mutate],
   );
