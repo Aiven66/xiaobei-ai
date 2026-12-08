@@ -1,0 +1,6 @@
+{
+  "id": "bili-BV16j411379n",
+  "title": "【赛博Coser】《超详细》ControlNet拆解教学，让你彻底理解AI绘画的精髓",
+  "content": "# 【赛博Coser】《超详细》ControlNet拆解教学，让你彻底理解AI绘画的精髓\n\n> StarPorridge小粥 · 2023-02-26 · 7.0 万 次播放 · 34:22\n\nControlNet可以提取参考图中的重要特征，并以一定权重影响你的图片生成，进而控制角色的姿势、模样、所处位置等内容。 ControlNet安装github: https://github.com/Mikubill/sd-webui-controlnet/discussions ControlNet模型下载huggingface：https://huggingface.co/Hetaneko/Controlnet-models/tree/main/controlnetsafetensors Count\n\n[在 B 站观看原视频](https://www.bilibili.com/video/BV16j411379n)",
+  "sourceUrl": "https://www.bilibili.com/video/BV16j411379n"
+}
