@@ -50,6 +50,7 @@ export default function ResourceDetailPage() {
 
   const isSaved = saved.includes(meta.id);
   const related = relatedResources(meta.id, 3);
+  const bvid = meta.id.startsWith("bili-") ? meta.id.slice(5) : "";
 
   return (
     <div className="container-x py-8 sm:py-12">
@@ -96,6 +97,20 @@ export default function ResourceDetailPage() {
 
       <div className="mt-8 grid gap-8 lg:grid-cols-[minmax(0,1fr)_260px]">
         <article className="min-w-0 rounded-lg border border-line/[0.08] bg-panel/30 p-5 sm:p-8">
+          {bvid && (
+            <div className="mb-6 overflow-hidden rounded-lg border border-line/[0.1] bg-black">
+              <div className="relative aspect-video">
+                <iframe
+                  src={`https://player.bilibili.com/player.html?bvid=${bvid}&autoplay=0&danmaku=1&high_quality=1`}
+                  title={meta.title}
+                  className="absolute inset-0 h-full w-full"
+                  allowFullScreen
+                  scrolling="no"
+                  frameBorder="0"
+                />
+              </div>
+            </div>
+          )}
           {error ? (
             <p className="text-sm text-muted">{pick({ zh: "正文加载失败，请查看原文。", en: "Could not load the article. Please open the original." })}</p>
           ) : content ? (

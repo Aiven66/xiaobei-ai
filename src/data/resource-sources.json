@@ -166,5 +166,37 @@
     "url": "https://x.com/sama",
     "enabled": false,
     "limit": 6
+  },
+  {
+    "id": "bilibili-ai",
+    "name": "B 站 · AI 学习",
+    "type": "bilibili",
+    "url": "大模型 教程,AI Agent 开发,AI 编程 实战,AI 绘画 教程,提示词 教程,RAG 检索增强",
+    "enabled": true,
+    "limit": 12
+  },
+  {
+    "id": "zhihu-ai",
+    "name": "知乎 · AI 热榜",
+    "type": "zhihu",
+    "url": "/zhihu/hotlist",
+    "enabled": false,
+    "limit": 8
+  },
+  {
+    "id": "zhihu-daily",
+    "name": "知乎 · 日报精选",
+    "type": "zhihu",
+    "url": "/zhihu/daily",
+    "enabled": false,
+    "limit": 6
+  },
+  {
+    "id": "zhihu-agent",
+    "name": "知乎 · Agent 专栏",
+    "type": "zhihu",
+    "url": "/zhihu/zhuanlan/ai-agent",
+    "enabled": false,
+    "limit": 6
   }
 ]

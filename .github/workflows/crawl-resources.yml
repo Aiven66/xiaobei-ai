@@ -21,10 +21,12 @@ jobs:
 
       - run: npm ci
 
-      - name: Crawl RSS / Web / X sources
+      - name: Crawl RSS / Web / X / Bilibili / Zhihu sources
         env:
           NEXT_PUBLIC_SUPABASE_URL: ${{ secrets.NEXT_PUBLIC_SUPABASE_URL }}
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          RSSHUB_BASE: ${{ secrets.RSSHUB_BASE }}
+          JINA_API_KEY: ${{ secrets.JINA_API_KEY }}
         run: npm run crawl -- --skip-feishu
 
       - name: Commit new resources

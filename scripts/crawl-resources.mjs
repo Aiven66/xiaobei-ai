@@ -272,6 +272,14 @@ function isLearningWorthy(item) {
     return !/join me|register|webinar|conference|acquired|hiring|launch event/i.test(item.title);
   }
 
+  // 视频与知乎条目正文天然较短：标题相关性达标即可，质量分另行控制
+  if (item._type === "bilibili") {
+    return item.chars >= 80 && (titleHit || hits >= 2) && item.quality >= 52;
+  }
+  if (item._type === "zhihu") {
+    return item.chars >= 120 && (titleHit || hits >= 2) && item.quality >= 50;
+  }
+
   if (item.chars < 900) return false;
   if (hits < 2) return false;
   if (!titleHit && hits < 10) return false; // 标题不相关时要求正文有足够 AI 密度
@@ -284,7 +292,7 @@ function isLearningWorthy(item) {
   return true;
 }
 
-function buildResource({ id, title, content, source, sourceUrl, author, publishedAt, type, boost = 0 }) {
+function buildResource({ id, title, content, source, sourceUrl, author, publishedAt, type, boost = 0, format }) {
   const body = normalizeText(content).slice(0, MAX_CHARS);
   const safeTitle = plain(title).slice(0, 120) || "未命名资源";
   return {
@@ -295,7 +303,7 @@ function buildResource({ id, title, content, source, sourceUrl, author, publishe
     sourceUrl,
     author: author || source,
     tags: deriveTags(safeTitle, body),
-    format: deriveFormat(safeTitle, body, sourceUrl),
+    format: format || deriveFormat(safeTitle, body, sourceUrl),
     level: deriveLevel(safeTitle, body),
     chars: body.length,
     quality: qualityScore(safeTitle, body, source, boost),
@@ -544,6 +552,258 @@ async function crawlX(source, existingUrls) {
   return out;
 }
 
+/* ----------------------------- B 站适配器 ----------------------------- */
+
+function stripHtml(html) {
+  return String(html || "")
+    .replace(/<[^>]+>/g, "")
+    .replace(/&(amp|lt|gt|quot|#39|nbsp);/g, (_, k) => ({ amp: "&", lt: "<", gt: ">", quot: '"', "#39": "'", nbsp: " " })[k] || " ")
+    .trim();
+}
+
+function durationSeconds(text) {
+  const parts = String(text || "")
+    .split(":")
+    .map((n) => Number(n))
+    .filter((n) => Number.isFinite(n));
+  if (parts.length === 0) return 0;
+  return parts.length === 3 ? parts[0] * 3600 + parts[1] * 60 + parts[2] : parts[0] * 60 + parts[1];
+}
+
+function fmtDate(unix) {
+  if (!unix) return null;
+  return new Date(unix * 1000).toISOString().slice(0, 10);
+}
+
+function formatPlay(n) {
+  if (!n) return "0";
+  if (n >= 10000) return `${(n / 10000).toFixed(n >= 100000 ? 0 : 1)} 万`;
+  return String(n);
+}
+
+function playBoost(play, fav = 0) {
+  const p = Math.min(16, Math.round(Math.log10(Math.max(1, play)) * 3));
+  const f = Math.min(10, Math.round(Math.log10(Math.max(1, fav)) * 2));
+  return p + f;
+}
+
+async function biliHeaders(cookie) {
+  return {
+    "user-agent": UA,
+    accept: "application/json, text/plain, */*",
+    referer: "https://www.bilibili.com/",
+    ...(cookie ? { cookie } : {}),
+  };
+}
+
+async function biliCookie() {
+  if (process.env.BILI_COOKIE) return process.env.BILI_COOKIE;
+  try {
+    const data = await getJson("https://api.bilibili.com/x/frontend/finger/spi", 15000);
+    const b3 = data?.data?.b_3;
+    return b3 ? `buvid3=${b3}` : "";
+  } catch {
+    return "";
+  }
+}
+
+async function getBiliJson(url, cookie) {
+  const res = await fetch(url, {
+    headers: await biliHeaders(cookie),
+    signal: AbortSignal.timeout(20000),
+  });
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  const data = await res.json();
+  if (data?.code !== 0) throw new Error(`API ${data?.code} ${data?.message || ""}`);
+  return data;
+}
+
+/**
+ * B 站视频源：按关键词搜索公开视频接口，保留 8 分钟以上、播放量达标的学习向视频。
+ * url 可写多个关键词，用逗号分隔，例如「AI教程,AI编程,大模型入门」。
+ */
+async function crawlBilibili(source, existingUrls) {
+  const keywords = String(source.url || "")
+    .split(/[,，]/)
+    .map((s) => s.trim())
+    .filter(Boolean);
+  if (!keywords.length) throw new Error("未配置 B 站搜索关键词");
+
+  const cookie = await biliCookie();
+  const limit = source.limit ?? 10;
+  const out = [];
+  const authorCount = new Map();
+  const SPAM_TITLE = /(白嫖|存下吧|一键三连|速成|三天|七天|搬运|录播|直播回放|切片|绝版|速看|宝妈|副业)/;
+
+  for (const keyword of keywords) {
+    if (out.length >= limit) break;
+    // order=stow 按收藏排序 + duration=3 只取 30–60 分钟，过滤标题党与短视频
+    const url = `https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=${encodeURIComponent(
+      keyword,
+    )}&page=1&order=stow&duration=3`;
+    let data;
+    for (let attempt = 0; attempt < 2; attempt++) {
+      try {
+        data = await getBiliJson(url, cookie);
+        break;
+      } catch (e) {
+        if (attempt === 1) console.warn(`  ! 关键词「${keyword}」搜索失败：${e.message}`);
+        else await sleep(1500);
+      }
+    }
+    if (!data) continue;
+    const list = data?.data?.result ?? [];
+    for (const v of list) {
+      if (out.length >= limit) break;
+      if (!v?.bvid) continue;
+      const sourceUrl = `https://www.bilibili.com/video/${v.bvid}`;
+      if (!refresh && existingUrls.has(sourceUrl)) continue;
+      const title = stripHtml(v.title);
+      if (SPAM_TITLE.test(title)) continue;
+      const seconds = durationSeconds(v.duration);
+      if (seconds < 900 || seconds > 4200) continue; // 15–70 分钟
+      if ((v.play ?? 0) < 30000) continue;
+      if ((v.favorites ?? 0) < 1500) continue;
+      const author = String(v.author || "");
+      if ((authorCount.get(author) ?? 0) >= 2) continue;
+      const desc = plain(stripHtml(v.description || ""));
+      if (!titleHasAi(title) && aiKeywordHits(title, desc) < 2) continue;
+
+      authorCount.set(author, (authorCount.get(author) ?? 0) + 1);
+      const publishedAt = fmtDate(v.pubdate);
+      const content = [
+        `# ${title}`,
+        "",
+        `> ${author} · ${publishedAt ?? ""} · ${formatPlay(v.play)} 次播放 · ${v.duration}`,
+        "",
+        desc || "（该视频暂无文字简介，可直接在站内播放器观看。）",
+        "",
+        `[在 B 站观看原视频](${sourceUrl})`,
+      ].join("\n");
+
+      out.push(
+        buildResource({
+          id: `bili-${v.bvid}`,
+          title,
+          content,
+          source: source.name,
+          sourceUrl,
+          author,
+          publishedAt,
+          type: "bilibili",
+          format: "视频",
+          boost: playBoost(v.play, v.favorites) + 12,
+        }),
+      );
+      await sleep(120);
+    }
+    await sleep(2500);
+  }
+  return out;
+}
+
+/* ----------------------------- 知乎适配器 ----------------------------- */
+
+async function jinaFetch(url) {
+  const key = process.env.JINA_API_KEY;
+  const res = await fetch(`https://r.jina.ai/${url}`, {
+    headers: {
+      "user-agent": UA,
+      ...(key ? { authorization: `Bearer ${key}` } : {}),
+      "x-respond-with": "markdown",
+    },
+    signal: AbortSignal.timeout(40000),
+  });
+  if (!res.ok) throw new Error(`jina HTTP ${res.status}`);
+  const text = await res.text();
+  if (text.length < 200 || /AuthenticationRequiredError|bad IP reputation/i.test(text.slice(0, 300))) {
+    throw new Error("jina 需要 API Key 或当前 IP 被限流");
+  }
+  return normalizeText(text);
+}
+
+/**
+ * 知乎源：
+ * - url 以 / 开头 → 走 RSSHub 路由（RSSHUB_BASE 可换实例），例如「/zhihu/hotlist」
+ * - url 是完整 http 链接 → 视为 RSS 地址
+ * - 其他 → 当作关键词，用 Bing 站内搜索 RSS 兜底（site:zhihu.com）
+ * 配置 JINA_API_KEY 后会尝试补抓全文，否则保留搜索摘要并跳转原文。
+ */
+async function crawlZhihu(source, existingUrls) {
+  const raw = String(source.url || "").trim();
+  if (!raw) throw new Error("未配置知乎来源");
+
+  const mirrors = (process.env.RSSHUB_BASE || process.env.RSSHUB_MIRRORS || "https://rsshub.ktachibana.party,https://rsshub.app")
+    .split(",")
+    .map((s) => s.trim().replace(/\/$/, ""))
+    .filter(Boolean);
+
+  const isRoute = raw.startsWith("/");
+  const urls = isRoute ? mirrors.map((base) => `${base}${raw}`) : [/^https?:\/\//.test(raw) ? raw : `https://www.bing.com/search?q=${encodeURIComponent(`site:zhihu.com ${raw}`)}&format=RSS`];
+
+  let feed = null;
+  let lastError;
+  for (const feedUrl of urls) {
+    try {
+      const xml = await getText(feedUrl, 25000);
+      if (!/<item[\s>]/.test(xml)) throw new Error("返回内容不是 RSS");
+      feed = await new Parser().parseString(xml);
+      break;
+    } catch (e) {
+      lastError = e;
+    }
+  }
+  if (!feed) throw new Error(`RSS 获取失败：${lastError?.message || "无可用实例"}`);
+
+  const items = (feed.items || []).slice(0, source.limit ?? 8);
+  const out = [];
+
+  for (const item of items) {
+    const link = item.link || item.guid || "";
+    if (!link || !/zhihu\.com/.test(link)) continue;
+    if (!refresh && existingUrls.has(link)) continue;
+
+    let content = "";
+    let usedJina = false;
+    if (process.env.JINA_API_KEY) {
+      try {
+        content = await jinaFetch(link);
+        usedJina = content.length > 400;
+      } catch (e) {
+        console.warn(`  ! 知乎全文抓取失败，改用摘要：${e.message}`);
+      }
+    }
+    if (!content) {
+      content = plain(stripHtml(item["content:encoded"] || item.content || item.contentSnippet || ""));
+      if (content.length > 0) {
+        content = `${content}\n\n> 受知乎访问限制，这里保留搜索摘要；点击下方链接阅读全文。`;
+      }
+    }
+    if (content.length < 160) continue;
+
+    const title = plain(stripHtml(item.title || ""));
+    if (!title) continue;
+
+    const publishedAt = item.isoDate ? item.isoDate.slice(0, 10) : null;
+    out.push(
+      buildResource({
+        id: `zh-${sha1(link)}`,
+        title,
+        content: `${content}\n\n[在知乎阅读全文](${link})`,
+        source: source.name,
+        sourceUrl: link,
+        author: plain(stripHtml(item.creator || "")) || "知乎",
+        publishedAt,
+        type: "zhihu",
+        format: "文章",
+        boost: usedJina ? 8 : 0,
+      }),
+    );
+    await sleep(200);
+  }
+  return out;
+}
+
 /* ----------------------------- 配置 / 主流程 ----------------------------- */
 
 async function loadSources() {
@@ -598,6 +858,8 @@ async function main() {
       else if (source.type === "rss") items = await crawlRss(source, existingUrls);
       else if (source.type === "web") items = await crawlWeb(source, existingUrls);
       else if (source.type === "x") items = await crawlX(source, existingUrls);
+      else if (source.type === "bilibili") items = await crawlBilibili(source, existingUrls);
+      else if (source.type === "zhihu") items = await crawlZhihu(source, existingUrls);
       else throw new Error(`未知类型 ${source.type}`);
 
       const before = items.length;

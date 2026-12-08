@@ -1,0 +1,6 @@
+{
+  "id": "bili-BV1pwcbzBEEh",
+  "title": "Houdini AI时代已来（Agent开源）",
+  "content": "# Houdini AI时代已来（Agent开源）\n\n> 可可咘可 · 2026-02-11 · 3.7 万 次播放 · 42:45\n\nHoudini Agent正式开源，支持自主多轮工具调用、联网搜索、VEX/Python 代码执行，配备极简深色 UI。 基于 OpenAI Function Calling 协议，Agent 可以读取节点网络、创建/修改/连接节点、编写 VEX Wrangle、执行系统命令、联网搜索、查询本地文档 —— 全部在自主循环中迭代完成。生产级工具，希望能帮助大家精通Houdini，人人 成为Houdini大师，求个star，希望多多推荐给身边人。 有开发能力的也希望帮忙协同开发，当前还有很多bug和可以优化\n\n[在 B 站观看原视频](https://www.bilibili.com/video/BV1pwcbzBEEh)",
+  "sourceUrl": "https://www.bilibili.com/video/BV1pwcbzBEEh"
+}

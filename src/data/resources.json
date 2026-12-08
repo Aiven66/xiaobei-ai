@@ -430,6 +430,25 @@
     "publishedAt": "2026-09-09"
   },
   {
+    "id": "bili-BV1eNGR6rETx",
+    "title": "Codex 零基础实战教程，夯爆了！15 种玩法带你速通",
+    "summary": "Codex 零基础实战教程，夯爆了！15 种玩法带你速通 程序员鱼皮 · 2026-05-25 · 47 万 次播放 · 31:53 带你从安装到进阶玩转 Codex 桌面 APP，零基础也能学会的 AI 编程保姆级教程！包含 10 多个实战案例，看完就能直接上手用 AI 帮你编程开发、办公提效。 编程学习教程+实战项",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1eNGR6rETx",
+    "author": "程序员鱼皮",
+    "tags": [
+      "学习",
+      "AI 编程",
+      "Agent"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 387,
+    "quality": 69,
+    "crawledAt": "2026-12-07",
+    "publishedAt": "2026-05-25"
+  },
+  {
     "id": "way-PrzJwGk0DifDIjk7TCocmyvsnsg",
     "title": "常驻 Agent 系统架构分析：深度解读 Anthropic《Building always-on agents》",
     "summary": "🔗 原文链接：[https://x.com/riba2534/status/2128267712...](https://x.com/riba2534/status/2128267712434765973) riba2534 · X · @riba2534 · 2026-12-03 07:18 📌 本文为转载，版权归原作者所有，全文以原文链接为准 1 文章与架构全览 这篇文章",
@@ -503,6 +522,25 @@
     "publishedAt": "2026-08-22"
   },
   {
+    "id": "bili-BV1TTR8BaEnL",
+    "title": "Claude Code 零基础终极教程：安装、换模型、插件、Hooks、Skills、Subagents、实战项目一次讲透！",
+    "summary": "Claude Code 零基础终极教程：安装、换模型、插件、Hooks、Skills、Subagents、实战项目一次讲透！ 木子不写代码 · 2026-05-07 · 22 万 次播放 · 53:0 这是你能看到的最完整的 Claude Code 零基础系统教程。 我们将深度拆解： 1️⃣ 基础入门：安装、第三方模型",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1TTR8BaEnL",
+    "author": "木子不写代码",
+    "tags": [
+      "模型",
+      "学习",
+      "Agent"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 373,
+    "quality": 68,
+    "crawledAt": "2026-12-07",
+    "publishedAt": "2026-05-07"
+  },
+  {
     "id": "way-I2N7wnS2fipGttkqr5TcllplnTe",
     "title": "AI编程的下半场：代码生成已经过剩，评审、测试与验收正在成为瓶颈【AIE观察02】",
     "summary": "AI编程的下半场：代码生成已经过剩，评审、测试与验收正在成为瓶颈【AIE观察02】 🔗 原文链接：[https://mp.weixin.qq.com/s/SYoyWfPuOC-t\\_...](https://mp.weixin.qq.com/s/SYoyWfPuOC-t_SjhHsTjsQ?scene=1&click_id=627661043) iaiuse · 公众号 ·",
@@ -555,6 +593,25 @@
     "quality": 67,
     "crawledAt": "2026-12-07",
     "publishedAt": "2026-11-18"
+  },
+  {
+    "id": "bili-BV1Kk9kBAEJv",
+    "title": "Codex (APP) 保姆级全攻略，海量实战教程， 一期精通Codex",
+    "summary": "Codex (APP) 保姆级全攻略，海量实战教程， 一期精通Codex 技术爬爬虾 · 2026-04-28 · 147 万 次播放 · 38:13 最近Codex APP的能力越来越全面，变成了Codex四大形态里最强一个。 Codex APP 比起 Claude Code，额度更高，功能更全，免费账户也能用。而且",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1Kk9kBAEJv",
+    "author": "技术爬爬虾",
+    "tags": [
+      "学习",
+      "Agent",
+      "AI 编程"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 365,
+    "quality": 67,
+    "crawledAt": "2026-12-07",
+    "publishedAt": "2026-04-28"
   },
   {
     "id": "web-23b0b78bf306",
@@ -789,6 +846,25 @@
     "publishedAt": null
   },
   {
+    "id": "bili-BV1pYNm69EPm",
+    "title": "Windows跑AI Agent，WSL才是终极答案，别羡慕Mac了， WSL保姆级全攻略，海量实战教程，一期视频精通",
+    "summary": "Windows跑AI Agent，WSL才是终极答案，别羡慕Mac了， WSL保姆级全攻略，海量实战教程，一期视频精通 技术爬爬虾 · 2026-07-13 · 27 万 次播放 · 31:32 AI Agent 在Windows上表现不如MacOS，主要原因就是Windows的命令行工具PowerShell对AI不够",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1pYNm69EPm",
+    "author": "技术爬爬虾",
+    "tags": [
+      "学习",
+      "Agent",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 342,
+    "quality": 65,
+    "crawledAt": "2026-12-07",
+    "publishedAt": "2026-07-13"
+  },
+  {
     "id": "way-Xp84wFOV2iYoO6kkK6tcsBYdnef",
     "title": "超简单 Google 视频生成大全：Gemini、Flow、Neon、Antigravity 和 Colab",
     "summary": "🔗 原文链接：[https://x.com/xaiwind/status/21266479432...](https://x.com/xaiwind/status/2126647943226937810) 想风 · X · @xaiwind · 2026-11-28 20:02 📌 本文为转载，版权归原作者所有，全文以原文链接为准 本文只做个入门指引，新手也能学会！今天来看",
@@ -896,6 +972,44 @@
     "publishedAt": "2026-12-07"
   },
   {
+    "id": "bili-BV1bMq3BTEhX",
+    "title": "麦肯锡：AI 时代，旧的敏捷开发方式正在拖累个人效率",
+    "summary": "麦肯锡：AI 时代，旧的敏捷开发方式正在拖累个人效率 碳硅同传 · 2025-12-17 · 5.1 万 次播放 · 37:45 AI 写代码越来越快，为什么你反而更累了？ 这期视频，我想聊一个很多工程师、产品经理、AI 从业者都在隐约感觉到、但很少被说清楚的问题： 👉 也许问题不在你不够努力，而在于你正在用一套已经",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1bMq3BTEhX",
+    "author": "碳硅同传",
+    "tags": [
+      "AI 编程",
+      "Agent",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 384,
+    "quality": 64,
+    "crawledAt": "2026-12-07",
+    "publishedAt": "2025-12-17"
+  },
+  {
+    "id": "bili-BV1Bijf66Efs",
+    "title": "推荐一个比Claudecode更适合学习的Agent项目",
+    "summary": "推荐一个比Claudecode更适合学习的Agent项目 不转到大模型不改名 · 2026-06-22 · 3.8 万 次播放 · 47:31 推荐一个比ClaudeCode更适合学习的开源Agent项目。 他足够简单，只实现了Agent的核心模块，学习起来上手非常容易。 但是它又涉及了Agent最核心的模块，面试常问",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1Bijf66Efs",
+    "author": "不转到大模型不改名",
+    "tags": [
+      "模型",
+      "Agent",
+      "学习"
+    ],
+    "format": "视频",
+    "level": 3,
+    "chars": 391,
+    "quality": 64,
+    "crawledAt": "2026-12-07",
+    "publishedAt": "2026-06-22"
+  },
+  {
     "id": "way-UFVAwnsyBiNA8jkaTlzcOduEntb",
     "title": "你的目标有多大，决定了智能体能走多远",
     "summary": "Addy Osmani · [X 原帖](https://x.com/addyosmani/status/2128026328871952420) · [英文长文](https://x.com/i/article/2127631642999336960) 把目标放大 10 倍甚至 100 倍，以今天模型的能力，可能比你想的更容易实现。 你需要跨过两道心理门槛，一道来自你对模型",
@@ -1000,6 +1114,43 @@
     "quality": 64,
     "crawledAt": "2026-12-05",
     "publishedAt": "2026-10-11"
+  },
+  {
+    "id": "bili-BV12LR1B3EUt",
+    "title": "Harness Engineering 到底是什么？概念、实战与争议，一次全部讲清楚",
+    "summary": "Harness Engineering 到底是什么？概念、实战与争议，一次全部讲清楚 马克的技术工作坊 · 2026-05-05 · 25 万 次播放 · 37:24 继 Prompt Engineering、Context Engineering 之后，AI 圈最近又冒出了一个新名词，叫做 Harness Engin",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV12LR1B3EUt",
+    "author": "马克的技术工作坊",
+    "tags": [
+      "提示词",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 403,
+    "quality": 63,
+    "crawledAt": "2026-12-07",
+    "publishedAt": "2026-05-05"
+  },
+  {
+    "id": "bili-BV1mYZgBXE9e",
+    "title": "如何指挥AI团队，做出一个完整跑腿平台？多端联动开发教学",
+    "summary": "如何指挥AI团队，做出一个完整跑腿平台？多端联动开发教学 智码侃侃Tom · 2026-02-17 · 6.6 万 次播放 · 38:20 本期用AI带你从0开发同城跑腿平台，深入理解多端应用协同设计思路，掌握当前主流的AI编程模式与项目落地方法，零基础也能快速上手 在 B 站观看原视频",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1mYZgBXE9e",
+    "author": "智码侃侃Tom",
+    "tags": [
+      "AI 编程",
+      "企业",
+      "图像"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 198,
+    "quality": 63,
+    "crawledAt": "2026-12-07",
+    "publishedAt": "2026-02-17"
   },
   {
     "id": "way-LeyuwJwz4iW0VrkX4KQciZpfncb",
@@ -1234,6 +1385,44 @@
     "publishedAt": "2026-12-07"
   },
   {
+    "id": "bili-BV1D6cfeCE93",
+    "title": "第四节：掌握 Dify 完全指南",
+    "summary": "第四节：掌握 Dify 完全指南 OpenBuild开源社区 · 2025-01-17 · 6.7 万 次播放 · 46:42 💡 OpenBuild 联合 01.AI（零一万物）、Pond、Polyhedra、BeWater 等 AI 及 Web3 行业资深专家，推出 AI+Web3 理论到实战免费公开课，助你全面",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1D6cfeCE93",
+    "author": "OpenBuild开源社区",
+    "tags": [
+      "学习",
+      "AI 编程",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 334,
+    "quality": 62,
+    "crawledAt": "2026-12-07",
+    "publishedAt": "2025-01-17"
+  },
+  {
+    "id": "bili-BV1pwcbzBEEh",
+    "title": "Houdini AI时代已来（Agent开源）",
+    "summary": "Houdini AI时代已来（Agent开源） 可可咘可 · 2026-02-11 · 3.7 万 次播放 · 42:45 Houdini Agent正式开源，支持自主多轮工具调用、联网搜索、VEX/Python 代码执行，配备极简深色 UI。 基于 OpenAI Function Calling 协议，Agent 可",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1pwcbzBEEh",
+    "author": "可可咘可",
+    "tags": [
+      "Agent",
+      "AI 编程",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 381,
+    "quality": 62,
+    "crawledAt": "2026-12-07",
+    "publishedAt": "2026-02-11"
+  },
+  {
     "id": "way-HpqiwrAKRinjlQkkJajcDwaPnHd",
     "title": "AI 时代，能力好像成为了一种租赁品",
     "summary": "AI 时代，能力好像成为了一种租赁品 🔗 原文链接：[https://mp.weixin.qq.com/s/ef0SIo30vdauZ...](https://mp.weixin.qq.com/s/ef0SIo30vdauZoNBR_w02Q) 一文 · 公众号 · 持续微调 · 2026-11-26 11:52 📌 本文为转载，版权归原作者所有，全文以原文链接为准 01 我",
@@ -1306,6 +1495,43 @@
     "quality": 61,
     "crawledAt": "2026-12-07",
     "publishedAt": "2026-12-06"
+  },
+  {
+    "id": "bili-BV1mHCmBRECG",
+    "title": "UE5.7+AI Agent，一边玩游戏一边就把游戏开发好了！",
+    "summary": "UE5.7+AI Agent，一边玩游戏一边就把游戏开发好了！ M马赛克赛马M · 2025-11-15 · 7.8 万 次播放 · 56:41 要睡觉了，不好意思不录了。感谢观看。 在 B 站观看原视频",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1mHCmBRECG",
+    "author": "M_马赛克赛马_M",
+    "tags": [
+      "Agent",
+      "AI 编程",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 158,
+    "quality": 61,
+    "crawledAt": "2026-12-07",
+    "publishedAt": "2025-11-15"
+  },
+  {
+    "id": "bili-BV158Z4YnEmX",
+    "title": "游戏是AGI的试验田？AI如何重塑游戏宇宙：探展2025全球游戏开发者大会【硅谷101】",
+    "summary": "游戏是AGI的试验田？AI如何重塑游戏宇宙：探展2025全球游戏开发者大会【硅谷101】 硅谷101 · 2025-04-01 · 11 万 次播放 · 32:1 在今年的GDC大会上，AI已经渗透到游戏产业的每一个角落——从策划者到NPC，从队友到对手，甚至游戏本身都可能由AI创造。AI会如何推动游戏产业的发展？又会",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV158Z4YnEmX",
+    "author": "硅谷101",
+    "tags": [
+      "AI 编程",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 1,
+    "chars": 383,
+    "quality": 61,
+    "crawledAt": "2026-12-07",
+    "publishedAt": "2025-04-01"
   },
   {
     "id": "x-2105819303471976479",
