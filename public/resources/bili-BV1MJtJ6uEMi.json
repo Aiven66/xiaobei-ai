@@ -1,0 +1,6 @@
+{
+  "id": "bili-BV1MJtJ6uEMi",
+  "title": "身价翻了十多倍！一万多买矿卡是不是冤大头？——CMP 170HX 深度实测",
+  "content": "# 身价翻了十多倍！一万多买矿卡是不是冤大头？——CMP 170HX 深度实测\n\n> 司波图 · 2026-09-02 · 14 万 次播放 · 15:4\n\n这张 CMP 170HX 矿卡，三五百块没人要，如今闲鱼破万还带抢的。它凭什么？这期视频，我把我自己 6600 收回来这张卡，从解锁到实测全流程拆给你看。 【本期内容】 硬核科普：A100 同款 GA100 芯片，出厂被锁三道——显存、算力、PCIe，到底怎么解开的 带宽摸底：实测写入 1747 GB/s、读取 1679 GB/s，直接贴着 5090 打 ComfyUI 实战：MiniMax H3 视频生成实测，INT8 顺利却发现问题，FP8 反而倒退 20% LLM 重头戏：vLLM 部署 Qwen3\n\n[在 B 站观看原视频](https://www.bilibili.com/video/BV1MJtJ6uEMi)",
+  "sourceUrl": "https://www.bilibili.com/video/BV1MJtJ6uEMi"
+}

@@ -190,7 +190,7 @@ export function DiscoverClient() {
         </div>
       </div>
 
-      <div className="container-x mt-7 grid gap-8 lg:grid-cols-[minmax(0,1fr)_270px]">
+      <div className="container-x mt-7">
         <div>
           {showPicker && (
             <div className="mb-5 rounded-lg border border-accent/25 bg-accent/[0.05] p-4">
@@ -231,14 +231,14 @@ export function DiscoverClient() {
               </button>
             </div>
           ) : (
-            <div className="grid grid-cols-1 items-start gap-4 sm:grid-cols-2">
+            <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-3">
               {shown.map((item, index) => {
                 const video = isVideo(item.format, item.id);
                 const isSaved = saved.includes(item.id) || favorites.includes(item.id);
                 return (
                   <article
                     key={item.id}
-                    className="group relative overflow-hidden rounded-lg border border-line/[0.1] bg-panel/40 transition-all duration-300 hover:-translate-y-0.5 hover:border-line/25"
+                    className="group relative flex flex-col overflow-hidden rounded-lg border border-line/[0.1] bg-panel/40 transition-all duration-300 hover:-translate-y-0.5 hover:border-line/25"
                   >
                     {video && (
                       <Link href={item.href} onClick={() => recordView(item.id)} className="relative block aspect-video overflow-hidden bg-[#0b0c0d]">
@@ -266,13 +266,17 @@ export function DiscoverClient() {
                       </Link>
                     )}
 
-                    <div className="flex min-w-0 flex-col p-4 sm:p-5">
+                    <div className="flex min-w-0 flex-1 flex-col p-4 sm:p-5">
                       <div className="mono flex flex-wrap items-center gap-x-2 text-[9px] uppercase tracking-[0.12em] text-muted/45">
                         <span className="text-[10px] text-accent/70">{String(index + 1).padStart(2, "0")}</span>
                         {!video && <BookOpen size={10} />}
                         <span className="truncate">{item.source}</span>
-                        <span className="text-line/30">/</span>
-                        <span className="inline-flex items-center gap-1"><Clock size={9} />{item.readMinutes} min</span>
+                        {!video && (
+                          <>
+                            <span className="text-line/30">/</span>
+                            <span className="inline-flex items-center gap-1"><Clock size={9} />{item.readMinutes} min</span>
+                          </>
+                        )}
                         <span className="rounded-full border border-line/[0.14] px-1.5 py-0.5 text-[8px]">
                           {item.level === 1 ? pick({ zh: "入门", en: "Start" }) : item.level === 2 ? pick({ zh: "进阶", en: "Mid" }) : pick({ zh: "深度", en: "Deep" })}
                         </span>
@@ -348,63 +352,6 @@ export function DiscoverClient() {
             )}
           </div>
         </div>
-
-        <aside className="space-y-5 lg:sticky lg:top-40 lg:h-fit">
-          <section className="rounded-lg border border-line/[0.1] bg-panel/40 p-4">
-            <p className="mono text-[9px] uppercase tracking-[0.2em] text-muted/50">{pick({ zh: "内容构成", en: "Composition" })}</p>
-            <div className="mt-3 flex h-2 overflow-hidden rounded-full bg-line/[0.1]">
-              <div className="h-full bg-accent" style={{ width: `${(counts.video / Math.max(1, items.length)) * 100}%` }} />
-              <div className="h-full bg-ink/30" style={{ width: `${(counts.article / Math.max(1, items.length)) * 100}%` }} />
-            </div>
-            <div className="mono mt-2 flex justify-between text-[9px] text-muted/50">
-              <span className="text-accent">{pick({ zh: "视频", en: "Video" })} {counts.video}</span>
-              <span>{pick({ zh: "图文", en: "Read" })} {counts.article}</span>
-            </div>
-            <div className="mt-4 grid grid-cols-2 gap-3">
-              <div>
-                <div className="font-display text-[24px] leading-none">{stats.sources}</div>
-                <div className="mono mt-1 text-[8.5px] uppercase tracking-[0.12em] text-muted/45">{pick({ zh: "个来源", en: "sources" })}</div>
-              </div>
-              <div>
-                <div className="font-display text-[24px] leading-none">{favorites.length}</div>
-                <div className="mono mt-1 text-[8.5px] uppercase tracking-[0.12em] text-muted/45">{pick({ zh: "篇已收藏", en: "saved" })}</div>
-              </div>
-            </div>
-          </section>
-
-          <section className="rounded-lg border border-line/[0.1] p-4">
-            <p className="mono text-[9px] uppercase tracking-[0.2em] text-muted/50">{pick({ zh: "当前筛选", en: "Active filters" })}</p>
-            <div className="mt-3 flex flex-wrap gap-1.5">
-              {activeTags.length === 0 && <span className="text-[11px] text-muted/50">{pick({ zh: "未筛选，点上方标签", en: "No filter. Pick tags above" })}</span>}
-              {activeTags.map((tag) => (
-                <button key={tag} onClick={() => toggleTag(tag)} className="rounded-full bg-accent/10 px-2.5 py-1 text-[10.5px] text-accent/90 hover:bg-accent/20">
-                  {tag} ×
-                </button>
-              ))}
-            </div>
-            <p className="mt-3 text-[10px] leading-relaxed text-muted/45">
-              {pick({ zh: `已选兴趣：${interests.length ? interests.join(" · ") : "未设置"}`, en: `Interests: ${interests.length ? interests.join(" · ") : "not set"}` })}
-            </p>
-            <button onClick={() => setShowPicker(true)} className="mono mt-2 text-[9.5px] uppercase tracking-[0.12em] text-muted/45 hover:text-accent">
-              {pick({ zh: "编辑兴趣 →", en: "Edit interests →" })}
-            </button>
-          </section>
-
-          <section className="rounded-lg border border-line/[0.1] p-4">
-            <p className="mono text-[9px] uppercase tracking-[0.2em] text-muted/50">{pick({ zh: "推荐逻辑", en: "How ranking works" })}</p>
-            <ul className="mt-3 space-y-1.5 text-[10.5px] leading-relaxed text-muted/65">
-              <li>· {pick({ zh: "兴趣与收藏学习 40%", en: "Interests + saves 40%" })}</li>
-              <li>· {pick({ zh: "质量与新鲜度 30%", en: "Quality + freshness 30%" })}</li>
-              <li>· {pick({ zh: "难度匹配 16%", en: "Level fit 16%" })}</li>
-              <li>· {pick({ zh: "探索位 14%", en: "Exploration 14%" })}</li>
-              <li>· {pick({ zh: "同标签/来源自动降权", en: "Diversity de-weighting" })}</li>
-            </ul>
-            <Link href="/map" className="mono mt-3 inline-flex items-center gap-1 text-[9.5px] uppercase tracking-[0.12em] text-accent">
-              {pick({ zh: "去学习地图", en: "Learning map" })}
-              <ArrowRight size={10} />
-            </Link>
-          </section>
-        </aside>
       </div>
     </div>
   );

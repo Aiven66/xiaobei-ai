@@ -1,0 +1,6 @@
+{
+  "id": "bili-BV17S411N7QH",
+  "title": "vLLM本地部署GLM-4-9b大模型，ChatTTS+AutoGen实现多AI对话转语音！打造AI小说智能体！AI写高考作文",
+  "content": "# vLLM本地部署GLM-4-9b大模型，ChatTTS+AutoGen实现多AI对话转语音！打造AI小说智能体！AI写高考作文\n\n> AI超元域 · 2024-06-08 · 1.9 万 次播放 · 11:5\n\n本期视频主要内容: 详细讲解如何使用vLLM在本地部署glm-4-9b-chat模型,并创建类似OpenAI接口的API。然后通过Colab调用API,测试模型效果,包括让模型讲笑话、用Python实现冒泡排序等。 以2024年广东高考作文题为例,演示用AutoGen框架让GLM模型写作文,gpt-4给出评分和反馈,展示GLM模型的写作能力。 讲解如何在本地快速部署ChatTTS语音模型,使用pip安装,通过命令行生成高质量的男女声音。 再次使用AutoGen,让扮演《傲慢与偏见》中达西和伊丽莎白角色的g\n\n[在 B 站观看原视频](https://www.bilibili.com/video/BV17S411N7QH)",
+  "sourceUrl": "https://www.bilibili.com/video/BV17S411N7QH"
+}

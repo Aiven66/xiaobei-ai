@@ -1,0 +1,6 @@
+{
+  "id": "bili-BV1U5eDeNEn4",
+  "title": "Llama3.1-8B-微调-部署",
+  "content": "# Llama3.1-8B-微调-部署\n\n> 大模型解码室 · 2024-07-25 · 2.0 万 次播放 · 25:45\n\nLlama3.1系列介绍、Lama3.1-8B微调和部署实战 微调：单机单卡微调 介绍了2种Llama3.1-8B的部署方式：（1）transformer方式部署 （2）swift方式部署-基于vllm加速 微调实战：（1）对llama31-8b-instruct微调一个古文翻译腔的，效果不错，损失函数优美\n\n[在 B 站观看原视频](https://www.bilibili.com/video/BV1U5eDeNEn4)",
+  "sourceUrl": "https://www.bilibili.com/video/BV1U5eDeNEn4"
+}

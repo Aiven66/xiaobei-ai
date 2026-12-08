@@ -1,0 +1,6 @@
+{
+  "id": "bili-BV1qoFGepEhL",
+  "title": "DeepSeek R1 推理模型 性能调优 收官之作 完全本地部署 保姆级教程 无惧隐私威胁 使用正确的参数 让你的R1快上2倍",
+  "content": "# DeepSeek R1 推理模型 性能调优 收官之作 完全本地部署 保姆级教程 无惧隐私威胁 使用正确的参数 让你的R1快上2倍\n\n> NathMath · 2025-01-30 · 42 万 次播放 · 36:40\n\nDeepSeek R1 推理模型的蒸馏模型通过LM Studio完全断网地本地部署，并使用Windows防火墙禁用入站出站规则，完全禁用网络，本地运行。使用Huggingface和LM Studio下载更多模型和Q4 Q8量化精度，使用LM Studio进行CPU GPU混合推理，让你的笔记本轻松支持32B 大模型！计算机硬件性能高，但tokens数跑不过up主？嗨，是你的性能没有调优 快跟着UP一起做，让你的硬件发挥出它应有的水平！Life 2x ！ 【新视频来了 - 收官之作：性能调优】 原始教程\n\n[在 B 站观看原视频](https://www.bilibili.com/video/BV1qoFGepEhL)",
+  "sourceUrl": "https://www.bilibili.com/video/BV1qoFGepEhL"
+}

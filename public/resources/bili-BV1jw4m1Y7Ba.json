@@ -1,0 +1,6 @@
+{
+  "id": "bili-BV1jw4m1Y7Ba",
+  "title": "Qwen2-7B-微调-训练-评估",
+  "content": "# Qwen2-7B-微调-训练-评估\n\n> 大模型解码室 · 2024-07-06 · 2.7 万 次播放 · 18:59\n\nQwen2系列介绍、Qwen2-7B微调和部署以及评估实战 微调：单机单卡微调 介绍了2种Qwen2-7B的部署方式：（1）transformer方式部署 （2）vllm方式部署\n\n[在 B 站观看原视频](https://www.bilibili.com/video/BV1jw4m1Y7Ba)",
+  "sourceUrl": "https://www.bilibili.com/video/BV1jw4m1Y7Ba"
+}

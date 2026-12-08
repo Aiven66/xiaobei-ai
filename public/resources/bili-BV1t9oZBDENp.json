@@ -1,0 +1,6 @@
+{
+  "id": "bili-BV1t9oZBDENp",
+  "title": "Agent Loop: 多智能体协同，让AI长时工作，从原理到实践",
+  "content": "# Agent Loop: 多智能体协同，让AI长时工作，从原理到实践\n\n> 费曼学徒冬瓜 · 2026-04-26 · 15 万 次播放 · 13:28\n\n睡前给AI丢了一句话，醒来直接验收成果——怎么让AI连续干活几小时不拉胯？ 这期我们从原理到实战，彻底讲清楚 Harness 工程：让 AI 长时间自主工作的核心技术。 内容涵盖两种方案： Ralph 方案：用 while 循环不断启动新会话，通过文件系统衔接上下文 多智能体方案（推荐）：主 Agent 只协调不干活，子 Agent 各司其职，开发测试分工明确 重点讲了多智能体的完整流程设计：怎么拆任务、怎么设计提示词、怎么让\"写 bug 的人修 bug、提 bug 的人验收\"，以及如何用经验库让 AI\n\n[在 B 站观看原视频](https://www.bilibili.com/video/BV1t9oZBDENp)",
+  "sourceUrl": "https://www.bilibili.com/video/BV1t9oZBDENp"
+}

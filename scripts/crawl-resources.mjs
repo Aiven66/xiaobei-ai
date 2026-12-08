@@ -630,26 +630,32 @@ async function crawlBilibili(source, existingUrls) {
     .filter(Boolean);
   if (!keywords.length) throw new Error("未配置 B 站搜索关键词");
 
-  const cookie = await biliCookie();
+  let cookie = await biliCookie();
   const limit = source.limit ?? 10;
   const out = [];
   const authorCount = new Map();
   const SPAM_TITLE = /(白嫖|存下吧|一键三连|速成|三天|七天|搬运|录播|直播回放|切片|绝版|速看|宝妈|副业)/;
 
-  for (const keyword of keywords) {
+  for (const [idx, keyword] of keywords.entries()) {
     if (out.length >= limit) break;
-    // order=stow 按收藏排序 + duration=3 只取 30–60 分钟，过滤标题党与短视频
+    // 每 6 个关键词换一次 buvid 并停顿，降低 412 风控
+    if (idx > 0 && idx % 6 === 0) {
+      cookie = await biliCookie();
+      await sleep(6000);
+    }
+    // order=stow 按收藏排序；duration 交替 30–60 分钟 / 10–30 分钟
+    const dur = idx % 2 === 0 ? 3 : 2;
     const url = `https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=${encodeURIComponent(
       keyword,
-    )}&page=1&order=stow&duration=3`;
+    )}&page=1&order=stow&duration=${dur}`;
     let data;
-    for (let attempt = 0; attempt < 2; attempt++) {
+    for (let attempt = 0; attempt < 3; attempt++) {
       try {
         data = await getBiliJson(url, cookie);
         break;
       } catch (e) {
-        if (attempt === 1) console.warn(`  ! 关键词「${keyword}」搜索失败：${e.message}`);
-        else await sleep(1500);
+        if (attempt === 2) console.warn(`  ! 关键词「${keyword}」搜索失败：${e.message}`);
+        else await sleep(3000 + attempt * 2000);
       }
     }
     if (!data) continue;
@@ -662,9 +668,9 @@ async function crawlBilibili(source, existingUrls) {
       const title = stripHtml(v.title);
       if (SPAM_TITLE.test(title)) continue;
       const seconds = durationSeconds(v.duration);
-      if (seconds < 900 || seconds > 4200) continue; // 15–70 分钟
-      if ((v.play ?? 0) < 30000) continue;
-      if ((v.favorites ?? 0) < 1500) continue;
+      if (seconds < 480 || seconds > 4200) continue; // 8–70 分钟
+      if ((v.play ?? 0) < 10000) continue;
+      if ((v.favorites ?? 0) < 500) continue;
       const author = String(v.author || "");
       if ((authorCount.get(author) ?? 0) >= 2) continue;
       const desc = plain(stripHtml(v.description || ""));

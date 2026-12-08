@@ -61,16 +61,17 @@ export function discoverFeed(profile: DiscoverProfile, n = 60): DiscoverItem[] {
       const learned = Math.min(0.25, item.tags.reduce((s, t) => s + Math.min(2, savedTags.get(t) ?? 0) * 0.08, 0));
       const levelFit = 1 - Math.abs(item.level - profile.level) / 2;
       const quality = item.quality / 100;
-      const fresh = item.crawledAt ? Math.exp(-daysSince(item.crawledAt) / 45) : 0.45;
+      // 内容更新速度快：21 天半衰，新收录的优质内容能更快冒头
+      const fresh = item.crawledAt ? Math.exp(-daysSince(item.crawledAt) / 21) : 0.4;
       const explore = hash(item.id + ":" + profile.seed);
-      const seenPenalty = seen.has(item.id) ? 0.34 : 0;
+      const seenPenalty = seen.has(item.id) ? 0.38 : 0;
       const score =
-        0.30 * affinity +
-        0.10 * learned +
-        0.16 * levelFit +
-        0.20 * quality +
-        0.10 * fresh +
-        0.14 * explore -
+        0.29 * affinity +
+        0.12 * learned +
+        0.13 * levelFit +
+        0.18 * quality +
+        0.12 * fresh +
+        0.16 * explore -
         seenPenalty;
       return { item, score, direct };
     })
@@ -79,20 +80,43 @@ export function discoverFeed(profile: DiscoverProfile, n = 60): DiscoverItem[] {
   const picked: { item: FeedBase; direct: string[]; score: number }[] = [];
   const recentTags: string[] = [];
   const recentSources: string[] = [];
-  const recentKinds: string[] = [];
+  const recentAuthors: string[] = [];
+  const recentVideo: boolean[] = [];
+  const recentTagSets: Set<string>[] = [];
+
+  const jaccard = (a: string[], b: Set<string>) => {
+    if (!a.length || !b.size) return 0;
+    const setA = new Set(a);
+    let inter = 0;
+    setA.forEach((t) => { if (b.has(t)) inter += 1; });
+    return inter / (setA.size + b.size - inter);
+  };
 
   while (picked.length < n && scored.length) {
     const isExploreSlot = picked.length > 0 && picked.length % 9 === 4;
+    const videoRatio = recentVideo.length ? recentVideo.filter(Boolean).length / recentVideo.length : 0.5;
     let best = 0;
     let bestScore = -Infinity;
-    for (let i = 0; i < Math.min(scored.length, isExploreSlot ? 40 : 80); i++) {
+    for (let i = 0; i < Math.min(scored.length, isExploreSlot ? 40 : 90); i++) {
       const cand = scored[i];
-      const primary = cand.item.tags[0] ?? "其他";
-      const dupTag = recentTags.slice(-3).includes(primary);
-      const dupSource = recentSources.slice(-2).includes(cand.item.source);
-      const sameKindRun = recentKinds.slice(-3).every((k) => k === cand.item.kind);
-      const penalty = (dupTag ? 0.3 : 0) + (dupSource ? 0.16 : 0) + (sameKindRun && cand.item.kind === "resource" ? 0.1 : 0);
-      const adjusted = cand.score - penalty;
+      const item = cand.item;
+      const video = item.format === "视频" || item.id.startsWith("bili-");
+      const primary = item.tags[0] ?? "其他";
+      let adjusted = cand.score;
+
+      // 多样性约束
+      if (recentTags.slice(-3).includes(primary)) adjusted -= 0.28;
+      if (recentSources.slice(-2).includes(item.source)) adjusted -= 0.12;
+      if (recentAuthors.slice(-6).includes(item.author ?? item.source)) adjusted -= 0.16;
+      // 标签集合相似度（MMR）：与最近两条高度相似的内容降权
+      const sim = Math.max(0, ...recentTagSets.slice(-2).map((s) => jaccard(item.tags, s)));
+      if (sim > 0.4) adjusted -= 0.22 * sim;
+      // 图文 / 视频配比：视频池偏少，低于 40% 时优先补视频
+      if (video && videoRatio < 0.4) adjusted += 0.08;
+      if (!video && videoRatio > 0.65) adjusted += 0.05;
+      // 冷启动：无兴趣时更看重质量与热度
+      if (!interests.size && !savedTags.size && item.quality >= 80) adjusted += 0.04;
+
       if (adjusted > bestScore) {
         bestScore = adjusted;
         best = i;
@@ -100,13 +124,15 @@ export function discoverFeed(profile: DiscoverProfile, n = 60): DiscoverItem[] {
     }
     const chosen = scored.splice(best, 1)[0];
     picked.push(chosen);
-    const primary = chosen.item.tags[0] ?? "其他";
-    recentTags.push(primary);
-    recentSources.push(chosen.item.source);
-    recentKinds.push(chosen.item.kind);
-    if (recentTags.length > 12) recentTags.shift();
-    if (recentSources.length > 12) recentSources.shift();
-    if (recentKinds.length > 12) recentKinds.shift();
+    const item = chosen.item;
+    recentTags.push(item.tags[0] ?? "其他");
+    recentSources.push(item.source);
+    recentAuthors.push(item.author ?? item.source);
+    recentVideo.push(item.format === "视频" || item.id.startsWith("bili-"));
+    recentTagSets.push(new Set(item.tags));
+    [recentTags, recentSources, recentAuthors, recentVideo, recentTagSets].forEach((arr) => {
+      if (arr.length > 12) arr.shift();
+    });
   }
 
   return picked.map(({ item, direct, score }) => {
@@ -119,7 +145,9 @@ export function discoverFeed(profile: DiscoverProfile, n = 60): DiscoverItem[] {
           ? { zh: "本周新收录，正热", en: "Added this week" }
           : item.kind === "lesson"
             ? { zh: "站内精读，十分钟能读完", en: "A 10-minute in-platform read" }
-            : item.quality >= 78
+            : item.format === "视频"
+              ? { zh: "B 站高赞课程，跟着练一遍", en: "Popular Bilibili course" }
+              : item.quality >= 78
               ? { zh: "高口碑长文，值得精读", en: "Highly rated long read" }
               : score > 0.4
                 ? { zh: "和你的学习轨迹相似", en: "Similar to what you read" }

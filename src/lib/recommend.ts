@@ -24,6 +24,7 @@ export interface FeedItem {
   chars: number;
   crawledAt?: string;
   cover?: string;
+  author?: string;
   reason: { zh: string; en: string };
 }
 
@@ -125,6 +126,7 @@ export function resourceItems(): FeedBase[] {
     chars: r.chars,
     crawledAt: r.crawledAt,
     cover: r.cover,
+    author: r.author,
   }));
 }
 

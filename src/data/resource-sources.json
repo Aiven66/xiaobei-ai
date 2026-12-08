@@ -171,9 +171,9 @@
     "id": "bilibili-ai",
     "name": "B 站 · AI 学习",
     "type": "bilibili",
-    "url": "大模型 教程,AI Agent 开发,AI 编程 实战,AI 绘画 教程,提示词 教程,RAG 检索增强,LangChain 教程,ComfyUI 教程,机器学习 入门,深度学习 入门,Claude Code 教程,AI 工具 使用",
+    "url": "大模型 教程,AI Agent 开发,AI 编程 实战,提示词 教程,RAG 实战,ComfyUI 教程,LangGraph 教程,MCP 协议,大模型 微调,vLLM 部署,DeepSeek 实战,Qwen 教程,Claude Code 教程,Cursor 教程,AI 绘画 教程,AI 视频 教程,Coze 教程,Dify 教程,PyTorch 教程,Transformer 讲解,机器学习 入门,AI 产品经理,本地部署 大模型,语音克隆 教程",
     "enabled": true,
-    "limit": 40
+    "limit": 100
   },
   {
     "id": "zhihu-ai",
