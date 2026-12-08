@@ -1852,7 +1852,7 @@
   },
   {
     "id": "x-2129777851583070332",
-    "title": "提示词：",
+    "title": "目标画面：暗色界面的斜拍特写，镜头贴得很近；只有一条清楚的对焦带，前后都虚；",
     "summary": "目标画面：暗色界面的斜拍特写，镜头贴得很近；只有一条清楚的对焦带，前后都虚； 字发亮，黑色很深；带细颗粒和一圈暖光；画面里只有一个强调色。 参考帧：[附一张目标质感的成品图，例如 codepilot-film.webp]，做成这种质感。",
     "source": "歸藏 · X",
     "sourceUrl": "https://x.com/op7418/status/2129777851583070332",
@@ -8363,6 +8363,24 @@
     "cover": "https://i1.hdslb.com/bfs/archive/834fbcd8a82e60f6dabb1a0bd577c992faea2656.jpg"
   },
   {
+    "id": "x-2124480538358726899",
+    "title": "RAG is great, but it has a major problem: every quer",
+    "summary": "Akshay Pachaar · X Akshay 🚀 (@akshaypachaar) · 2026-11-22 RAG vs. CAG, clearly explained! RAG is great, but it has a major problem: every query hits the vector",
+    "source": "Akshay Pachaar · X",
+    "sourceUrl": "https://x.com/akshay_pachaar/status/2124480538358726899",
+    "author": "Akshay 🚀 (@akshay_pachaar)",
+    "tags": [
+      "AI 编程",
+      "提示词"
+    ],
+    "format": "文章",
+    "level": 1,
+    "chars": 2427,
+    "quality": 56,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2026-11-22"
+  },
+  {
     "id": "x-2123783051344011770",
     "title": "Another brilliant paper from Google on RSI.",
     "summary": "In RSI, an agent edits its own harness from experience, meaning its prompts, skills, tool rules and memory. The model weights never change.",
@@ -8419,7 +8437,7 @@
   },
   {
     "id": "x-2126673279369003451",
-    "title": "RAG vs.",
+    "title": "RAG vs. MeMo RAG, clearly explained!",
     "summary": "RAG is great, but it has a major problem:",
     "source": "Akshay Pachaar · X",
     "sourceUrl": "https://x.com/akshay_pachaar/status/2126673279369003451",
@@ -8600,6 +8618,58 @@
     "publishedAt": "2026-12-07"
   },
   {
+    "id": "x-2125667083807789510",
+    "title": "A successful test-time compute paradigm has always been a north star of AI becau",
+    "summary": "Jason Wei · X Jason Wei (@jasonwei) · 2026-11-25 A successful test-time compute paradigm has always been a north star of AI because if we can actually arbitrari",
+    "source": "Jason Wei · X",
+    "sourceUrl": "https://x.com/_jasonwei/status/2125667083807789510",
+    "author": "Jason Wei (@_jasonwei)",
+    "tags": [
+      "学习"
+    ],
+    "format": "文章",
+    "level": 3,
+    "chars": 2017,
+    "quality": 54,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2026-11-25"
+  },
+  {
+    "id": "x-2129958618309222756",
+    "title": "Banger paper from Google DeepMind on agent swarms.",
+    "summary": "Elvis Saravia · X elvis (@omarsar0) · 2026-12-07 Banger paper from Google DeepMind on agent swarms. (bookmark it) This is one of the most important questions to",
+    "source": "Elvis Saravia · X",
+    "sourceUrl": "https://x.com/omarsar0/status/2129958618309222756",
+    "author": "elvis (@omarsar0)",
+    "tags": [
+      "Agent"
+    ],
+    "format": "论文",
+    "level": 2,
+    "chars": 1496,
+    "quality": 54,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2026-12-07"
+  },
+  {
+    "id": "x-2128877203689521377",
+    "title": "Good morning, Qwen4!",
+    "summary": "Sebastian Raschka · X Sebastian Raschka (@rasbt) · 2026-12-04 Good morning, Qwen4! What a week! Like Qwen3.6-35B-A3B, Qwen4 uses Gated DeltaNet in 30 of its 40 ",
+    "source": "Sebastian Raschka · X",
+    "sourceUrl": "https://x.com/rasbt/status/2128877203689521377",
+    "author": "Sebastian Raschka (@rasbt)",
+    "tags": [
+      "模型",
+      "提示词"
+    ],
+    "format": "文章",
+    "level": 1,
+    "chars": 1072,
+    "quality": 54,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2026-12-04"
+  },
+  {
     "id": "x-2129061565135818895",
     "title": "🆕 Deep Dive: @ArtificialAnlys’s Intelligence Index!",
     "summary": "• Why v5 now gives coding, science, knowledge work, and general capability equal weight • Private tests and held-out answers now account for 60% of th",
@@ -8633,6 +8703,23 @@
     "quality": 54,
     "crawledAt": "2026-12-07",
     "publishedAt": "2026-12-04"
+  },
+  {
+    "id": "x-2129941499190370489",
+    "title": "At this point, you should be verifying and merging most PRs automatically.",
+    "summary": "Santiago · X Santiago (@svpino) · 2026-12-07 At this point, you should be verifying and merging most PRs automatically. If you are still reviewing every PR manu",
+    "source": "Santiago · X",
+    "sourceUrl": "https://x.com/svpino/status/2129941499190370489",
+    "author": "Santiago (@svpino)",
+    "tags": [
+      "Agent"
+    ],
+    "format": "文章",
+    "level": 2,
+    "chars": 1144,
+    "quality": 53,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2026-12-07"
   },
   {
     "id": "yt-m3i2mk5hs8U",

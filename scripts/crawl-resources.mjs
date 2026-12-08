@@ -542,7 +542,17 @@ async function crawlX(source, existingUrls) {
     out.push(
       buildResource({
         id: `x-${tw.id || sha1(url)}`,
-        title: plain(firstSentence).slice(0, 80) || source.name,
+        title: (() => {
+          let t = plain(firstSentence)
+            .slice(0, 80)
+            .replace(/[:：\s]+$/, "");
+          // 首句太短（如「提示词：」）时，改用正文其他部分提炼标题
+          if (t.replace(/[^\u4e00-\u9fa5a-zA-Z0-9]/g, "").length < 8) {
+            const rest = text.split("\n").slice(1).join(" ").trim() || text;
+            t = plain(rest).slice(0, 52).replace(/[:：\s]+$/, "");
+          }
+          return t || source.name;
+        })(),
         content,
         source: source.name,
         sourceUrl: url,
@@ -871,7 +881,11 @@ async function crawlYoutube(source, existingUrls) {
         if (out.length >= limit) break;
         const link = it.link || "";
         if (!link || (!refresh && existingUrls.has(link))) continue;
-        const title = plain(it.title || "");
+        const rawTitle = plain(it.title || "");
+        let title = rawTitle.split(/\s*[|｜]\s*/)[0].trim();
+        // 部分频道标题尾部堆砌 SEO 关键词（频道名/标签），从第一个品牌词处截断
+        const junk = title.search(/\b(deeplearningai|deeplearning\.ai|aiagents|aiage|oracle)\b/i);
+        if (junk > 20) title = title.slice(0, junk).trim();
         const desc = plain(it.contentSnippet || it.summary || "");
         if (!titleHasAi(title) && aiKeywordHits(title, desc) < 1) continue;
         const vid = String(it.id || "").replace("yt:video:", "");

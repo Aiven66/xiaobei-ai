@@ -160,6 +160,46 @@
     "limit": 6
   },
   {
+    "id": "x-jasonwei",
+    "name": "Jason Wei · X",
+    "type": "x",
+    "url": "https://x.com/_jasonwei",
+    "enabled": true,
+    "limit": 5
+  },
+  {
+    "id": "x-langchain",
+    "name": "Harrison Chase · X",
+    "type": "x",
+    "url": "https://x.com/hwchase17",
+    "enabled": true,
+    "limit": 5
+  },
+  {
+    "id": "x-omarsar0",
+    "name": "Elvis Saravia · X",
+    "type": "x",
+    "url": "https://x.com/omarsar0",
+    "enabled": true,
+    "limit": 6
+  },
+  {
+    "id": "x-rasbt",
+    "name": "Sebastian Raschka · X",
+    "type": "x",
+    "url": "https://x.com/rasbt",
+    "enabled": true,
+    "limit": 6
+  },
+  {
+    "id": "x-svpino",
+    "name": "Santiago · X",
+    "type": "x",
+    "url": "https://x.com/svpino",
+    "enabled": true,
+    "limit": 5
+  },
+  {
     "id": "x-sama",
     "name": "Sam Altman · X",
     "type": "x",

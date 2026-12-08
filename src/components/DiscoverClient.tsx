@@ -231,29 +231,29 @@ export function DiscoverClient() {
               </button>
             </div>
           ) : (
-            <div className="grid grid-cols-1 items-start gap-4 sm:grid-cols-2 xl:grid-cols-3">
+            <div className="columns-1 gap-4 sm:columns-2 xl:columns-3">
               {shown.map((item, index) => {
                 const video = isVideo(item.format, item.id);
                 const isSaved = saved.includes(item.id) || favorites.includes(item.id);
                 return (
                   <article
                     key={item.id}
-                    className="group relative flex flex-col overflow-hidden rounded-lg border border-line/[0.1] bg-panel/40 transition-all duration-300 hover:-translate-y-0.5 hover:border-line/25"
+                    className="group relative mb-4 flex break-inside-avoid flex-col overflow-hidden rounded-lg border border-line/[0.1] bg-panel/40 transition-all duration-300 hover:-translate-y-0.5 hover:border-line/25"
                   >
                     {video && (
                       <Link href={item.href} onClick={() => recordView(item.id)} className="relative block aspect-video overflow-hidden bg-[#0b0c0d]">
-                        {item.cover ? (
+                        <div className="absolute inset-0 grid place-items-center bg-gradient-to-br from-[#1a1c20] to-[#0b0c0d]">
+                          <Film size={26} className="text-muted/25" />
+                        </div>
+                        {item.cover && (
                           <img
                             src={item.cover}
                             alt=""
                             loading="lazy"
                             referrerPolicy="no-referrer"
-                            className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.04]"
+                            onError={(e) => { e.currentTarget.style.opacity = "0"; }}
+                            className="relative h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.04]"
                           />
-                        ) : (
-                          <div className="grid h-full w-full place-items-center bg-gradient-to-br from-[#1a1c20] to-[#0b0c0d]">
-                            <Film size={26} className="text-muted/25" />
-                          </div>
                         )}
                         <span className="absolute left-2.5 top-2.5 inline-flex items-center gap-1 rounded-full bg-black/60 px-2 py-0.5 text-[9px] text-white/90 backdrop-blur">
                           <Film size={9} /> {pick({ zh: "视频", en: "Video" })}

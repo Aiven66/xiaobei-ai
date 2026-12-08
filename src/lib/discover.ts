@@ -48,13 +48,18 @@ export function discoverFeed(profile: DiscoverProfile, n = 60): DiscoverItem[] {
 
   // 从收藏内容里学习兴趣：收藏过的标签权重更高
   const savedTags = new Map<string, number>();
+  const savedSources = new Map<string, number>();
   let savedVideo = 0;
+  let savedMinutes = 0;
   for (const id of profile.saved) {
     const item = byId.get(id);
     if (!item) continue;
     item.tags.forEach((t) => savedTags.set(t, (savedTags.get(t) ?? 0) + 1));
+    savedSources.set(item.source, (savedSources.get(item.source) ?? 0) + 1);
+    savedMinutes += item.readMinutes;
     if (item.format === "视频" || item.id.startsWith("bili-")) savedVideo += 1;
   }
+  const avgSavedMinutes = profile.saved.length ? savedMinutes / profile.saved.length : 0;
   const savedVideoRatio = profile.saved.length ? savedVideo / profile.saved.length : 0.4;
 
   // 负反馈：用户点过「不感兴趣」的内容，其标签也要降权
@@ -75,13 +80,22 @@ export function discoverFeed(profile: DiscoverProfile, n = 60): DiscoverItem[] {
       const fresh = item.crawledAt ? Math.exp(-daysSince(item.crawledAt) / 21) : 0.4;
       const explore = hash(item.id + ":" + profile.seed);
       const seenPenalty = seen.has(item.id) ? 0.38 : 0;
+      // 来源亲和：收藏过同一来源的内容，偏好微调
+      const sourceFit = Math.min(0.06, (savedSources.get(item.source) ?? 0) * 0.03);
+      // 长度偏好：与已收藏内容的平均阅读时长接近时略加
+      const lenFit =
+        avgSavedMinutes > 0
+          ? 1 - Math.min(1, Math.abs(item.readMinutes - avgSavedMinutes) / Math.max(8, avgSavedMinutes))
+          : 0.5;
       const score =
         0.29 * affinity +
         0.12 * learned +
         0.13 * levelFit +
         0.18 * quality +
         0.12 * fresh +
-        0.16 * explore -
+        0.16 * explore +
+        sourceFit +
+        (profile.saved.length >= 3 ? 0.04 * lenFit : 0) -
         seenPenalty;
       return { item, score, direct };
     })
