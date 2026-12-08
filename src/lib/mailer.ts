@@ -7,7 +7,9 @@ const pass = process.env.SMTP_PASS ?? "";
 
 export const mailerReady = Boolean(user && pass);
 
-let transporter: nodemailer.Transporter | null = null;
+type MailTransporter = ReturnType<typeof nodemailer.createTransport>;
+
+let transporter: MailTransporter | null = null;
 
 function getTransporter() {
   if (!transporter) {
