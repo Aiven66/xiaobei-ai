@@ -56,7 +56,7 @@ export function discoverFeed(profile: DiscoverProfile, n = 60): DiscoverItem[] {
     if (!item) continue;
     item.tags.forEach((t) => savedTags.set(t, (savedTags.get(t) ?? 0) + 1));
     savedSources.set(item.source, (savedSources.get(item.source) ?? 0) + 1);
-    savedMinutes += item.readMinutes;
+    savedMinutes += Math.max(2, Math.ceil(item.chars / 500));
     if (item.format === "视频" || item.id.startsWith("bili-")) savedVideo += 1;
   }
   const avgSavedMinutes = profile.saved.length ? savedMinutes / profile.saved.length : 0;
@@ -83,9 +83,10 @@ export function discoverFeed(profile: DiscoverProfile, n = 60): DiscoverItem[] {
       // 来源亲和：收藏过同一来源的内容，偏好微调
       const sourceFit = Math.min(0.06, (savedSources.get(item.source) ?? 0) * 0.03);
       // 长度偏好：与已收藏内容的平均阅读时长接近时略加
+      const readMin = Math.max(2, Math.ceil(item.chars / 500));
       const lenFit =
         avgSavedMinutes > 0
-          ? 1 - Math.min(1, Math.abs(item.readMinutes - avgSavedMinutes) / Math.max(8, avgSavedMinutes))
+          ? 1 - Math.min(1, Math.abs(readMin - avgSavedMinutes) / Math.max(8, avgSavedMinutes))
           : 0.5;
       const score =
         0.29 * affinity +
