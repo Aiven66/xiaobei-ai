@@ -56,7 +56,7 @@ export function DiscoverClient() {
     };
   }, [interests, activeTags, done, seen, saved, favorites, hidden, seed]);
 
-  const items = useMemo(() => discoverFeed(profile, 400), [profile]);
+  const items = useMemo(() => discoverFeed(profile, 600), [profile]);
 
   const counts = useMemo(
     () => ({ video: items.filter((i) => isVideo(i.format, i.id)).length, article: items.filter((i) => !isVideo(i.format, i.id)).length }),
