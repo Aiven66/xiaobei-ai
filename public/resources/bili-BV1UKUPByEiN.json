@@ -1,0 +1,6 @@
+{
+  "id": "bili-BV1UKUPByEiN",
+  "title": "ALL in Transformer | 全网最清晰、最易懂的transformer讲解（上）编码器层 | 一次性讲清楚transformer架构",
+  "content": "# ALL in Transformer | 全网最清晰、最易懂的transformer讲解（上）编码器层 | 一次性讲清楚transformer架构\n\n> Hi_王汉三 · 2025-11-23 · 7.3 万 次播放 · 17:35\n\n本期带来 基于案例的 Transformer 架构详细讲解·第二期。这期视频我整整准备了三周，只为把 Transformer 的真实计算过程，从输入到输出、从矩阵到机制，讲得足够清晰、足够易懂。 本期我不仅带大家完整走一遍 Transformer 的整体结构，还会基于一个中文到英文的翻译任务，用 逐层矩阵示例 演示数据在模型中的真实流动方式，帮助你彻底理解 Q、K、V 的计算、多头自注意力如何运作、Padding Mask 如何让模型忽略无意义的 PAD、前馈网络为什么能增强表达能力，以及残差连接与 La\n\n[在 B 站观看原视频](https://www.bilibili.com/video/BV1UKUPByEiN)",
+  "sourceUrl": "https://www.bilibili.com/video/BV1UKUPByEiN"
+}

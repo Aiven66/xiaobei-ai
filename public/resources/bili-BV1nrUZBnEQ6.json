@@ -1,0 +1,6 @@
+{
+  "id": "bili-BV1nrUZBnEQ6",
+  "title": "ALL in Transformer | 全网最清晰、最易懂的transformer讲解（下）解码器 | 一次性讲清楚transformer架构",
+  "content": "# ALL in Transformer | 全网最清晰、最易懂的transformer讲解（下）解码器 | 一次性讲清楚transformer架构\n\n> Hi_王汉三 · 2025-11-29 · 2.6 万 次播放 · 19:0\n\n上期讲完 Transformer 编码器，这期用同一中文→英文翻译任务拆解解码器核心逻辑！解码器的输出编码和编码器输入编码逻辑一致，都是把句子转成模型能处理的向量，关键是对目标英文句子做了 shifted right 操作 —— 原本的 [Steve, builds, a, house, <eos]（<eos是结束符）会去掉末尾<eos，在左侧补上<sos（起始符），最终解码器输入变成 [<sos, Steve, builds, a, house]，后续经过 token 化、词表映射、转向量（3\n\n[在 B 站观看原视频](https://www.bilibili.com/video/BV1nrUZBnEQ6)",
+  "sourceUrl": "https://www.bilibili.com/video/BV1nrUZBnEQ6"
+}

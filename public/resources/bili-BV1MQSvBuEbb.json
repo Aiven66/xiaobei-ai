@@ -1,0 +1,6 @@
+{
+  "id": "bili-BV1MQSvBuEbb",
+  "title": "练习两天半，完全从零开始实现DeepSeek Sparse Attention（DSA，DS-V3.2-Exp），从原理讲解到代码训练全流程，你一定要看",
+  "content": "# 练习两天半，完全从零开始实现DeepSeek Sparse Attention（DSA，DS-V3.2-Exp），从原理讲解到代码训练全流程，你一定要看\n\n> 偷星九月333 · 2025-11-30 · 1.6 万 次播放 · 27:45\n\nDSA是DeepSeek-V3.2-Exp所使用的稀疏注意力机制，使用一个indexer模块获取和当前token最相关的topk个token，在计算注意力分数时只计算和topk个token的注意力，极大降低在长序列场景下的计算复杂度。 本视频介绍了DSA的原理及实现，以及如何在Qwen2.5模型中集成DSA模块，值得一看！！！\n\n[在 B 站观看原视频](https://www.bilibili.com/video/BV1MQSvBuEbb)",
+  "sourceUrl": "https://www.bilibili.com/video/BV1MQSvBuEbb"
+}

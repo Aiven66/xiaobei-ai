@@ -1,0 +1,6 @@
+{
+  "id": "bili-BV1YHxXefE8m",
+  "title": "【官方双语】大语言模型怎么用PyTorch实现呢？一步步带你进行词嵌入word embedding代码实现！",
+  "content": "# 【官方双语】大语言模型怎么用PyTorch实现呢？一步步带你进行词嵌入word embedding代码实现！\n\n> StatQuest · 2024-10-03 · 5.1 万 次播放 · 32:2\n\n词嵌入是许多神经网络的第一步，包括像 ChatGPT 这样的 Transformer 模型以及其他最先进的模型。在这里，我们将学习如何从头开始编写一个独立的词嵌入网络，并使用 nn.Linear。然后，我们将学习如何加载和使用预训练的词嵌入值与 nn.Embedding。 往期视频回顾： 词嵌入原理讲解：https://www.bilibili.com/video/BV1Km421u7uu/?spmidfrom=333.999.0.0 神经网络PyTorch实现：https://www.bilibi\n\n[在 B 站观看原视频](https://www.bilibili.com/video/BV1YHxXefE8m)",
+  "sourceUrl": "https://www.bilibili.com/video/BV1YHxXefE8m"
+}

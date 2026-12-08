@@ -1,0 +1,6 @@
+{
+  "id": "bili-BV1rV411y72L",
+  "title": "Pytorch 搭建自己的孪生神经网络比较图片相似性平台（Bubbliiiing 深度学习 教程）",
+  "content": "# Pytorch 搭建自己的孪生神经网络比较图片相似性平台（Bubbliiiing 深度学习 教程）\n\n> Bubbliiiing · 2020-10-30 · 3.7 万 次播放 · 47:6\n\n孪生神经网络就是“连体的神经网络”，通过权值共享的方式，其可以提取出两个输入图片同一分布域的特征，此时便可以判断两个输入图片的相似性，我们一起学习一下！ 源码地址：https://github.com/bubbliiiing/Siamese-pytorch 博客地址：https://blog.csdn.net/weixin44791964/article/details/107406072\n\n[在 B 站观看原视频](https://www.bilibili.com/video/BV1rV411y72L)",
+  "sourceUrl": "https://www.bilibili.com/video/BV1rV411y72L"
+}

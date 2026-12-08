@@ -1,0 +1,6 @@
+{
+  "id": "bili-BV1rL4y1n7p3",
+  "title": "Pytorch 图像处理中注意力机制的代码详解与应用（Bubbliiiing 深度学习 教程）",
+  "content": "# Pytorch 图像处理中注意力机制的代码详解与应用（Bubbliiiing 深度学习 教程）\n\n> Bubbliiiing · 2021-12-29 · 17 万 次播放 · 56:19\n\n注意力机制是一个非常有效的trick，它的核心重点就是让网络关注到它更需要关注的地方。当我们使用卷积神经网络去处理的时候，我们会更希望卷积神经网络去注意应该注意的地方，而不是什么都关注，如何让卷积神经网络去自适应的注意重要的物体变得极为重要。 源码地址：https://github.com/bubbliiiing/yolov4-tiny-pytorch 博客地址：https://blog.csdn.net/weixin44791964/article/details/121371986\n\n[在 B 站观看原视频](https://www.bilibili.com/video/BV1rL4y1n7p3)",
+  "sourceUrl": "https://www.bilibili.com/video/BV1rL4y1n7p3"
+}
