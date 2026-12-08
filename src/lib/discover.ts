@@ -30,6 +30,15 @@ function daysSince(date?: string): number {
   return Math.max(0, (Date.now() - t) / 86_400_000);
 }
 
+const zhRatio = (s: string) => {
+  const compact = s.replace(/\s/g, "");
+  if (!compact) return 0;
+  return (compact.match(/[\u4e00-\u9fa5]/g) || []).length / compact.length;
+};
+
+// 以中文学习内容为主：英文占比过高的资源不进入推荐流
+const isMostlyChinese = (i: FeedBase) => i.kind === "lesson" || zhRatio(`${i.title}${i.desc}`) >= 0.2;
+
 const channelKey = (i: FeedBase): string =>
   i.id.startsWith("x-")
     ? "x"
@@ -55,7 +64,7 @@ export function discoverPool(): FeedBase[] {
  * 选排阶段加入「同标签/同来源/同类型」的多样性约束。
  */
 export function discoverFeed(profile: DiscoverProfile, n = 60): DiscoverItem[] {
-  const pool = discoverPool();
+  const pool = discoverPool().filter(isMostlyChinese);
   const byId = new Map(pool.map((i) => [i.id, i]));
   const hidden = new Set(profile.hidden);
   const seen = new Set(profile.seen);

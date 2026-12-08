@@ -7,8 +7,30 @@ import { ArrowLeft, ArrowUpRight, Bookmark, Check, Rss } from "lucide-react";
 import { useApp } from "@/components/Providers";
 import { useFeed } from "@/components/useFeed";
 import { LessonContent } from "@/components/LessonContent";
+import { BackLink } from "@/components/BackLink";
 import { relatedResources } from "@/lib/recommend";
 import { resourceMap } from "@/data/resources";
+
+/** 把无换行的长段落按句子切分，提升长文可读性 */
+function readable(raw: string): string {
+  const cleaned = raw
+    .replace(/^\[(阅读原文|查看原文|在 YouTube 观看|查看原帖|查看原文出处)\][^\n]*$/gm, "")
+    .trim();
+  return cleaned
+    .split(/\n{2,}/)
+    .map((block) => {
+      const t = block.trim();
+      if (t.length <= 260 || /^(#|>|\||-|\*|\d+\.|!\[|```)/.test(t)) return t;
+      const sentences = t.replace(/\s+/g, " ").match(/[^.!?。！？]+[.!?。！？]+/g) || [t];
+      const sep = /[\u4e00-\u9fa5]/.test(t) ? "" : " ";
+      const out: string[] = [];
+      for (let i = 0; i < sentences.length; i += 3) {
+        out.push(sentences.slice(i, i + 3).join(sep).trim());
+      }
+      return out.join("\n\n");
+    })
+    .join("\n\n");
+}
 
 export default function ResourceDetailPage() {
   const params = useParams<{ id: string }>();
@@ -55,10 +77,7 @@ export default function ResourceDetailPage() {
 
   return (
     <div className="container-x py-8 sm:py-12">
-      <Link href="/resources" className="inline-flex items-center gap-1.5 text-[11px] text-muted/55 hover:text-ink">
-        <ArrowLeft size={12} />
-        {pick({ zh: "返回资源流", en: "Back to feed" })}
-      </Link>
+      <BackLink label={pick({ zh: "返回上一级", en: "Back" })} />
 
       <div className="mt-5 flex flex-wrap items-center gap-2 text-[9.5px] uppercase tracking-[0.14em] text-muted/40">
         <Rss size={10} />
@@ -131,7 +150,9 @@ export default function ResourceDetailPage() {
           {error ? (
             <p className="text-sm text-muted">{pick({ zh: "正文加载失败，请查看原文。", en: "Could not load the article. Please open the original." })}</p>
           ) : content ? (
-            <LessonContent content={content} tocLabel={pick({ zh: "本篇目录", en: "In this article" })} />
+            <div className="max-w-[70ch]">
+              <LessonContent content={readable(content)} tocLabel={pick({ zh: "本篇目录", en: "In this article" })} />
+            </div>
           ) : (
             <p className="text-sm text-muted/45">{pick({ zh: "正在加载正文…", en: "Loading..." })}</p>
           )}

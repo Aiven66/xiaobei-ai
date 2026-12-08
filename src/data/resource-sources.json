@@ -20,7 +20,7 @@
     "name": "OpenAI Blog",
     "type": "rss",
     "url": "https://openai.com/blog/rss.xml",
-    "enabled": true,
+    "enabled": false,
     "limit": 6
   },
   {
@@ -36,7 +36,7 @@
     "name": "Hugging Face Blog",
     "type": "rss",
     "url": "https://huggingface.co/blog/feed.xml",
-    "enabled": true,
+    "enabled": false,
     "limit": 8
   },
   {
@@ -44,7 +44,7 @@
     "name": "Google AI Blog",
     "type": "rss",
     "url": "https://blog.google/technology/ai/rss/",
-    "enabled": true,
+    "enabled": false,
     "limit": 6
   },
   {
@@ -52,7 +52,7 @@
     "name": "Simon Willison",
     "type": "rss",
     "url": "https://simonwillison.net/atom/everything/",
-    "enabled": true,
+    "enabled": false,
     "limit": 8
   },
   {
@@ -60,7 +60,7 @@
     "name": "Lilian Weng",
     "type": "rss",
     "url": "https://lilianweng.github.io/index.xml",
-    "enabled": true,
+    "enabled": false,
     "limit": 6
   },
   {
@@ -68,7 +68,7 @@
     "name": "Eugene Yan",
     "type": "rss",
     "url": "https://eugeneyan.com/rss/",
-    "enabled": true,
+    "enabled": false,
     "limit": 6
   },
   {
@@ -76,7 +76,7 @@
     "name": "Sebastian Raschka",
     "type": "rss",
     "url": "https://magazine.sebastianraschka.com/feed",
-    "enabled": true,
+    "enabled": false,
     "limit": 5
   },
   {
@@ -84,7 +84,7 @@
     "name": "The Gradient",
     "type": "rss",
     "url": "https://thegradient.pub/rss/",
-    "enabled": true,
+    "enabled": false,
     "limit": 5
   },
   {
@@ -92,7 +92,7 @@
     "name": "Microsoft Research",
     "type": "rss",
     "url": "https://www.microsoft.com/en-us/research/feed/",
-    "enabled": true,
+    "enabled": false,
     "limit": 5
   },
   {
@@ -116,7 +116,7 @@
     "name": "Google DeepMind",
     "type": "rss",
     "url": "https://deepmind.google/blog/rss.xml",
-    "enabled": true,
+    "enabled": false,
     "limit": 6
   },
   {
@@ -124,7 +124,7 @@
     "name": "歸藏 · X",
     "type": "x",
     "url": "https://x.com/op7418",
-    "enabled": true,
+    "enabled": false,
     "limit": 6
   },
   {
@@ -132,7 +132,7 @@
     "name": "宝玉 · X",
     "type": "x",
     "url": "https://x.com/dotey",
-    "enabled": true,
+    "enabled": false,
     "limit": 6
   },
   {
@@ -140,7 +140,7 @@
     "name": "swyx · X",
     "type": "x",
     "url": "https://x.com/swyx",
-    "enabled": true,
+    "enabled": false,
     "limit": 5
   },
   {
@@ -148,7 +148,7 @@
     "name": "Andrej Karpathy · X",
     "type": "x",
     "url": "https://x.com/karpathy",
-    "enabled": true,
+    "enabled": false,
     "limit": 8
   },
   {
@@ -156,7 +156,7 @@
     "name": "Andrew Ng · X",
     "type": "x",
     "url": "https://x.com/AndrewYNg",
-    "enabled": true,
+    "enabled": false,
     "limit": 6
   },
   {
@@ -164,7 +164,7 @@
     "name": "Akshay Pachaar · X",
     "type": "x",
     "url": "https://x.com/akshay_pachaar",
-    "enabled": true,
+    "enabled": false,
     "limit": 6
   },
   {
@@ -172,7 +172,7 @@
     "name": "Jason Wei · X",
     "type": "x",
     "url": "https://x.com/_jasonwei",
-    "enabled": true,
+    "enabled": false,
     "limit": 5
   },
   {
@@ -180,7 +180,7 @@
     "name": "Harrison Chase · X",
     "type": "x",
     "url": "https://x.com/hwchase17",
-    "enabled": true,
+    "enabled": false,
     "limit": 5
   },
   {
@@ -188,7 +188,7 @@
     "name": "Elvis Saravia · X",
     "type": "x",
     "url": "https://x.com/omarsar0",
-    "enabled": true,
+    "enabled": false,
     "limit": 6
   },
   {
@@ -196,7 +196,7 @@
     "name": "Sebastian Raschka · X",
     "type": "x",
     "url": "https://x.com/rasbt",
-    "enabled": true,
+    "enabled": false,
     "limit": 6
   },
   {
@@ -204,7 +204,7 @@
     "name": "Santiago · X",
     "type": "x",
     "url": "https://x.com/svpino",
-    "enabled": true,
+    "enabled": false,
     "limit": 5
   },
   {
@@ -252,7 +252,7 @@
     "name": "YouTube · AI 课程",
     "type": "youtube",
     "url": "https://www.youtube.com/@HungyiLeeNTU,UCcIXc5mJsHVYTZR1maL5l9w,https://www.youtube.com/@AndrejKarpathy",
-    "enabled": true,
+    "enabled": false,
     "limit": 15
   },
   {
