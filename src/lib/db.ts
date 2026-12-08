@@ -14,4 +14,5 @@ export const TABLES = {
   config: "xb_config",
   news: "xb_news",
   newsMeta: "xb_news_meta",
+  emailCodes: "xb_email_codes",
 } as const;
