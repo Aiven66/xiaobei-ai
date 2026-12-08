@@ -76,6 +76,195 @@
     "publishedAt": null
   },
   {
+    "id": "zh-e7b6794b792c",
+    "title": "张俊林：万字详文解读由ChatGPT反思大语言模型的技术精要",
+    "summary": "博文视点Broadview 领域大咖坐镇，探索科技新知，为你答疑解惑~~ 博文视点（Broadview）是电子工业出版社下属旗舰级子公司。 多年来，博文视点深耕专业出版，以敏锐眼光、独特视角密切关注技术发展趋势及变化，致力于将技术大师之优秀思想、一线专家之一流经验集结成书。 历经近20年不懈努力，汇集了众多优秀专家作者",
+    "source": "知乎 · 精选",
+    "sourceUrl": "https://zhuanlan.zhihu.com/p/606745560",
+    "author": "博文视点Broadview",
+    "tags": [
+      "模型",
+      "图像",
+      "编程"
+    ],
+    "format": "长文",
+    "level": 3,
+    "chars": 25959,
+    "quality": 86,
+    "crawledAt": "2026-12-08",
+    "publishedAt": null
+  },
+  {
+    "id": "zh-95379f2b6f3d",
+    "title": "国内外知名大模型及应用——模型/应用维度（2026/12/04）",
+    "summary": "吕阿华​ 浙江大学 计算机硕士 收录于 · 吕阿华的AIGC学习手册 ​ ----- 国外部分 ----- 闭源组 通用类 图像类 视频类 音乐类 音频类 世界类 推理类（停更中） 开源组 通用类 图像类 推理类（停更中） ----- 国内部分 ----- 开源组 通用类 视频类 图像类 音频类 音乐类 世界类 推理类",
+    "source": "知乎 · 精选",
+    "sourceUrl": "https://zhuanlan.zhihu.com/p/670574382",
+    "author": "吕阿华",
+    "tags": [
+      "Agent",
+      "模型",
+      "图像"
+    ],
+    "format": "长文",
+    "level": 3,
+    "chars": 25948,
+    "quality": 86,
+    "crawledAt": "2026-12-08",
+    "publishedAt": null
+  },
+  {
+    "id": "zh-bea08b2acfb6",
+    "title": "【LLM技术报告】《MiMo-V2.6：通过扩展强化学习实现模型自我提升》——MiMo-V2.6技术报告",
+    "summary": "吕阿华​ 浙江大学 计算机硕士 收录于 · 吕阿华的AIGC学习手册 ​ 引言 架构 整体架构 音频编码器 投机解码器 预训练 预训练设置 中期训练设置 扩展强化学习 扩展 RL 训练计算 扩展强化学习环境与运行框架 分组智能体评判 实验：仅需单次强化学习（You Only RL Once） 训练设置 评估设置 RL ",
+    "source": "知乎 · 精选",
+    "sourceUrl": "https://zhuanlan.zhihu.com/p/2088304600457790806",
+    "author": "吕阿华",
+    "tags": [
+      "Agent",
+      "模型",
+      "图像"
+    ],
+    "format": "长文",
+    "level": 3,
+    "chars": 25921,
+    "quality": 86,
+    "crawledAt": "2026-12-08",
+    "publishedAt": null
+  },
+  {
+    "id": "zh-793df0ca1fff",
+    "title": "2023年大语言模型(LLM)全面调研：原理、进展、领跑者、挑战、趋势",
+    "summary": "旺知识​ ​ 腾讯 应用研究 收录于 · 大模型(LXM)技术洞察 ​ 1 - 什么是大语言模型(LLM)？ 2 - 大型语言模型如何工作？ 2.1 - 编码器-解码器 (Encoder-decoders) 2.2 - 基于RNN的模型 2.3 - Transformer之前的模型 2.4 - Transformer模",
+    "source": "知乎 · 精选",
+    "sourceUrl": "https://zhuanlan.zhihu.com/p/675425369",
+    "author": "旺知识",
+    "tags": [
+      "Agent",
+      "模型",
+      "视频"
+    ],
+    "format": "长文",
+    "level": 3,
+    "chars": 12179,
+    "quality": 83,
+    "crawledAt": "2026-12-08",
+    "publishedAt": null
+  },
+  {
+    "id": "zh-252c7615591a",
+    "title": "五年磨一剑：李飞飞AI100报告第二弹，提出14大AI机遇与挑战",
+    "summary": "忆臻​ 收录于 · 机器学习算法与自然语言处理 作者：好困 David 转载自：新智元 原文链接： 五年磨一剑：李飞飞AI100报告第二弹，提出14大AI机遇与挑战 mp.weixin.qq.com/s/Qr-vKgS83rBHPFsEynKSTA  「AI100」报告第二弹！  本次报告评估了2016年至2021年间",
+    "source": "知乎 · 精选",
+    "sourceUrl": "https://zhuanlan.zhihu.com/p/411853040",
+    "author": "忆臻",
+    "tags": [
+      "Agent",
+      "模型",
+      "图像"
+    ],
+    "format": "长文",
+    "level": 2,
+    "chars": 10593,
+    "quality": 82,
+    "crawledAt": "2026-12-08",
+    "publishedAt": null
+  },
+  {
+    "id": "zh-c6ac4dcc62f0",
+    "title": "李宏毅：从零开始搞懂 AI Agent",
+    "summary": "tomsheep​ 新知答主 收录于 · 硅基进化 ​ 引言：AI Agent 是什么？为什么它突然火了？ 一、AI Agent 的本质——从「听话」到「主动」 1.1 AI Agent 和普通 AI 的区别 1.2 AI Agent 的定义和工作循环 1.3 为啥 AI Agent 跟强化学习（RL）有关？ 二、AI",
+    "source": "知乎 · 精选",
+    "sourceUrl": "https://zhuanlan.zhihu.com/p/29123783155",
+    "author": "tomsheep",
+    "tags": [
+      "Agent",
+      "模型",
+      "视频"
+    ],
+    "format": "文章",
+    "level": 3,
+    "chars": 4913,
+    "quality": 81,
+    "crawledAt": "2026-12-08",
+    "publishedAt": null
+  },
+  {
+    "id": "zh-d2f35efb7727",
+    "title": "【LLM技术报告】《Mixtral of Expert》——Mixtral 8x7B技术报告",
+    "summary": "吕阿华​ 浙江大学 计算机硕士 收录于 · 吕阿华的AIGC学习手册 ​ 模型架构 稀疏混合专家 实验结果 多语言基准测试 处理长范围上下文时的性能 偏见基准测试(Bias Benchmark) 指令微调 路由分析 原文地址  这篇论文介绍了一种名为 Mixtral 8x7B 的稀疏混合专家（Sparse Mixtur",
+    "source": "知乎 · 精选",
+    "sourceUrl": "https://zhuanlan.zhihu.com/p/678442100",
+    "author": "吕阿华",
+    "tags": [
+      "模型",
+      "编程",
+      "学习"
+    ],
+    "format": "报告",
+    "level": 3,
+    "chars": 6890,
+    "quality": 81,
+    "crawledAt": "2026-12-08",
+    "publishedAt": null
+  },
+  {
+    "id": "zh-e4978435fb13",
+    "title": "【LLM】ALCUNA：大型语言模型遇见新知识(ALCUNA: Large Language Models Meet New Knowledge)",
+    "summary": "无影寺​ ​ 互联网行业 从业人员  虽然 RAG 等方法被证明可以有效丰富 LLM 工作流程，但一个常见问题是知识不匹配。 法学LLM通常是静态的（有训练截止时间），因此注入新知识可能会产生效果和事实性问题。  过去几年，大型语言模型（LLM）取得了显著的进步，在各个领域的各种任务中表现出了惊人的表现，以至于许多传统",
+    "source": "知乎 · 精选",
+    "sourceUrl": "https://zhuanlan.zhihu.com/p/663179822",
+    "author": "无影寺",
+    "tags": [
+      "模型",
+      "编程"
+    ],
+    "format": "文章",
+    "level": 3,
+    "chars": 1907,
+    "quality": 80,
+    "crawledAt": "2026-12-08",
+    "publishedAt": null
+  },
+  {
+    "id": "zh-290f1a9e5cc7",
+    "title": "【LLM新品速递】《Large Enough》——Mistral Large 2简介",
+    "summary": "吕阿华​ 浙江大学 计算机硕士 收录于 · 吕阿华的AIGC学习手册 ​ Mistral Large 2 综合性能 代码与推理 指令遵循与对齐 语言多样性 工具使用与函数调用 在 la Plateforme 上试用 Mistral Large 2 通过云服务提供商访问 Mistral 模型 Mistral AI 模型的",
+    "source": "知乎 · 精选",
+    "sourceUrl": "https://zhuanlan.zhihu.com/p/712607460",
+    "author": "吕阿华",
+    "tags": [
+      "模型",
+      "编程",
+      "学习"
+    ],
+    "format": "文章",
+    "level": 3,
+    "chars": 2865,
+    "quality": 80,
+    "crawledAt": "2026-12-08",
+    "publishedAt": null
+  },
+  {
+    "id": "zh-d4490d62c47d",
+    "title": "【MLLM新品速递】Generating audio for video——Google V2A简介",
+    "summary": "吕阿华​ 浙江大学 计算机硕士 收录于 · 吕阿华的AIGC学习手册  本文介绍了Google Deepmind的视频转音频（V2A）技术进展，该技术使同步生成音视频成为可能。V2A结合视频像素和自然语言文本提示词，为屏幕上的动作生成丰富的音景。  V2A技术可以与Veo等视频生成模型配合使用，生成具有戏剧性配乐、逼真",
+    "source": "知乎 · 精选",
+    "sourceUrl": "https://zhuanlan.zhihu.com/p/704353167",
+    "author": "吕阿华",
+    "tags": [
+      "模型",
+      "视频",
+      "提示词"
+    ],
+    "format": "文章",
+    "level": 3,
+    "chars": 1205,
+    "quality": 80,
+    "crawledAt": "2026-12-08",
+    "publishedAt": null
+  },
+  {
     "id": "web-e093bb0035b6",
     "title": "State of Open Source on Hugging Face: Fall 2026",
     "summary": "This post examines the open source AI landscape overall and highlights changes since Summer 2026. Our regular State of Open Source required increased frequency;",
@@ -245,25 +434,6 @@
     "publishedAt": null
   },
   {
-    "id": "web-64c64f6e043c",
-    "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-    "summary": "December 1, 2026 ScienceAnoushka Mazumdar, Lindsay Willmore, Taylan Cemgil, and Johannes WelblTo help researchers spend less time combing through documents and ",
-    "source": "Google DeepMind",
-    "sourceUrl": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-    "author": "Google DeepMind News",
-    "tags": [
-      "模型",
-      "Agent",
-      "提示词"
-    ],
-    "format": "长文",
-    "level": 2,
-    "chars": 14490,
-    "quality": 72,
-    "crawledAt": "2026-12-07",
-    "publishedAt": "2026-12-01"
-  },
-  {
     "id": "way-YTrrwuxYIiet4PkxH8tcc1ZXn9c",
     "title": "人人都用得上的 AI 写作指南：怎么和 AI 做好分工，以及我的 7 步创作全流程（附 20+ 工具推荐）",
     "summary": "🔗 原文链接：[https://x.com/longhaiqwe123/status/21262...](https://x.com/longhaiqwe123/status/2126234083684704454) 龙海 · X · @longhaiqwe123 · 2026-11-27 16:38 📌 本文为转载，版权归原作者所有，全文以原文链接为准 零 ｜ 缘起：我觉得",
@@ -316,6 +486,25 @@
     "quality": 72,
     "crawledAt": "2026-12-05",
     "publishedAt": "2026-06-21"
+  },
+  {
+    "id": "web-64c64f6e043c",
+    "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+    "summary": "December 1, 2026 ScienceAnoushka Mazumdar, Lindsay Willmore, Taylan Cemgil, and Johannes WelblTo help researchers spend less time combing through documents and ",
+    "source": "Google DeepMind",
+    "sourceUrl": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+    "author": "Google DeepMind News",
+    "tags": [
+      "模型",
+      "Agent",
+      "提示词"
+    ],
+    "format": "长文",
+    "level": 2,
+    "chars": 14490,
+    "quality": 72,
+    "crawledAt": "2026-12-07",
+    "publishedAt": "2026-12-01"
   },
   {
     "id": "way-MLQDwCfHRiYfLck9QpBcPn0anPg",
@@ -430,25 +619,6 @@
     "publishedAt": "2026-09-09"
   },
   {
-    "id": "bili-BV1eNGR6rETx",
-    "title": "Codex 零基础实战教程，夯爆了！15 种玩法带你速通",
-    "summary": "Codex 零基础实战教程，夯爆了！15 种玩法带你速通 程序员鱼皮 · 2026-05-25 · 47 万 次播放 · 31:53 带你从安装到进阶玩转 Codex 桌面 APP，零基础也能学会的 AI 编程保姆级教程！包含 10 多个实战案例，看完就能直接上手用 AI 帮你编程开发、办公提效。 编程学习教程+实战项",
-    "source": "B 站 · AI 学习",
-    "sourceUrl": "https://www.bilibili.com/video/BV1eNGR6rETx",
-    "author": "程序员鱼皮",
-    "tags": [
-      "学习",
-      "AI 编程",
-      "Agent"
-    ],
-    "format": "视频",
-    "level": 2,
-    "chars": 387,
-    "quality": 69,
-    "crawledAt": "2026-12-07",
-    "publishedAt": "2026-05-25"
-  },
-  {
     "id": "way-PrzJwGk0DifDIjk7TCocmyvsnsg",
     "title": "常驻 Agent 系统架构分析：深度解读 Anthropic《Building always-on agents》",
     "summary": "🔗 原文链接：[https://x.com/riba2534/status/2128267712...](https://x.com/riba2534/status/2128267712434765973) riba2534 · X · @riba2534 · 2026-12-03 07:18 📌 本文为转载，版权归原作者所有，全文以原文链接为准 1 文章与架构全览 这篇文章",
@@ -522,23 +692,23 @@
     "publishedAt": "2026-08-22"
   },
   {
-    "id": "bili-BV1TTR8BaEnL",
-    "title": "Claude Code 零基础终极教程：安装、换模型、插件、Hooks、Skills、Subagents、实战项目一次讲透！",
-    "summary": "Claude Code 零基础终极教程：安装、换模型、插件、Hooks、Skills、Subagents、实战项目一次讲透！ 木子不写代码 · 2026-05-07 · 22 万 次播放 · 53:0 这是你能看到的最完整的 Claude Code 零基础系统教程。 我们将深度拆解： 1️⃣ 基础入门：安装、第三方模型",
+    "id": "bili-BV1eNGR6rETx",
+    "title": "Codex 零基础实战教程，夯爆了！15 种玩法带你速通",
+    "summary": "Codex 零基础实战教程，夯爆了！15 种玩法带你速通 程序员鱼皮 · 2026-05-25 · 47 万 次播放 · 31:53 带你从安装到进阶玩转 Codex 桌面 APP，零基础也能学会的 AI 编程保姆级教程！包含 10 多个实战案例，看完就能直接上手用 AI 帮你编程开发、办公提效。 编程学习教程+实战项",
     "source": "B 站 · AI 学习",
-    "sourceUrl": "https://www.bilibili.com/video/BV1TTR8BaEnL",
-    "author": "木子不写代码",
+    "sourceUrl": "https://www.bilibili.com/video/BV1eNGR6rETx",
+    "author": "程序员鱼皮",
     "tags": [
-      "模型",
       "学习",
+      "AI 编程",
       "Agent"
     ],
     "format": "视频",
     "level": 2,
-    "chars": 373,
-    "quality": 68,
+    "chars": 387,
+    "quality": 69,
     "crawledAt": "2026-12-07",
-    "publishedAt": "2026-05-07"
+    "publishedAt": "2026-05-25"
   },
   {
     "id": "way-I2N7wnS2fipGttkqr5TcllplnTe",
@@ -576,59 +746,23 @@
     "publishedAt": "2024-08-03"
   },
   {
-    "id": "web-0c3c8b23c6ca",
-    "title": "Introducing Gemini 4 Neon",
-    "summary": "Nov 18, 2026 | Bringing frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workfl",
-    "source": "Google DeepMind",
-    "sourceUrl": "https://deepmind.google/blog/introducing-gemini-4-neon/",
-    "author": "Google DeepMind News",
+    "id": "bili-BV1TTR8BaEnL",
+    "title": "Claude Code 零基础终极教程：安装、换模型、插件、Hooks、Skills、Subagents、实战项目一次讲透！",
+    "summary": "Claude Code 零基础终极教程：安装、换模型、插件、Hooks、Skills、Subagents、实战项目一次讲透！ 木子不写代码 · 2026-05-07 · 22 万 次播放 · 53:0 这是你能看到的最完整的 Claude Code 零基础系统教程。 我们将深度拆解： 1️⃣ 基础入门：安装、第三方模型",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1TTR8BaEnL",
+    "author": "木子不写代码",
     "tags": [
       "模型",
-      "Agent",
-      "AI 编程"
-    ],
-    "format": "长文",
-    "level": 1,
-    "chars": 11794,
-    "quality": 67,
-    "crawledAt": "2026-12-07",
-    "publishedAt": "2026-11-18"
-  },
-  {
-    "id": "bili-BV1Kk9kBAEJv",
-    "title": "Codex (APP) 保姆级全攻略，海量实战教程， 一期精通Codex",
-    "summary": "Codex (APP) 保姆级全攻略，海量实战教程， 一期精通Codex 技术爬爬虾 · 2026-04-28 · 147 万 次播放 · 38:13 最近Codex APP的能力越来越全面，变成了Codex四大形态里最强一个。 Codex APP 比起 Claude Code，额度更高，功能更全，免费账户也能用。而且",
-    "source": "B 站 · AI 学习",
-    "sourceUrl": "https://www.bilibili.com/video/BV1Kk9kBAEJv",
-    "author": "技术爬爬虾",
-    "tags": [
       "学习",
-      "Agent",
-      "AI 编程"
+      "Agent"
     ],
     "format": "视频",
     "level": 2,
-    "chars": 365,
-    "quality": 67,
+    "chars": 373,
+    "quality": 68,
     "crawledAt": "2026-12-07",
-    "publishedAt": "2026-04-28"
-  },
-  {
-    "id": "web-23b0b78bf306",
-    "title": "Can AI help build a healthier future?",
-    "summary": "Technical advancement is moving at such a rapid pace that it can be challenging to define the tomorrow we’re working toward. In The Shape of Things to Come, Mic",
-    "source": "Microsoft Research",
-    "sourceUrl": "https://www.microsoft.com/en-us/research/podcast/can-ai-help-build-a-healthier-future/",
-    "author": "Microsoft Research",
-    "tags": [
-      "Agent"
-    ],
-    "format": "长文",
-    "level": 1,
-    "chars": 30000,
-    "quality": 67,
-    "crawledAt": "2026-12-06",
-    "publishedAt": "2026-11-17"
+    "publishedAt": "2026-05-07"
   },
   {
     "id": "way-OKphwmVpBiA4nokRmO5cmvO4nfc",
@@ -702,23 +836,59 @@
     "publishedAt": "2024-11-16"
   },
   {
-    "id": "x-2129777851583070332",
-    "title": "提示词：",
-    "summary": "歸藏 · X 歸藏(guizang.ai) (@op7418) · 2026-12-07 提示词： 任务：为 [产品名] 做一段产品界面特写的循环短片 目标画面：暗色界面的斜拍特写，镜头贴得很近；只有一条清楚的对焦带，前后都虚； 字发亮，黑色很深；带细颗粒和一圈暖光；画面里只有一个强调色。 参考帧：[附一张目标质感的成",
-    "source": "歸藏 · X",
-    "sourceUrl": "https://x.com/op7418/status/2129777851583070332",
-    "author": "歸藏(guizang.ai) (@op7418)",
+    "id": "web-23b0b78bf306",
+    "title": "Can AI help build a healthier future?",
+    "summary": "Technical advancement is moving at such a rapid pace that it can be challenging to define the tomorrow we’re working toward. In The Shape of Things to Come, Mic",
+    "source": "Microsoft Research",
+    "sourceUrl": "https://www.microsoft.com/en-us/research/podcast/can-ai-help-build-a-healthier-future/",
+    "author": "Microsoft Research",
     "tags": [
-      "提示词",
-      "视频",
       "Agent"
     ],
-    "format": "文章",
-    "level": 2,
-    "chars": 2422,
-    "quality": 66,
+    "format": "长文",
+    "level": 1,
+    "chars": 30000,
+    "quality": 67,
+    "crawledAt": "2026-12-06",
+    "publishedAt": "2026-11-17"
+  },
+  {
+    "id": "web-0c3c8b23c6ca",
+    "title": "Introducing Gemini 4 Neon",
+    "summary": "Nov 18, 2026 | Bringing frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workfl",
+    "source": "Google DeepMind",
+    "sourceUrl": "https://deepmind.google/blog/introducing-gemini-4-neon/",
+    "author": "Google DeepMind News",
+    "tags": [
+      "模型",
+      "Agent",
+      "AI 编程"
+    ],
+    "format": "长文",
+    "level": 1,
+    "chars": 11794,
+    "quality": 67,
     "crawledAt": "2026-12-07",
-    "publishedAt": "2026-12-07"
+    "publishedAt": "2026-11-18"
+  },
+  {
+    "id": "bili-BV1Kk9kBAEJv",
+    "title": "Codex (APP) 保姆级全攻略，海量实战教程， 一期精通Codex",
+    "summary": "Codex (APP) 保姆级全攻略，海量实战教程， 一期精通Codex 技术爬爬虾 · 2026-04-28 · 147 万 次播放 · 38:13 最近Codex APP的能力越来越全面，变成了Codex四大形态里最强一个。 Codex APP 比起 Claude Code，额度更高，功能更全，免费账户也能用。而且",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1Kk9kBAEJv",
+    "author": "技术爬爬虾",
+    "tags": [
+      "学习",
+      "Agent",
+      "AI 编程"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 365,
+    "quality": 67,
+    "crawledAt": "2026-12-07",
+    "publishedAt": "2026-04-28"
   },
   {
     "id": "way-OWqrwuugRiUAPOknQm2cmYrxnYc",
@@ -846,23 +1016,23 @@
     "publishedAt": null
   },
   {
-    "id": "bili-BV1pYNm69EPm",
-    "title": "Windows跑AI Agent，WSL才是终极答案，别羡慕Mac了， WSL保姆级全攻略，海量实战教程，一期视频精通",
-    "summary": "Windows跑AI Agent，WSL才是终极答案，别羡慕Mac了， WSL保姆级全攻略，海量实战教程，一期视频精通 技术爬爬虾 · 2026-07-13 · 27 万 次播放 · 31:32 AI Agent 在Windows上表现不如MacOS，主要原因就是Windows的命令行工具PowerShell对AI不够",
-    "source": "B 站 · AI 学习",
-    "sourceUrl": "https://www.bilibili.com/video/BV1pYNm69EPm",
-    "author": "技术爬爬虾",
+    "id": "x-2129777851583070332",
+    "title": "提示词：",
+    "summary": "歸藏 · X 歸藏(guizang.ai) (@op7418) · 2026-12-07 提示词： 任务：为 [产品名] 做一段产品界面特写的循环短片 目标画面：暗色界面的斜拍特写，镜头贴得很近；只有一条清楚的对焦带，前后都虚； 字发亮，黑色很深；带细颗粒和一圈暖光；画面里只有一个强调色。 参考帧：[附一张目标质感的成",
+    "source": "歸藏 · X",
+    "sourceUrl": "https://x.com/op7418/status/2129777851583070332",
+    "author": "歸藏(guizang.ai) (@op7418)",
     "tags": [
-      "学习",
-      "Agent",
-      "视频"
+      "提示词",
+      "视频",
+      "Agent"
     ],
-    "format": "视频",
+    "format": "文章",
     "level": 2,
-    "chars": 342,
-    "quality": 65,
+    "chars": 2422,
+    "quality": 66,
     "crawledAt": "2026-12-07",
-    "publishedAt": "2026-07-13"
+    "publishedAt": "2026-12-07"
   },
   {
     "id": "way-Xp84wFOV2iYoO6kkK6tcsBYdnef",
@@ -953,61 +1123,23 @@
     "publishedAt": null
   },
   {
-    "id": "web-a5f5c3f4a122",
-    "title": "中国电信的285B大模型正式发布！我们一口气测了7个场景",
-    "summary": "< img id=\"wximg\" src=\"https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png\" width=\"400\" height=\"400\" 2026-12-07 15:21:56 来源：量子位 还有福利可以领取 金磊 发自 凹非寺 量",
-    "source": "量子位",
-    "sourceUrl": "https://www.qbitai.com/2026/12/515753.html",
-    "author": "量子位",
-    "tags": [
-      "模型",
-      "AI 编程",
-      "产品"
-    ],
-    "format": "长文",
-    "level": 2,
-    "chars": 8245,
-    "quality": 64,
-    "crawledAt": "2026-12-07",
-    "publishedAt": "2026-12-07"
-  },
-  {
-    "id": "bili-BV1bMq3BTEhX",
-    "title": "麦肯锡：AI 时代，旧的敏捷开发方式正在拖累个人效率",
-    "summary": "麦肯锡：AI 时代，旧的敏捷开发方式正在拖累个人效率 碳硅同传 · 2025-12-17 · 5.1 万 次播放 · 37:45 AI 写代码越来越快，为什么你反而更累了？ 这期视频，我想聊一个很多工程师、产品经理、AI 从业者都在隐约感觉到、但很少被说清楚的问题： 👉 也许问题不在你不够努力，而在于你正在用一套已经",
+    "id": "bili-BV1pYNm69EPm",
+    "title": "Windows跑AI Agent，WSL才是终极答案，别羡慕Mac了， WSL保姆级全攻略，海量实战教程，一期视频精通",
+    "summary": "Windows跑AI Agent，WSL才是终极答案，别羡慕Mac了， WSL保姆级全攻略，海量实战教程，一期视频精通 技术爬爬虾 · 2026-07-13 · 27 万 次播放 · 31:32 AI Agent 在Windows上表现不如MacOS，主要原因就是Windows的命令行工具PowerShell对AI不够",
     "source": "B 站 · AI 学习",
-    "sourceUrl": "https://www.bilibili.com/video/BV1bMq3BTEhX",
-    "author": "碳硅同传",
+    "sourceUrl": "https://www.bilibili.com/video/BV1pYNm69EPm",
+    "author": "技术爬爬虾",
     "tags": [
-      "AI 编程",
+      "学习",
       "Agent",
       "视频"
     ],
     "format": "视频",
     "level": 2,
-    "chars": 384,
-    "quality": 64,
+    "chars": 342,
+    "quality": 65,
     "crawledAt": "2026-12-07",
-    "publishedAt": "2025-12-17"
-  },
-  {
-    "id": "bili-BV1Bijf66Efs",
-    "title": "推荐一个比Claudecode更适合学习的Agent项目",
-    "summary": "推荐一个比Claudecode更适合学习的Agent项目 不转到大模型不改名 · 2026-06-22 · 3.8 万 次播放 · 47:31 推荐一个比ClaudeCode更适合学习的开源Agent项目。 他足够简单，只实现了Agent的核心模块，学习起来上手非常容易。 但是它又涉及了Agent最核心的模块，面试常问",
-    "source": "B 站 · AI 学习",
-    "sourceUrl": "https://www.bilibili.com/video/BV1Bijf66Efs",
-    "author": "不转到大模型不改名",
-    "tags": [
-      "模型",
-      "Agent",
-      "学习"
-    ],
-    "format": "视频",
-    "level": 3,
-    "chars": 391,
-    "quality": 64,
-    "crawledAt": "2026-12-07",
-    "publishedAt": "2026-06-22"
+    "publishedAt": "2026-07-13"
   },
   {
     "id": "way-UFVAwnsyBiNA8jkaTlzcOduEntb",
@@ -1116,41 +1248,61 @@
     "publishedAt": "2026-10-11"
   },
   {
-    "id": "bili-BV12LR1B3EUt",
-    "title": "Harness Engineering 到底是什么？概念、实战与争议，一次全部讲清楚",
-    "summary": "Harness Engineering 到底是什么？概念、实战与争议，一次全部讲清楚 马克的技术工作坊 · 2026-05-05 · 25 万 次播放 · 37:24 继 Prompt Engineering、Context Engineering 之后，AI 圈最近又冒出了一个新名词，叫做 Harness Engin",
-    "source": "B 站 · AI 学习",
-    "sourceUrl": "https://www.bilibili.com/video/BV12LR1B3EUt",
-    "author": "马克的技术工作坊",
+    "id": "web-a5f5c3f4a122",
+    "title": "中国电信的285B大模型正式发布！我们一口气测了7个场景",
+    "summary": "< img id=\"wximg\" src=\"https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png\" width=\"400\" height=\"400\" 2026-12-07 15:21:56 来源：量子位 还有福利可以领取 金磊 发自 凹非寺 量",
+    "source": "量子位",
+    "sourceUrl": "https://www.qbitai.com/2026/12/515753.html",
+    "author": "量子位",
     "tags": [
-      "提示词",
+      "模型",
+      "AI 编程",
+      "产品"
+    ],
+    "format": "长文",
+    "level": 2,
+    "chars": 8245,
+    "quality": 64,
+    "crawledAt": "2026-12-07",
+    "publishedAt": "2026-12-07"
+  },
+  {
+    "id": "bili-BV1bMq3BTEhX",
+    "title": "麦肯锡：AI 时代，旧的敏捷开发方式正在拖累个人效率",
+    "summary": "麦肯锡：AI 时代，旧的敏捷开发方式正在拖累个人效率 碳硅同传 · 2025-12-17 · 5.1 万 次播放 · 37:45 AI 写代码越来越快，为什么你反而更累了？ 这期视频，我想聊一个很多工程师、产品经理、AI 从业者都在隐约感觉到、但很少被说清楚的问题： 👉 也许问题不在你不够努力，而在于你正在用一套已经",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1bMq3BTEhX",
+    "author": "碳硅同传",
+    "tags": [
+      "AI 编程",
+      "Agent",
       "视频"
     ],
     "format": "视频",
     "level": 2,
-    "chars": 403,
-    "quality": 63,
+    "chars": 384,
+    "quality": 64,
     "crawledAt": "2026-12-07",
-    "publishedAt": "2026-05-05"
+    "publishedAt": "2025-12-17"
   },
   {
-    "id": "bili-BV1mYZgBXE9e",
-    "title": "如何指挥AI团队，做出一个完整跑腿平台？多端联动开发教学",
-    "summary": "如何指挥AI团队，做出一个完整跑腿平台？多端联动开发教学 智码侃侃Tom · 2026-02-17 · 6.6 万 次播放 · 38:20 本期用AI带你从0开发同城跑腿平台，深入理解多端应用协同设计思路，掌握当前主流的AI编程模式与项目落地方法，零基础也能快速上手 在 B 站观看原视频",
+    "id": "bili-BV1Bijf66Efs",
+    "title": "推荐一个比Claudecode更适合学习的Agent项目",
+    "summary": "推荐一个比Claudecode更适合学习的Agent项目 不转到大模型不改名 · 2026-06-22 · 3.8 万 次播放 · 47:31 推荐一个比ClaudeCode更适合学习的开源Agent项目。 他足够简单，只实现了Agent的核心模块，学习起来上手非常容易。 但是它又涉及了Agent最核心的模块，面试常问",
     "source": "B 站 · AI 学习",
-    "sourceUrl": "https://www.bilibili.com/video/BV1mYZgBXE9e",
-    "author": "智码侃侃Tom",
+    "sourceUrl": "https://www.bilibili.com/video/BV1Bijf66Efs",
+    "author": "不转到大模型不改名",
     "tags": [
-      "AI 编程",
-      "企业",
-      "图像"
+      "模型",
+      "Agent",
+      "学习"
     ],
     "format": "视频",
-    "level": 2,
-    "chars": 198,
-    "quality": 63,
+    "level": 3,
+    "chars": 391,
+    "quality": 64,
     "crawledAt": "2026-12-07",
-    "publishedAt": "2026-02-17"
+    "publishedAt": "2026-06-22"
   },
   {
     "id": "way-LeyuwJwz4iW0VrkX4KQciZpfncb",
@@ -1366,6 +1518,98 @@
     "publishedAt": "2026-12-03"
   },
   {
+    "id": "bili-BV12LR1B3EUt",
+    "title": "Harness Engineering 到底是什么？概念、实战与争议，一次全部讲清楚",
+    "summary": "Harness Engineering 到底是什么？概念、实战与争议，一次全部讲清楚 马克的技术工作坊 · 2026-05-05 · 25 万 次播放 · 37:24 继 Prompt Engineering、Context Engineering 之后，AI 圈最近又冒出了一个新名词，叫做 Harness Engin",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV12LR1B3EUt",
+    "author": "马克的技术工作坊",
+    "tags": [
+      "提示词",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 403,
+    "quality": 63,
+    "crawledAt": "2026-12-07",
+    "publishedAt": "2026-05-05"
+  },
+  {
+    "id": "bili-BV1mYZgBXE9e",
+    "title": "如何指挥AI团队，做出一个完整跑腿平台？多端联动开发教学",
+    "summary": "如何指挥AI团队，做出一个完整跑腿平台？多端联动开发教学 智码侃侃Tom · 2026-02-17 · 6.6 万 次播放 · 38:20 本期用AI带你从0开发同城跑腿平台，深入理解多端应用协同设计思路，掌握当前主流的AI编程模式与项目落地方法，零基础也能快速上手 在 B 站观看原视频",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1mYZgBXE9e",
+    "author": "智码侃侃Tom",
+    "tags": [
+      "AI 编程",
+      "企业",
+      "图像"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 198,
+    "quality": 63,
+    "crawledAt": "2026-12-07",
+    "publishedAt": "2026-02-17"
+  },
+  {
+    "id": "way-HpqiwrAKRinjlQkkJajcDwaPnHd",
+    "title": "AI 时代，能力好像成为了一种租赁品",
+    "summary": "AI 时代，能力好像成为了一种租赁品 🔗 原文链接：[https://mp.weixin.qq.com/s/ef0SIo30vdauZ...](https://mp.weixin.qq.com/s/ef0SIo30vdauZoNBR_w02Q) 一文 · 公众号 · 持续微调 · 2026-11-26 11:52 📌 本文为转载，版权归原作者所有，全文以原文链接为准 01 我",
+    "source": "通往 AGI 之路",
+    "sourceUrl": "https://waytoagi.feishu.cn/wiki/HpqiwrAKRinjlQkkJajcDwaPnHd",
+    "author": "WaytoAGI",
+    "tags": [
+      "AI 学习"
+    ],
+    "format": "长文",
+    "level": 2,
+    "chars": 2243,
+    "quality": 62,
+    "crawledAt": "2026-12-05",
+    "publishedAt": null
+  },
+  {
+    "id": "fs-NCxYwnCYhiM4WHkbol2c9xfznHg",
+    "title": "VibeKaggle：用AI Agent协作打 Kaggle赛的实战手册",
+    "summary": "VibeKaggle：用AI Agent协作打 Kaggle赛的实战手册 <sub-page-list space-id=\"7226178700923011075\" wiki-token=\"NCxYwnCYhiM4WHkbol2c9xfznHg\"<sub-page doc-id=\"SnewdQnXio6SzLxCuC0",
+    "source": "通往 AGI 之路",
+    "sourceUrl": "https://waytoagi.feishu.cn/wiki/NCxYwnCYhiM4WHkbol2c9xfznHg",
+    "author": "通往 AGI 之路",
+    "tags": [
+      "Agent",
+      "模型",
+      "提示词"
+    ],
+    "format": "文章",
+    "level": 2,
+    "chars": 3794,
+    "quality": 62,
+    "crawledAt": "2026-12-05",
+    "publishedAt": null
+  },
+  {
+    "id": "web-8aca65860ea3",
+    "title": "How agents are reshaping software engineering",
+    "summary": "Nov 30, 2026 | Google Antigravity lead Varun Mohan shares how he uses Antigravity, how his team coordinates multiple frontier models inside a single task, where",
+    "source": "Google AI Blog",
+    "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+    "author": "AI",
+    "tags": [
+      "Agent",
+      "AI 编程",
+      "提示词"
+    ],
+    "format": "文章",
+    "level": 2,
+    "chars": 7949,
+    "quality": 62,
+    "crawledAt": "2026-12-05",
+    "publishedAt": "2026-11-30"
+  },
+  {
     "id": "web-f3e30d8cdb28",
     "title": "百万美金“掀翻”大模型牌桌！这家AI初创让搞模型不再是大厂专利",
     "summary": "< img id=\"wximg\" src=\"https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png\" width=\"400\" height=\"400\" 2026-12-07 12:55:49 来源：量子位 模型、数据、训练框架都开源了 一水 发自",
@@ -1423,59 +1667,40 @@
     "publishedAt": "2026-02-11"
   },
   {
-    "id": "way-HpqiwrAKRinjlQkkJajcDwaPnHd",
-    "title": "AI 时代，能力好像成为了一种租赁品",
-    "summary": "AI 时代，能力好像成为了一种租赁品 🔗 原文链接：[https://mp.weixin.qq.com/s/ef0SIo30vdauZ...](https://mp.weixin.qq.com/s/ef0SIo30vdauZoNBR_w02Q) 一文 · 公众号 · 持续微调 · 2026-11-26 11:52 📌 本文为转载，版权归原作者所有，全文以原文链接为准 01 我",
-    "source": "通往 AGI 之路",
-    "sourceUrl": "https://waytoagi.feishu.cn/wiki/HpqiwrAKRinjlQkkJajcDwaPnHd",
-    "author": "WaytoAGI",
+    "id": "x-2105819303471976479",
+    "title": "We'll be spending a lot more time trying to understand the outputs of language m",
+    "summary": "Andrej Karpathy · X Andrej Karpathy (@karpathy) · 2026-10-02 We'll be spending a lot more time trying to understand the outputs of language models. A few though",
+    "source": "Andrej Karpathy · X",
+    "sourceUrl": "https://x.com/karpathy/status/2105819303471976479",
+    "author": "Andrej Karpathy (@karpathy)",
     "tags": [
-      "AI 学习"
-    ],
-    "format": "长文",
-    "level": 2,
-    "chars": 2243,
-    "quality": 62,
-    "crawledAt": "2026-12-05",
-    "publishedAt": null
-  },
-  {
-    "id": "fs-NCxYwnCYhiM4WHkbol2c9xfznHg",
-    "title": "VibeKaggle：用AI Agent协作打 Kaggle赛的实战手册",
-    "summary": "VibeKaggle：用AI Agent协作打 Kaggle赛的实战手册 <sub-page-list space-id=\"7226178700923011075\" wiki-token=\"NCxYwnCYhiM4WHkbol2c9xfznHg\"<sub-page doc-id=\"SnewdQnXio6SzLxCuC0",
-    "source": "通往 AGI 之路",
-    "sourceUrl": "https://waytoagi.feishu.cn/wiki/NCxYwnCYhiM4WHkbol2c9xfznHg",
-    "author": "通往 AGI 之路",
-    "tags": [
-      "Agent",
-      "模型",
-      "提示词"
+      "模型"
     ],
     "format": "文章",
-    "level": 2,
-    "chars": 3794,
-    "quality": 62,
+    "level": 1,
+    "chars": 1942,
+    "quality": 61,
     "crawledAt": "2026-12-05",
-    "publishedAt": null
+    "publishedAt": "2026-10-02"
   },
   {
-    "id": "web-8aca65860ea3",
-    "title": "How agents are reshaping software engineering",
-    "summary": "Nov 30, 2026 | Google Antigravity lead Varun Mohan shares how he uses Antigravity, how his team coordinates multiple frontier models inside a single task, where",
-    "source": "Google AI Blog",
-    "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-    "author": "AI",
+    "id": "x-2102140576498065758",
+    "title": "The loudest voices stoking fears about AI dangers have made tremendous headway i",
+    "summary": "Andrew Ng · X Andrew Ng (@AndrewYNg) · 2026-09-21 The loudest voices stoking fears about AI dangers have made tremendous headway in the past two weeks. AI techn",
+    "source": "Andrew Ng · X",
+    "sourceUrl": "https://x.com/AndrewYNg/status/2102140576498065758",
+    "author": "Andrew Ng (@AndrewYNg)",
     "tags": [
       "Agent",
-      "AI 编程",
-      "提示词"
+      "提示词",
+      "模型"
     ],
     "format": "文章",
-    "level": 2,
-    "chars": 7949,
-    "quality": 62,
+    "level": 1,
+    "chars": 5369,
+    "quality": 61,
     "crawledAt": "2026-12-05",
-    "publishedAt": "2026-11-30"
+    "publishedAt": "2026-09-21"
   },
   {
     "id": "x-2129365734069329958",
@@ -1534,59 +1759,38 @@
     "publishedAt": "2025-04-01"
   },
   {
-    "id": "x-2105819303471976479",
-    "title": "We'll be spending a lot more time trying to understand the outputs of language m",
-    "summary": "Andrej Karpathy · X Andrej Karpathy (@karpathy) · 2026-10-02 We'll be spending a lot more time trying to understand the outputs of language models. A few though",
+    "id": "x-2125779541952246039",
+    "title": "I asked Claude to populate a Civilization-style game map with real data from the",
+    "summary": "Andrej Karpathy · X Andrej Karpathy (@karpathy) · 2026-11-26 I asked Claude to populate a Civilization-style game map with real data from the US. Opus 5.5 downl",
     "source": "Andrej Karpathy · X",
-    "sourceUrl": "https://x.com/karpathy/status/2105819303471976479",
+    "sourceUrl": "https://x.com/karpathy/status/2125779541952246039",
     "author": "Andrej Karpathy (@karpathy)",
     "tags": [
       "模型"
     ],
     "format": "文章",
     "level": 1,
-    "chars": 1942,
-    "quality": 61,
+    "chars": 1738,
+    "quality": 60,
     "crawledAt": "2026-12-05",
-    "publishedAt": "2026-10-02"
+    "publishedAt": "2026-11-26"
   },
   {
-    "id": "x-2102140576498065758",
-    "title": "The loudest voices stoking fears about AI dangers have made tremendous headway i",
-    "summary": "Andrew Ng · X Andrew Ng (@AndrewYNg) · 2026-09-21 The loudest voices stoking fears about AI dangers have made tremendous headway in the past two weeks. AI techn",
-    "source": "Andrew Ng · X",
-    "sourceUrl": "https://x.com/AndrewYNg/status/2102140576498065758",
-    "author": "Andrew Ng (@AndrewYNg)",
+    "id": "x-2116957135661945283",
+    "title": "Weekend hack: HackerTube.",
+    "summary": "Andrej Karpathy · X Andrej Karpathy (@karpathy) · 2026-11-01 Weekend hack: HackerTube. I was annoyed with YouTube's recommendations so I had Claude filter down ",
+    "source": "Andrej Karpathy · X",
+    "sourceUrl": "https://x.com/karpathy/status/2116957135661945283",
+    "author": "Andrej Karpathy (@karpathy)",
     "tags": [
-      "Agent",
-      "提示词",
       "模型"
     ],
     "format": "文章",
     "level": 1,
-    "chars": 5369,
-    "quality": 61,
-    "crawledAt": "2026-12-05",
-    "publishedAt": "2026-09-21"
-  },
-  {
-    "id": "x-2129962742786277793",
-    "title": "MCP 解决了工具调用的统一标准",
-    "summary": "宝玉 · X 宝玉 (@dotey) · 2026-12-07 MCP 解决了工具调用的统一标准 Skill 解决了 LLM 专业领域技能不足的问题 Artifacts 要解决的是所见即所得编辑以及 Agent 和人一起协作的问题。 1. 所见即所得 Skill 很好，但是它的结果除非你起个浏览器页面，否则看不到。 比",
-    "source": "宝玉 · X",
-    "sourceUrl": "https://x.com/dotey/status/2129962742786277793",
-    "author": "宝玉 (@dotey)",
-    "tags": [
-      "Agent",
-      "产品",
-      "模型"
-    ],
-    "format": "文章",
-    "level": 3,
-    "chars": 1038,
+    "chars": 1432,
     "quality": 60,
-    "crawledAt": "2026-12-07",
-    "publishedAt": "2026-12-07"
+    "crawledAt": "2026-12-05",
+    "publishedAt": "2026-11-01"
   },
   {
     "id": "x-2083749667410727319",
@@ -1623,57 +1827,40 @@
     "publishedAt": "2026-06-23"
   },
   {
-    "id": "x-2125779541952246039",
-    "title": "I asked Claude to populate a Civilization-style game map with real data from the",
-    "summary": "Andrej Karpathy · X Andrej Karpathy (@karpathy) · 2026-11-26 I asked Claude to populate a Civilization-style game map with real data from the US. Opus 5.5 downl",
-    "source": "Andrej Karpathy · X",
-    "sourceUrl": "https://x.com/karpathy/status/2125779541952246039",
-    "author": "Andrej Karpathy (@karpathy)",
+    "id": "x-2129962742786277793",
+    "title": "MCP 解决了工具调用的统一标准",
+    "summary": "宝玉 · X 宝玉 (@dotey) · 2026-12-07 MCP 解决了工具调用的统一标准 Skill 解决了 LLM 专业领域技能不足的问题 Artifacts 要解决的是所见即所得编辑以及 Agent 和人一起协作的问题。 1. 所见即所得 Skill 很好，但是它的结果除非你起个浏览器页面，否则看不到。 比",
+    "source": "宝玉 · X",
+    "sourceUrl": "https://x.com/dotey/status/2129962742786277793",
+    "author": "宝玉 (@dotey)",
     "tags": [
-      "模型"
-    ],
-    "format": "文章",
-    "level": 1,
-    "chars": 1738,
-    "quality": 60,
-    "crawledAt": "2026-12-05",
-    "publishedAt": "2026-11-26"
-  },
-  {
-    "id": "x-2116957135661945283",
-    "title": "Weekend hack: HackerTube.",
-    "summary": "Andrej Karpathy · X Andrej Karpathy (@karpathy) · 2026-11-01 Weekend hack: HackerTube. I was annoyed with YouTube's recommendations so I had Claude filter down ",
-    "source": "Andrej Karpathy · X",
-    "sourceUrl": "https://x.com/karpathy/status/2116957135661945283",
-    "author": "Andrej Karpathy (@karpathy)",
-    "tags": [
-      "模型"
-    ],
-    "format": "文章",
-    "level": 1,
-    "chars": 1432,
-    "quality": 60,
-    "crawledAt": "2026-12-05",
-    "publishedAt": "2026-11-01"
-  },
-  {
-    "id": "web-18cd3fb0e4dd",
-    "title": "高考志愿填报进入AI助理时代：一个AI如何串起升学规划全流程？",
-    "summary": "< img id=\"wximg\" src=\"https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png\" width=\"400\" height=\"400\" 2026-12-07 18:21:18 来源：量子位 20万用户验证、覆盖29省招录库 允中 ",
-    "source": "量子位",
-    "sourceUrl": "https://www.qbitai.com/2026/12/515849.html",
-    "author": "量子位",
-    "tags": [
-      "企业",
+      "Agent",
       "产品",
-      "Agent"
+      "模型"
     ],
     "format": "文章",
-    "level": 2,
-    "chars": 6211,
-    "quality": 59,
+    "level": 3,
+    "chars": 1038,
+    "quality": 60,
     "crawledAt": "2026-12-07",
     "publishedAt": "2026-12-07"
+  },
+  {
+    "id": "x-2098097512544444447",
+    "title": "We're publishing our most detailed threat intelligence report to date.",
+    "summary": "Andrej Karpathy · X Anthropic (@AnthropicAI) · 2026-09-10 We're publishing our most detailed threat intelligence report to date. It covers how people tried to m",
+    "source": "Andrej Karpathy · X",
+    "sourceUrl": "https://x.com/AnthropicAI/status/2098097512544444447",
+    "author": "Anthropic (@AnthropicAI)",
+    "tags": [
+      "模型"
+    ],
+    "format": "文章",
+    "level": 1,
+    "chars": 1061,
+    "quality": 59,
+    "crawledAt": "2026-12-05",
+    "publishedAt": "2026-09-10"
   },
   {
     "id": "x-2125573832039891119",
@@ -1695,59 +1882,40 @@
     "publishedAt": "2026-11-25"
   },
   {
-    "id": "x-2098097512544444447",
-    "title": "We're publishing our most detailed threat intelligence report to date.",
-    "summary": "Andrej Karpathy · X Anthropic (@AnthropicAI) · 2026-09-10 We're publishing our most detailed threat intelligence report to date. It covers how people tried to m",
-    "source": "Andrej Karpathy · X",
-    "sourceUrl": "https://x.com/AnthropicAI/status/2098097512544444447",
-    "author": "Anthropic (@AnthropicAI)",
+    "id": "web-18cd3fb0e4dd",
+    "title": "高考志愿填报进入AI助理时代：一个AI如何串起升学规划全流程？",
+    "summary": "< img id=\"wximg\" src=\"https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png\" width=\"400\" height=\"400\" 2026-12-07 18:21:18 来源：量子位 20万用户验证、覆盖29省招录库 允中 ",
+    "source": "量子位",
+    "sourceUrl": "https://www.qbitai.com/2026/12/515849.html",
+    "author": "量子位",
     "tags": [
-      "模型"
+      "企业",
+      "产品",
+      "Agent"
+    ],
+    "format": "文章",
+    "level": 2,
+    "chars": 6211,
+    "quality": 59,
+    "crawledAt": "2026-12-07",
+    "publishedAt": "2026-12-07"
+  },
+  {
+    "id": "web-cf4c73d79350",
+    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+    "summary": "As AI accelerates code production, it can become harder to stay on top of vulnerabilities across systems and workflows. Intuit and OpenAI collaborated to tackle",
+    "source": "OpenAI Blog",
+    "sourceUrl": "https://openai.com/business/customer-stories/intuit",
+    "author": "OpenAI News",
+    "tags": [
+      "Agent"
     ],
     "format": "文章",
     "level": 1,
-    "chars": 1061,
-    "quality": 59,
+    "chars": 6403,
+    "quality": 58,
     "crawledAt": "2026-12-05",
-    "publishedAt": "2026-09-10"
-  },
-  {
-    "id": "x-2124118137671155887",
-    "title": "how to write Agent SKILLS that actually work:",
-    "summary": "Akshay Pachaar · X Akshay 🚀 (@akshaypachaar) · 2026-11-21 how to write Agent SKILLS that actually work: 1. watch the agent fail before you write anything (run ",
-    "source": "Akshay Pachaar · X",
-    "sourceUrl": "https://x.com/akshay_pachaar/status/2124118137671155887",
-    "author": "Akshay 🚀 (@akshay_pachaar)",
-    "tags": [
-      "Agent",
-      "提示词",
-      "模型"
-    ],
-    "format": "教程",
-    "level": 2,
-    "chars": 3234,
-    "quality": 58,
-    "crawledAt": "2026-12-07",
-    "publishedAt": "2026-11-21"
-  },
-  {
-    "id": "x-2129935558189498429",
-    "title": "Skills 2.",
-    "summary": "Akshay Pachaar · X Akshay 🚀 (@akshaypachaar) · 2026-12-07 Skills 2.0 is here! (8x fewer tokens and 2x faster) We package recurring tasks as skills, but on ever",
-    "source": "Akshay Pachaar · X",
-    "sourceUrl": "https://x.com/akshay_pachaar/status/2129935558189498429",
-    "author": "Akshay 🚀 (@akshay_pachaar)",
-    "tags": [
-      "AI 编程",
-      "Agent",
-      "模型"
-    ],
-    "format": "文章",
-    "level": 2,
-    "chars": 2823,
-    "quality": 58,
-    "crawledAt": "2026-12-07",
-    "publishedAt": "2026-12-07"
+    "publishedAt": "2026-12-03"
   },
   {
     "id": "web-83a0658b69c4",
@@ -1788,59 +1956,42 @@
     "publishedAt": "2026-11-26"
   },
   {
-    "id": "web-cf4c73d79350",
-    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-    "summary": "As AI accelerates code production, it can become harder to stay on top of vulnerabilities across systems and workflows. Intuit and OpenAI collaborated to tackle",
-    "source": "OpenAI Blog",
-    "sourceUrl": "https://openai.com/business/customer-stories/intuit",
-    "author": "OpenAI News",
-    "tags": [
-      "Agent"
-    ],
-    "format": "文章",
-    "level": 1,
-    "chars": 6403,
-    "quality": 58,
-    "crawledAt": "2026-12-05",
-    "publishedAt": "2026-12-03"
-  },
-  {
-    "id": "x-2080333504446108104",
-    "title": "Announcing OpenWorker!",
-    "summary": "Andrew Ng · X Andrew Ng (@AndrewYNg) · 2026-07-23 Announcing OpenWorker! An open-source agent that doesn't just chat with you, but delivers finished work -- lik",
-    "source": "Andrew Ng · X",
-    "sourceUrl": "https://x.com/AndrewYNg/status/2080333504446108104",
-    "author": "Andrew Ng (@AndrewYNg)",
-    "tags": [
-      "模型",
-      "Agent",
-      "AI 编程"
-    ],
-    "format": "文章",
-    "level": 2,
-    "chars": 1257,
-    "quality": 57,
-    "crawledAt": "2026-12-06",
-    "publishedAt": "2026-07-23"
-  },
-  {
-    "id": "x-2129197875880174051",
-    "title": "Another big update coming from China!",
-    "summary": "Akshay Pachaar · X Akshay 🚀 (@akshaypachaar) · 2026-12-05 Another big update coming from China! Running an agent on a laptop or phone forces a trade-off. A mod",
+    "id": "x-2124118137671155887",
+    "title": "how to write Agent SKILLS that actually work:",
+    "summary": "Akshay Pachaar · X Akshay 🚀 (@akshaypachaar) · 2026-11-21 how to write Agent SKILLS that actually work: 1. watch the agent fail before you write anything (run ",
     "source": "Akshay Pachaar · X",
-    "sourceUrl": "https://x.com/akshay_pachaar/status/2129197875880174051",
+    "sourceUrl": "https://x.com/akshay_pachaar/status/2124118137671155887",
     "author": "Akshay 🚀 (@akshay_pachaar)",
     "tags": [
-      "模型",
       "Agent",
-      "提示词"
+      "提示词",
+      "模型"
+    ],
+    "format": "教程",
+    "level": 2,
+    "chars": 3234,
+    "quality": 58,
+    "crawledAt": "2026-12-07",
+    "publishedAt": "2026-11-21"
+  },
+  {
+    "id": "x-2129935558189498429",
+    "title": "Skills 2.",
+    "summary": "Akshay Pachaar · X Akshay 🚀 (@akshaypachaar) · 2026-12-07 Skills 2.0 is here! (8x fewer tokens and 2x faster) We package recurring tasks as skills, but on ever",
+    "source": "Akshay Pachaar · X",
+    "sourceUrl": "https://x.com/akshay_pachaar/status/2129935558189498429",
+    "author": "Akshay 🚀 (@akshay_pachaar)",
+    "tags": [
+      "AI 编程",
+      "Agent",
+      "模型"
     ],
     "format": "文章",
     "level": 2,
-    "chars": 2310,
-    "quality": 57,
-    "crawledAt": "2026-12-06",
-    "publishedAt": "2026-12-05"
+    "chars": 2823,
+    "quality": 58,
+    "crawledAt": "2026-12-07",
+    "publishedAt": "2026-12-07"
   },
   {
     "id": "x-2128475224190636051",
@@ -1900,41 +2051,78 @@
     "publishedAt": "2026-11-30"
   },
   {
-    "id": "x-2123783051344011770",
-    "title": "Another brilliant paper from Google on RSI.",
-    "summary": "Akshay Pachaar · X Akshay 🚀 (@akshaypachaar) · 2026-11-20 Another brilliant paper from Google on RSI. (bookmark it) In RSI, an agent edits its own harness from",
-    "source": "Akshay Pachaar · X",
-    "sourceUrl": "https://x.com/akshay_pachaar/status/2123783051344011770",
-    "author": "Akshay 🚀 (@akshay_pachaar)",
+    "id": "x-2080333504446108104",
+    "title": "Announcing OpenWorker!",
+    "summary": "Andrew Ng · X Andrew Ng (@AndrewYNg) · 2026-07-23 Announcing OpenWorker! An open-source agent that doesn't just chat with you, but delivers finished work -- lik",
+    "source": "Andrew Ng · X",
+    "sourceUrl": "https://x.com/AndrewYNg/status/2080333504446108104",
+    "author": "Andrew Ng (@AndrewYNg)",
     "tags": [
-      "Agent",
-      "提示词"
-    ],
-    "format": "论文",
-    "level": 2,
-    "chars": 2692,
-    "quality": 56,
-    "crawledAt": "2026-12-07",
-    "publishedAt": "2026-11-20"
-  },
-  {
-    "id": "x-2129327785533444505",
-    "title": "AI 原生开发，像 Anthropic 这样没什么历史包袱，Token 无限是摸索了很多经典实践的，其中软件生命周期相关的两篇推荐阅读：",
-    "summary": "宝玉 · X 宝玉 (@dotey) · 2026-12-05 AI 原生开发，像 Anthropic 这样没什么历史包袱，Token 无限是摸索了很多经典实践的，其中软件生命周期相关的两篇推荐阅读： 《The AI-native SDLC playbook》 《How Anthropic secures its AI",
-    "source": "宝玉 · X",
-    "sourceUrl": "https://x.com/dotey/status/2129327785533444505",
-    "author": "宝玉 (@dotey)",
-    "tags": [
-      "AI 编程",
       "模型",
-      "图像"
+      "Agent",
+      "AI 编程"
     ],
     "format": "文章",
     "level": 2,
-    "chars": 962,
-    "quality": 56,
-    "crawledAt": "2026-12-07",
+    "chars": 1257,
+    "quality": 57,
+    "crawledAt": "2026-12-06",
+    "publishedAt": "2026-07-23"
+  },
+  {
+    "id": "x-2129197875880174051",
+    "title": "Another big update coming from China!",
+    "summary": "Akshay Pachaar · X Akshay 🚀 (@akshaypachaar) · 2026-12-05 Another big update coming from China! Running an agent on a laptop or phone forces a trade-off. A mod",
+    "source": "Akshay Pachaar · X",
+    "sourceUrl": "https://x.com/akshay_pachaar/status/2129197875880174051",
+    "author": "Akshay 🚀 (@akshay_pachaar)",
+    "tags": [
+      "模型",
+      "Agent",
+      "提示词"
+    ],
+    "format": "文章",
+    "level": 2,
+    "chars": 2310,
+    "quality": 57,
+    "crawledAt": "2026-12-06",
     "publishedAt": "2026-12-05"
+  },
+  {
+    "id": "x-2128835706965651752",
+    "title": "Web scraping will never be the same.",
+    "summary": "Akshay Pachaar · X Akshay 🚀 (@akshaypachaar) · 2026-12-04 Web scraping will never be the same. (100% open-source visual search at scale) PixelRAG is a retrieva",
+    "source": "Akshay Pachaar · X",
+    "sourceUrl": "https://x.com/akshay_pachaar/status/2128835706965651752",
+    "author": "Akshay 🚀 (@akshay_pachaar)",
+    "tags": [
+      "模型",
+      "Agent",
+      "AI 编程"
+    ],
+    "format": "文章",
+    "level": 2,
+    "chars": 1860,
+    "quality": 56,
+    "crawledAt": "2026-12-05",
+    "publishedAt": "2026-12-04"
+  },
+  {
+    "id": "x-2127839292861173833",
+    "title": "How to actually read an LLM's name",
+    "summary": "Akshay Pachaar · X Akshay 🚀 (@akshaypachaar) · 2026-12-01 How to actually read an LLM's name Model names like Qwen3.8-27B-Instruct-UD-Q4KM.gguf can look like a",
+    "source": "Akshay Pachaar · X",
+    "sourceUrl": "https://x.com/akshay_pachaar/status/2127839292861173833",
+    "author": "Akshay 🚀 (@akshay_pachaar)",
+    "tags": [
+      "模型"
+    ],
+    "format": "教程",
+    "level": 1,
+    "chars": 2816,
+    "quality": 56,
+    "crawledAt": "2026-12-05",
+    "publishedAt": "2026-12-01"
   },
   {
     "id": "x-2127047136789557369",
@@ -1991,78 +2179,41 @@
     "publishedAt": "2026-11-27"
   },
   {
-    "id": "x-2128835706965651752",
-    "title": "Web scraping will never be the same.",
-    "summary": "Akshay Pachaar · X Akshay 🚀 (@akshaypachaar) · 2026-12-04 Web scraping will never be the same. (100% open-source visual search at scale) PixelRAG is a retrieva",
+    "id": "x-2123783051344011770",
+    "title": "Another brilliant paper from Google on RSI.",
+    "summary": "Akshay Pachaar · X Akshay 🚀 (@akshaypachaar) · 2026-11-20 Another brilliant paper from Google on RSI. (bookmark it) In RSI, an agent edits its own harness from",
     "source": "Akshay Pachaar · X",
-    "sourceUrl": "https://x.com/akshay_pachaar/status/2128835706965651752",
+    "sourceUrl": "https://x.com/akshay_pachaar/status/2123783051344011770",
     "author": "Akshay 🚀 (@akshay_pachaar)",
     "tags": [
-      "模型",
       "Agent",
-      "AI 编程"
+      "提示词"
     ],
-    "format": "文章",
+    "format": "论文",
     "level": 2,
-    "chars": 1860,
+    "chars": 2692,
     "quality": 56,
-    "crawledAt": "2026-12-05",
-    "publishedAt": "2026-12-04"
+    "crawledAt": "2026-12-07",
+    "publishedAt": "2026-11-20"
   },
   {
-    "id": "x-2127839292861173833",
-    "title": "How to actually read an LLM's name",
-    "summary": "Akshay Pachaar · X Akshay 🚀 (@akshaypachaar) · 2026-12-01 How to actually read an LLM's name Model names like Qwen3.8-27B-Instruct-UD-Q4KM.gguf can look like a",
-    "source": "Akshay Pachaar · X",
-    "sourceUrl": "https://x.com/akshay_pachaar/status/2127839292861173833",
-    "author": "Akshay 🚀 (@akshay_pachaar)",
+    "id": "x-2129327785533444505",
+    "title": "AI 原生开发，像 Anthropic 这样没什么历史包袱，Token 无限是摸索了很多经典实践的，其中软件生命周期相关的两篇推荐阅读：",
+    "summary": "宝玉 · X 宝玉 (@dotey) · 2026-12-05 AI 原生开发，像 Anthropic 这样没什么历史包袱，Token 无限是摸索了很多经典实践的，其中软件生命周期相关的两篇推荐阅读： 《The AI-native SDLC playbook》 《How Anthropic secures its AI",
+    "source": "宝玉 · X",
+    "sourceUrl": "https://x.com/dotey/status/2129327785533444505",
+    "author": "宝玉 (@dotey)",
     "tags": [
-      "模型"
-    ],
-    "format": "教程",
-    "level": 1,
-    "chars": 2816,
-    "quality": 56,
-    "crawledAt": "2026-12-05",
-    "publishedAt": "2026-12-01"
-  },
-  {
-    "id": "x-2078144569594761591",
-    "title": "New course: Build LLM applications that respond to user requests quickly by runn",
-    "summary": "Andrew Ng · X Andrew Ng (@AndrewYNg) · 2026-07-17 New course: Build LLM applications that respond to user requests quickly by running on hardware designed for f",
-    "source": "Andrew Ng · X",
-    "sourceUrl": "https://x.com/AndrewYNg/status/2078144569594761591",
-    "author": "Andrew Ng (@AndrewYNg)",
-    "tags": [
+      "AI 编程",
       "模型",
-      "Agent",
-      "AI 编程"
+      "图像"
     ],
     "format": "文章",
     "level": 2,
-    "chars": 1526,
-    "quality": 55,
+    "chars": 962,
+    "quality": 56,
     "crawledAt": "2026-12-07",
-    "publishedAt": "2026-07-17"
-  },
-  {
-    "id": "x-2124910327867511229",
-    "title": "Big upgrade for agent memory!",
-    "summary": "Akshay Pachaar · X Akshay 🚀 (@akshaypachaar) · 2026-11-23 Big upgrade for agent memory! Agent memory has mostly been built around text, since that's what agent",
-    "source": "Akshay Pachaar · X",
-    "sourceUrl": "https://x.com/akshay_pachaar/status/2124910327867511229",
-    "author": "Akshay 🚀 (@akshay_pachaar)",
-    "tags": [
-      "Agent",
-      "提示词",
-      "模型"
-    ],
-    "format": "文章",
-    "level": 2,
-    "chars": 1697,
-    "quality": 55,
-    "crawledAt": "2026-12-07",
-    "publishedAt": "2026-11-23"
+    "publishedAt": "2026-12-05"
   },
   {
     "id": "x-2104660347730969087",
@@ -2101,6 +2252,44 @@
     "quality": 55,
     "crawledAt": "2026-12-05",
     "publishedAt": "2026-08-25"
+  },
+  {
+    "id": "x-2078144569594761591",
+    "title": "New course: Build LLM applications that respond to user requests quickly by runn",
+    "summary": "Andrew Ng · X Andrew Ng (@AndrewYNg) · 2026-07-17 New course: Build LLM applications that respond to user requests quickly by running on hardware designed for f",
+    "source": "Andrew Ng · X",
+    "sourceUrl": "https://x.com/AndrewYNg/status/2078144569594761591",
+    "author": "Andrew Ng (@AndrewYNg)",
+    "tags": [
+      "模型",
+      "Agent",
+      "AI 编程"
+    ],
+    "format": "文章",
+    "level": 2,
+    "chars": 1526,
+    "quality": 55,
+    "crawledAt": "2026-12-07",
+    "publishedAt": "2026-07-17"
+  },
+  {
+    "id": "x-2124910327867511229",
+    "title": "Big upgrade for agent memory!",
+    "summary": "Akshay Pachaar · X Akshay 🚀 (@akshaypachaar) · 2026-11-23 Big upgrade for agent memory! Agent memory has mostly been built around text, since that's what agent",
+    "source": "Akshay Pachaar · X",
+    "sourceUrl": "https://x.com/akshay_pachaar/status/2124910327867511229",
+    "author": "Akshay 🚀 (@akshay_pachaar)",
+    "tags": [
+      "Agent",
+      "提示词",
+      "模型"
+    ],
+    "format": "文章",
+    "level": 2,
+    "chars": 1697,
+    "quality": 55,
+    "crawledAt": "2026-12-07",
+    "publishedAt": "2026-11-23"
   },
   {
     "id": "x-2129061565135818895",
