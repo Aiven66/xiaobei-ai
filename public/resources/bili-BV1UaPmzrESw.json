@@ -1,0 +1,6 @@
+{
+  "id": "bili-BV1UaPmzrESw",
+  "title": "【LLM训练】12分钟一起微调一个开源大模型：用 SFT + LoRA 为模型注入动漫人格",
+  "content": "# 【LLM训练】12分钟一起微调一个开源大模型：用 SFT + LoRA 为模型注入动漫人格\n\n> 认真工作的JIA · 2026-03-09 · 4.3 万 次播放 · 12:15\n\n这期视频，我们用 12 分钟完整跑了一遍大模型的微调流程：通过 SFT + LoRA 给大语言模型注入动漫人格，让模型学会用傲娇、病娇、元气、笨蛋娇等不同角色语气回答问题。从模型加载、数据准备、LoRA 参数配置到实际训练和效果测试，全流程实战演示，带你快速理解如何定制 LLM 的行为风格。\n\n[在 B 站观看原视频](https://www.bilibili.com/video/BV1UaPmzrESw)",
+  "sourceUrl": "https://www.bilibili.com/video/BV1UaPmzrESw"
+}

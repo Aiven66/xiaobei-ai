@@ -1,0 +1,6 @@
+{
+  "id": "bili-BV1XCJF6rECF",
+  "title": "单卡5090，10小时预训练+SFT+DPO训练出能聊天、ToolCall的大模型",
+  "content": "# 单卡5090，10小时预训练+SFT+DPO训练出能聊天、ToolCall的大模型\n\n> AI桐木 · 2026-06-14 · 1.8 万 次播放 · 11:12\n\n大概64M参数，单卡5090，3块钱，从零训出一个能聊天的小模型。Pretrain→SFT→DPO三步走，基于MiniMind开源项目，纯PyTorch零封装。\n\n[在 B 站观看原视频](https://www.bilibili.com/video/BV1XCJF6rECF)",
+  "sourceUrl": "https://www.bilibili.com/video/BV1XCJF6rECF"
+}

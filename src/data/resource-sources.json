@@ -24,6 +24,14 @@
     "limit": 6
   },
   {
+    "id": "infoq",
+    "name": "InfoQ 中文 · AI",
+    "type": "rss",
+    "url": "https://www.infoq.cn/feed",
+    "enabled": true,
+    "limit": 6
+  },
+  {
     "id": "huggingface",
     "name": "Hugging Face Blog",
     "type": "rss",
@@ -211,9 +219,9 @@
     "id": "bilibili-ai",
     "name": "B 站 · AI 学习",
     "type": "bilibili",
-    "url": "大模型 教程,AI Agent 开发,AI 编程 实战,提示词 教程,RAG 实战,ComfyUI 教程,LangGraph 教程,MCP 协议,大模型 微调,vLLM 部署,DeepSeek 实战,Qwen 教程,Claude Code 教程,Cursor 教程,AI 绘画 教程,AI 视频 教程,Coze 教程,Dify 教程,PyTorch 教程,Transformer 讲解,机器学习 入门,AI 产品经理,本地部署 大模型,语音克隆 教程,李宏毅,跟李沐学AI,王木头学科学,同济子豪兄,Nenly同学,马克的技术工作坊,吴恩达,公开课 大模型,RLHF 教程,SFT 微调实战,Function Calling,多智能体 开发",
+    "url": "大模型 教程,AI Agent 开发,AI 编程 实战,提示词 教程,RAG 实战,ComfyUI 教程,LangGraph 教程,MCP 协议,大模型 微调,vLLM 部署,DeepSeek 实战,Qwen 教程,Claude Code 教程,Cursor 教程,AI 绘画 教程,AI 视频 教程,Coze 教程,Dify 教程,PyTorch 教程,Transformer 讲解,机器学习 入门,AI 产品经理,本地部署 大模型,语音克隆 教程,李宏毅,跟李沐学AI,王木头学科学,同济子豪兄,Nenly同学,马克的技术工作坊,吴恩达,公开课 大模型,RLHF 教程,SFT 微调实战,Function Calling,多智能体 开发,AI 绘画 从入门到精通,大模型 面试,论文 精读,智能体 实战,Coze 工作流,AI 数字人,AI 音频 生成,深度学习 实战,LLM 应用开发,Prompt 工程",
     "enabled": true,
-    "limit": 60
+    "limit": 70
   },
   {
     "id": "zhihu-ai",

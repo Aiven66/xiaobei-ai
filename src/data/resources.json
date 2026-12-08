@@ -281,7 +281,8 @@
     "chars": 24924,
     "quality": 79,
     "crawledAt": "2026-12-05",
-    "publishedAt": "2026-11-30"
+    "publishedAt": "2026-11-30",
+    "cover": "https://cdn-uploads.huggingface.co/production/uploads/62543749b777cd32720675c2/SnilgYSOf23n9dCGV1AqM.png"
   },
   {
     "id": "web-2bc4a920b1b3",
@@ -301,6 +302,26 @@
     "quality": 79,
     "crawledAt": "2026-12-05",
     "publishedAt": "2026-07-04"
+  },
+  {
+    "id": "wx-82291de60c5b",
+    "title": "实测Midjourney Niji V8，依旧插画审美天花板。",
+    "summary": "嗨大家好！我是阿真！\n\nMidjourney 终于上线了 Niji V8 模型，实测下来确实有实打实的进步。既然我 V6、V7 都写过，V8 自然也不能错过。\n\n首先要说的是，大家不要对 Niji V8 抱有美感提升以外的过多期待，带着这个心态继续看下去就心平气和了哈哈哈。\n\n经常有朋友问我到底该怎",
+    "source": "微信公众号",
+    "sourceUrl": "https://mp.weixin.qq.com/s/4N9WfTqWBGI-rje99BnPGQ",
+    "author": "阿真",
+    "tags": [
+      "Agent",
+      "RAG",
+      "提示词"
+    ],
+    "format": "图文",
+    "level": 2,
+    "chars": 35933,
+    "quality": 78,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2026-12-02",
+    "cover": "https://mmbiz.qpic.cn/mmbiz_jpg/m1eibvmmT3s8uNPGYplT0G2HdOrP4edLaeibyPaIibtdTAty5KicGNlrJCq5yOYLBq6cW5lYVQCwJMm0W4oicouQ3e0RjiatpzCyUgUSPF2mcIbM0/0?wx_fmt=jpeg"
   },
   {
     "id": "way-ZRmVwMDuMirHgOkgWqbcini2n1e",
@@ -338,7 +359,8 @@
     "chars": 23787,
     "quality": 78,
     "crawledAt": "2026-12-05",
-    "publishedAt": "2026-12-04"
+    "publishedAt": "2026-12-04",
+    "cover": "https://huggingface.co/blog/assets/qwen4/thumbnail.png"
   },
   {
     "id": "web-87ed01723e4f",
@@ -434,6 +456,26 @@
     "publishedAt": null
   },
   {
+    "id": "wx-74fcadc92ffc",
+    "title": "当智能越来越便宜，企业手里什么东西会越来越值钱？从行业经验到商业定价权【AIE观察07】",
+    "summary": "写在前面\n\n企业经营中有一个长期存在的矛盾：越有价值的经验，往往越难复制。一个老师傅能解决整条产线的难题，一个老销售能听出客户的真实需求，一个经营多年的老板知道什么订单能接、什么钱不能赚。可这些能力很难传给新人，更难复制到一百家门店、一千个客户身上。\n\nAI 正在改变这种限制。从美妆、传统制造到跨境",
+    "source": "微信公众号",
+    "sourceUrl": "https://mp.weixin.qq.com/s/BxTyrAsDvOOqze4b3aQTNQ",
+    "author": "iaiuse",
+    "tags": [
+      "Agent",
+      "大模型",
+      "AI 编程"
+    ],
+    "format": "图文",
+    "level": 2,
+    "chars": 15667,
+    "quality": 73,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2026-12-03",
+    "cover": "https://mmbiz.qpic.cn/mmbiz_jpg/FFibcoPehHKhlpmXy6bEg9JzKNmKRs3KDMQo3oYFcEt9o5wwKia9cZTW6WVibQSeGZ5BaIYUvxJBlQVnYpaCoiaOoFIrXCH6TCpvBUqF1HnHsicg/0?wx_fmt=jpeg"
+  },
+  {
     "id": "web-64c64f6e043c",
     "title": "Accurate scientific data curation and citation verification with Google Antigravity",
     "summary": "December 1, 2026 ScienceAnoushka Mazumdar, Lindsay Willmore, Taylan Cemgil, and Johannes WelblTo help researchers spend less time combing through documents and",
@@ -485,7 +527,8 @@
     "chars": 16084,
     "quality": 72,
     "crawledAt": "2026-12-05",
-    "publishedAt": "2026-12-04"
+    "publishedAt": "2026-12-04",
+    "cover": "https://cdn-uploads.huggingface.co/production/uploads/68aea9113e6515ab6246bc1a/qlHcLMa3T031GlcmUkMbY.png"
   },
   {
     "id": "web-47056b6b6411",
@@ -504,7 +547,28 @@
     "chars": 25091,
     "quality": 72,
     "crawledAt": "2026-12-05",
-    "publishedAt": "2026-06-21"
+    "publishedAt": "2026-06-21",
+    "cover": "https://eugeneyan.com/assets/og_image/cybersecurity.png"
+  },
+  {
+    "id": "wx-7a49530098c8",
+    "title": "模型越来越便宜，为什么企业AI账单反而越来越贵？Agent时代，钱到底该花在哪里？【AIE观察03】",
+    "summary": "写在前面\n\n过去企业早把架构打磨到了极致：程序挂了就地重启，数据库按活跃规格养着，接口返回成功码就算完事。可一旦把 Agent 放进这套老地基，很快发现越顺手的第一反应，往往埋着最贵的学费。\n\n公司的 K8s，接不住会过夜的 Agent；真正拉开差距的，是沙箱快照、存储分层、网关粘性和越降越贵的推理",
+    "source": "微信公众号",
+    "sourceUrl": "https://mp.weixin.qq.com/s/Gl1suADz5Nonb9NYjZHK9g",
+    "author": "iaiuse",
+    "tags": [
+      "Agent",
+      "提示词",
+      "大模型"
+    ],
+    "format": "图文",
+    "level": 2,
+    "chars": 14336,
+    "quality": 71,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2026-11-30",
+    "cover": "https://mmbiz.qpic.cn/mmbiz_jpg/FFibcoPehHKhSmTiaHcuIJudmPZUFQGkse1NDfibLm3xITyI6N7fLbfnGpIwbDYyl8ac2BkpNd74xJgVh75odq5qoTDAQqG4iaTDorbd6UwX4zQ/0?wx_fmt=jpeg"
   },
   {
     "id": "way-MLQDwCfHRiYfLck9QpBcPn0anPg",
@@ -560,7 +624,8 @@
     "chars": 18315,
     "quality": 71,
     "crawledAt": "2026-12-05",
-    "publishedAt": "2024-09-09"
+    "publishedAt": "2024-09-09",
+    "cover": "https://thegradient.pub/content/images/2024/09/cropped.jpeg"
   },
   {
     "id": "way-KnFSw0yAui3mAfk9kd2c5y9Cnhc",
@@ -597,7 +662,8 @@
     "chars": 30000,
     "quality": 70,
     "crawledAt": "2026-12-05",
-    "publishedAt": "2026-11-15"
+    "publishedAt": "2026-11-15",
+    "cover": "https://substackcdn.com/image/fetch/$s_!UHlM!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2a036907-4c1e-473b-8d82-20f2c777df5f_2912x1632.png"
   },
   {
     "id": "web-44084287147f",
@@ -616,7 +682,8 @@
     "chars": 30000,
     "quality": 70,
     "crawledAt": "2026-12-05",
-    "publishedAt": "2026-09-09"
+    "publishedAt": "2026-09-09",
+    "cover": "https://substackcdn.com/image/fetch/$s_!bGKc!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3d2ac2ec-ab80-43a8-aa93-a33a846dda43_1564x874.png"
   },
   {
     "id": "bili-BV1D7421N7xN",
@@ -692,7 +759,8 @@
     "chars": 28524,
     "quality": 69,
     "crawledAt": "2026-12-05",
-    "publishedAt": "2026-05-27"
+    "publishedAt": "2026-05-27",
+    "cover": "https://claude.com/resources/articles/using-llms-to-secure-source-code/opengraph-image/og"
   },
   {
     "id": "web-9ccfb6a68585",
@@ -710,7 +778,8 @@
     "chars": 30000,
     "quality": 69,
     "crawledAt": "2026-12-05",
-    "publishedAt": "2026-09-29"
+    "publishedAt": "2026-09-29",
+    "cover": "https://substackcdn.com/image/fetch/$s_!jZ4X!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0015e77a-5140-4139-b361-78e28d18df17_2494x1304.png"
   },
   {
     "id": "web-df5399c7f9d2",
@@ -729,7 +798,8 @@
     "chars": 30000,
     "quality": 69,
     "crawledAt": "2026-12-05",
-    "publishedAt": "2026-08-22"
+    "publishedAt": "2026-08-22",
+    "cover": "https://substackcdn.com/image/fetch/$s_!2E7U!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffb73bfb5-0291-4e5e-b425-6c3be054276e_1914x1076.png"
   },
   {
     "id": "bili-BV1PCWN6QEj8",
@@ -944,7 +1014,8 @@
     "chars": 30000,
     "quality": 68,
     "crawledAt": "2026-12-05",
-    "publishedAt": "2024-08-03"
+    "publishedAt": "2024-08-03",
+    "cover": "https://thegradient.pub/content/images/2024/07/wellbeing_ai_cover_image.webp"
   },
   {
     "id": "bili-BV1yg411K72z",
@@ -1003,7 +1074,8 @@
     "chars": 11935,
     "quality": 67,
     "crawledAt": "2026-12-08",
-    "publishedAt": "2026-11-18"
+    "publishedAt": "2026-11-18",
+    "cover": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A__S2ST_Bundle__blog_header__light__static_.width-1300.png"
   },
   {
     "id": "bili-BV1Ds4y1e7ZB",
@@ -1245,6 +1317,26 @@
     "cover": "https://i2.hdslb.com/bfs/archive/1b1c5e51ead7cc03a4ced7cd79cd0338ccc430ed.jpg"
   },
   {
+    "id": "wx-cb622c0b7b98",
+    "title": "后 AI 时代最重要的问题",
+    "summary": "（全文约8000字，读完大约需要15~30分钟）\n\n当人工智能（AI）在生产端大规模取代人类劳动后，整个社会应该如何看待人的价值？\n\n这个问题听上去像一句书斋里的哲学清谈，但只要顺着现实往下稍作推演，很快就会撞上千家万户的饭碗与迫在眉睫的抉择，最终变成一道决定财富与尊严如何分配的政经必答题。\n\n如果",
+    "source": "微信公众号",
+    "sourceUrl": "https://mp.weixin.qq.com/s/Cx4glqRTxpIbUv6MiAA-9w",
+    "author": "冯骥",
+    "tags": [
+      "提示词",
+      "大模型",
+      "AI 编程"
+    ],
+    "format": "图文",
+    "level": 2,
+    "chars": 9540,
+    "quality": 67,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2026-11-27",
+    "cover": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/eRLYY6T660MRQLdGQyicice2aLDxZZYcCmKlhE2AsBiaILNpfMaOXuEqlPwicAv3zxmRvXMt4G8U5liaLAUxbxS4yoDmaibF3ECPqdn7xCwpRjdEE/0?wx_fmt=jpeg"
+  },
+  {
     "id": "web-0c3c8b23c6ca",
     "title": "Introducing Gemini 4 Neon",
     "summary": "Nov 18, 2026 | Bringing frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workfl",
@@ -1261,7 +1353,8 @@
     "chars": 11794,
     "quality": 67,
     "crawledAt": "2026-12-07",
-    "publishedAt": "2026-11-18"
+    "publishedAt": "2026-11-18",
+    "cover": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-4-neon__blog-header__sm.width-1300.png"
   },
   {
     "id": "bili-BV1Kk9kBAEJv",
@@ -1298,7 +1391,8 @@
     "chars": 30000,
     "quality": 67,
     "crawledAt": "2026-12-06",
-    "publishedAt": "2026-11-17"
+    "publishedAt": "2026-11-17",
+    "cover": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/Episode3-Amini-Horvitz-Topol_TheShapeofThings_TW_LI_FB_1920x1080-1.png"
   },
   {
     "id": "way-OKphwmVpBiA4nokRmO5cmvO4nfc",
@@ -1334,7 +1428,8 @@
     "chars": 15266,
     "quality": 67,
     "crawledAt": "2026-12-05",
-    "publishedAt": "2026-05-03"
+    "publishedAt": "2026-05-03",
+    "cover": "https://eugeneyan.com/assets/og_image/working-with-ai.jpg"
   },
   {
     "id": "web-ca45479e5cd7",
@@ -1351,7 +1446,8 @@
     "chars": 30000,
     "quality": 67,
     "crawledAt": "2026-12-05",
-    "publishedAt": "2026-02-18"
+    "publishedAt": "2026-02-18",
+    "cover": "https://thegradient.pub/content/images/2026/02/ramelli-featured.jpg"
   },
   {
     "id": "web-7a63f933bcd6",
@@ -1369,7 +1465,8 @@
     "chars": 30000,
     "quality": 67,
     "crawledAt": "2026-12-05",
-    "publishedAt": "2024-11-16"
+    "publishedAt": "2024-11-16",
+    "cover": "https://thegradient.pub/content/images/2024/11/DALL-E-2024-11-15-15.40.52---Create-an-abstract-image-that-illustrates-how-ReLU-based-neural-networks-shatter-input-space-into-numerous-polygonal-regions--each-behaving-like-a-lin.webp"
   },
   {
     "id": "bili-BV1RqfDYdEst",
@@ -1851,6 +1948,66 @@
     "cover": "https://i2.hdslb.com/bfs/archive/4ba621ee4a10670cc2c86ff914c84c6f0d4e5d4a.jpg"
   },
   {
+    "id": "bili-BV19f421q7EU",
+    "title": "小白也能听懂的ComfyUI工作流搭建教程！节点连线整理技巧+复杂工作流解构 | AI绘画和SD应用落地的最佳载体！从思路到实操，一口气讲明白！",
+    "summary": "小白也能听懂的ComfyUI工作流搭建教程！节点连线整理技巧+复杂工作流解构 | AI绘画和SD应用落地的最佳载体！从思路到实操，一口气讲明白！ Nenly同学 · 2024-08-15 · 41 万 次播放 · 38:3 系列教程的最后一课！已经在ComfyUI里用过不少工作流的你，有没有尝试过自己“做”一个工作流出",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV19f421q7EU",
+    "author": "Nenly同学",
+    "tags": [
+      "图像",
+      "学习",
+      "Agent"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 428,
+    "quality": 66,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2024-08-15",
+    "cover": "https://i0.hdslb.com/bfs/archive/f5f0ce51fe138eb56a7d5bc2eaaacf3c498d2e98.jpg"
+  },
+  {
+    "id": "bili-BV1WiP2ezE5a",
+    "title": "【知识科普】【纯本地化搭建】【不本地也行】DeepSeek+RAGFlow构建个人知识库",
+    "summary": "【知识科普】【纯本地化搭建】【不本地也行】DeepSeek+RAGFlow构建个人知识库 堂吉诃德拉曼查的英豪 · 2025-02-05 · 89 万 次播放 · 37:40 没有什么资源给大家分享个ppt吧（心动）（叼玫瑰）：https://pan.quark.cn/s/851214dbec60 部分小伙伴软件下载不",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1WiP2ezE5a",
+    "author": "堂吉诃德拉曼查的英豪",
+    "tags": [
+      "模型",
+      "AI 编程",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 1,
+    "chars": 390,
+    "quality": 66,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2025-02-05",
+    "cover": "https://i1.hdslb.com/bfs/archive/633b25a6f3ec0f0a008c7e47bd8378882686a943.jpg"
+  },
+  {
+    "id": "bili-BV1TV4y1P7AP",
+    "title": "11款神经网络科研绘图可视化工具",
+    "summary": "11款神经网络科研绘图可视化工具 同济子豪兄 · 2022-12-07 · 33 万 次播放 · 20:55 【公众号 人工智能小技巧 回复 神经网络科研绘图 下载代码教程】 推荐11款神经网络科研绘图可视化工具，组会汇报、论文插图、科研学术必备。 PytorchViz、Keras、visualkeras、Tensor",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1TV4y1P7AP",
+    "author": "同济子豪兄",
+    "tags": [
+      "产品",
+      "AI 编程",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 3,
+    "chars": 373,
+    "quality": 66,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2022-12-07",
+    "cover": "https://i2.hdslb.com/bfs/archive/f2888c7bc379e48ac9aadd2d0968b28901e6844e.jpg"
+  },
+  {
     "id": "x-2129777851583070332",
     "title": "目标画面：暗色界面的斜拍特写，镜头贴得很近；只有一条清楚的对焦带，前后都虚；",
     "summary": "目标画面：暗色界面的斜拍特写，镜头贴得很近；只有一条清楚的对焦带，前后都虚； 字发亮，黑色很深；带细颗粒和一圈暖光；画面里只有一个强调色。 参考帧：[附一张目标质感的成品图，例如 codepilot-film.webp]，做成这种质感。",
@@ -1867,7 +2024,8 @@
     "chars": 2422,
     "quality": 66,
     "crawledAt": "2026-12-07",
-    "publishedAt": "2026-12-07"
+    "publishedAt": "2026-12-07",
+    "cover": "https://pbs.twimg.com/profile_images/1636981205504786434/xDl77JIw_400x400.jpg"
   },
   {
     "id": "way-OWqrwuugRiUAPOknQm2cmYrxnYc",
@@ -2512,6 +2670,66 @@
     "crawledAt": "2026-12-08",
     "publishedAt": "2021-12-29",
     "cover": "https://i1.hdslb.com/bfs/archive/285701e521b7decdb5d1e6742e3827e06e8246b6.jpg"
+  },
+  {
+    "id": "bili-BV1XwWNenE3w",
+    "title": "我拿走了别人的声音？AI音色克隆，完全免费开源，零基础教程。",
+    "summary": "我拿走了别人的声音？AI音色克隆，完全免费开源，零基础教程。 b站Clare · 2024-08-18 · 69 万 次播放 · 14:38 Clare的店铺 | ChatGPT&Codex成品号（Codex二次验证手机号）购买：https://pay.ldxp.cn/shop/clare github项目：Relea",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1XwWNenE3w",
+    "author": "b站Clare",
+    "tags": [
+      "学习",
+      "AI 编程",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 1,
+    "chars": 388,
+    "quality": 65,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2024-08-18",
+    "cover": "https://i2.hdslb.com/bfs/archive/3b6418390b1318d0842da5b31e5a7c091ad7bdd6.jpg"
+  },
+  {
+    "id": "bili-BV1cGigBQE6n",
+    "title": "Agent Skill 从使用到原理，一次讲清",
+    "summary": "Agent Skill 从使用到原理，一次讲清 马克的技术工作坊 · 2025-12-31 · 100 万 次播放 · 17:42 Agent Skill 从使用到原理，一次讲清 agent skills anthropic llm modelcontextprotocol 本视频带你彻底搞懂 Agent Skill ",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1cGigBQE6n",
+    "author": "马克的技术工作坊",
+    "tags": [
+      "Agent",
+      "视频",
+      "模型"
+    ],
+    "format": "视频",
+    "level": 3,
+    "chars": 333,
+    "quality": 65,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2025-12-31",
+    "cover": "https://i2.hdslb.com/bfs/archive/a70af317a725a3cbd1ad7d94e0ecb2d3eb679fd1.jpg"
+  },
+  {
+    "id": "bili-BV1J5TfzYEuk",
+    "title": "0 基础 22 分钟速通大模型应用：无痛学会DeepSeek+ChatGPT+一切AI对话软件，我为你总结了这四大“必备场景”——",
+    "summary": "0 基础 22 分钟速通大模型应用：无痛学会DeepSeek+ChatGPT+一切AI对话软件，我为你总结了这四大“必备场景”—— Nenly同学 · 2025-06-12 · 20 万 次播放 · 22:31 提示词和角色预设合集：https://gf66fxi6ji.feishu.cn/wiki/AooDweIrN",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1J5TfzYEuk",
+    "author": "Nenly同学",
+    "tags": [
+      "模型",
+      "学习",
+      "提示词"
+    ],
+    "format": "视频",
+    "level": 1,
+    "chars": 307,
+    "quality": 65,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2025-06-12",
+    "cover": "https://i1.hdslb.com/bfs/archive/b7ea51529afe6a4ff12f8887c313d7c75201575a.jpg"
   },
   {
     "id": "bili-BV1pYNm69EPm",
@@ -3199,6 +3417,123 @@
     "cover": "https://i2.hdslb.com/bfs/archive/79ee3b8fea9a8f3feabe31366572d2c658a8349c.png"
   },
   {
+    "id": "wx-e4e604811e15",
+    "title": "分享6个快速学习陌生领域的新技巧，黎曼猜想我都能看懂了。",
+    "summary": "这两天应该没有人没看过黎曼猜想被攻克的消息吧，\n\n前情提要一下，11 月 20 号，Anthropic数学家 Alpöge放出一份证明，说自己和Claude合作攻克了黎曼猜想。\n\n只隔了一天，Lean和Mathlib社区就发联合声明正式背书。\n\n确认是真的。\n\n但离谱的地方来了。\n\nAlpöge交出",
+    "source": "微信公众号",
+    "sourceUrl": "https://mp.weixin.qq.com/s/AOzbkjSG4LitswF8F2EzOA",
+    "author": "AI沃茨",
+    "tags": [
+      "提示词"
+    ],
+    "format": "图文",
+    "level": 2,
+    "chars": 5641,
+    "quality": 64,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2026-11-26",
+    "cover": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/VNz1x8bH8FzyeCffOVVX8W1LT1sNl9STtPg0FN68Rmf3fBlUEwGftrP77DHibuOVrdRYqrFkibbEGhiaTicq8pDzyWqCXg22hHrylbIh0XFdZU8/0?wx_fmt=jpeg"
+  },
+  {
+    "id": "wx-a40dcaaf0471",
+    "title": "横评Step5、GLM-5.4、DeepSeek V4.1 Flash，究竟谁更强？",
+    "summary": "大家好，我是冷逸。\n\n还记得上周爆火的HungerG吗？今天正式揭晓答案，原来是阶跃星辰的Step 5。\n\n两个月前，他们发布了Step 5 Preview，今天是Step 5的正式版。\n\n一句话认识这个模型：依旧是MoE稀疏架构，1M上下文，原生多模态，支持文/图/视频输入，最大输出64K tok",
+    "source": "微信公众号",
+    "sourceUrl": "https://mp.weixin.qq.com/s/A_73w8wuxoKKjRC8LtVadQ",
+    "author": "冷逸",
+    "tags": [
+      "Agent",
+      "提示词"
+    ],
+    "format": "图文",
+    "level": 2,
+    "chars": 4868,
+    "quality": 64,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2026-12-01",
+    "cover": "https://mmbiz.qpic.cn/mmbiz_jpg/H9yPeQXaIQh0LiavdZciaaXJ89Fql4sP77cUR9Sy4TFNFFOcfvjSM8k7kjPHRfRYk5ics0UawJKY4icPlqWbdhw5WKesQ6Twpy6ia1hGUsEcpVWE/0?wx_fmt=jpeg"
+  },
+  {
+    "id": "bili-BV1cjNPe7E31",
+    "title": "醒醒！大模型一网打尽！UP为你测好了 + 3.9版一键包 让你的大模型选择少走两年半弯路 本地大模型怎么选？DeepSeek R1 本地部署 保姆级教程",
+    "summary": "醒醒！大模型一网打尽！UP为你测好了 + 3.9版一键包 让你的大模型选择少走两年半弯路 本地大模型怎么选？DeepSeek R1 本地部署 保姆级教程 NathMath · 2025-02-04 · 15 万 次播放 · 35:20 模型怎么选择？还在纠结DeepSeek R1? Llama? Gemma? Phi?",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1cjNPe7E31",
+    "author": "NathMath",
+    "tags": [
+      "模型",
+      "学习",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 436,
+    "quality": 64,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2025-02-04",
+    "cover": "https://i0.hdslb.com/bfs/archive/184b1ef5283a4ebb93c688186a837a565abb76c8.jpg"
+  },
+  {
+    "id": "bili-BV1PCLHztEnN",
+    "title": "GPT-SoVITSV4来啦最新版V4更强大的声音克隆文本转语音TTS工具全面演示保姆级别喂饭教程及整合包下载",
+    "summary": "GPT-SoVITSV4来啦最新版V4更强大的声音克隆文本转语音TTS工具全面演示保姆级别喂饭教程及整合包下载 AI勇度 · 2025-04-25 · 10 万 次播放 · 11:40 视频提到的整合包分享地址： GPT-SoVITSV4解压即用N卡整合版250424 （40、30、20、10系列显卡标准版） 链接：h",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1PCLHztEnN",
+    "author": "AI勇度",
+    "tags": [
+      "学习",
+      "音频",
+      "模型"
+    ],
+    "format": "视频",
+    "level": 1,
+    "chars": 404,
+    "quality": 64,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2025-04-25",
+    "cover": "https://i2.hdslb.com/bfs/archive/7de7b64c2971728701b3f168b515ae6c0ce860c7.jpg"
+  },
+  {
+    "id": "bili-BV1zMSiB4Ema",
+    "title": "【保姆教程】AI自动识别语音字幕+翻译+多角色配音|支持Index-TTS语音克隆|完全本地部署，一键外语视频秒变中文|PyVideoTrans 完全体",
+    "summary": "【保姆教程】AI自动识别语音字幕+翻译+多角色配音|支持Index-TTS语音克隆|完全本地部署，一键外语视频秒变中文|PyVideoTrans 完全体 智码空间 · 2025-11-30 · 3.7 万 次播放 · 11:1 近年来，外语视频越来越多——动漫、影视解说、科技教程、游戏实况…… 但字幕难找、机器翻译别扭",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1zMSiB4Ema",
+    "author": "智码空间",
+    "tags": [
+      "音频",
+      "视频",
+      "学习"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 434,
+    "quality": 64,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2025-11-30",
+    "cover": "https://i1.hdslb.com/bfs/archive/eb66f19b886474b1a44b4d86e53d1623d8964b61.jpg"
+  },
+  {
+    "id": "bili-BV154426xEha",
+    "title": "我的 AI 编程全流程：如何使用 AI 稳定交付一个高质量的产品",
+    "summary": "我的 AI 编程全流程：如何使用 AI 稳定交付一个高质量的产品 马克的技术工作坊 · 2026-08-29 · 44 万 次播放 · 24:55 （该视频暂无文字简介，可直接在站内播放器观看。） 在 B 站观看原视频",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV154426xEha",
+    "author": "马克的技术工作坊",
+    "tags": [
+      "AI 编程",
+      "产品",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 1,
+    "chars": 163,
+    "quality": 64,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2026-08-29",
+    "cover": "https://i2.hdslb.com/bfs/archive/8139189fcc9fb9da4e1cf74750d708c2d48e6e50.jpg"
+  },
+  {
     "id": "web-a5f5c3f4a122",
     "title": "中国电信的285B大模型正式发布！我们一口气测了7个场景",
     "summary": "那个纯用8192张昇腾训出来的285B大模型，正式发布了。 它，就是前不久在AI圈引发不少关注的中国电信星辰大模型——Xing4.1-Preview。 这款模型总参数量为2850亿，其中激活参数量为170亿，支持百万Token上下文，主打的就是Coding和长程Agent任务。 根据此前SuperC",
@@ -3215,7 +3550,8 @@
     "chars": 8245,
     "quality": 64,
     "crawledAt": "2026-12-07",
-    "publishedAt": "2026-12-07"
+    "publishedAt": "2026-12-07",
+    "cover": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png"
   },
   {
     "id": "bili-BV1bMq3BTEhX",
@@ -3342,7 +3678,8 @@
     "chars": 9201,
     "quality": 64,
     "crawledAt": "2026-12-05",
-    "publishedAt": "2026-12-03"
+    "publishedAt": "2026-12-03",
+    "cover": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.width-1300.png"
   },
   {
     "id": "x-2109361546505966046",
@@ -3361,7 +3698,8 @@
     "chars": 3427,
     "quality": 64,
     "crawledAt": "2026-12-05",
-    "publishedAt": "2026-10-11"
+    "publishedAt": "2026-10-11",
+    "cover": "https://pbs.twimg.com/profile_images/1296667294148382721/9Pr6XrPB_400x400.jpg"
   },
   {
     "id": "bili-BV15Rpm6nEve",
@@ -4159,6 +4497,183 @@
     "cover": "https://i2.hdslb.com/bfs/archive/1185b0709ae9a776ed7ff19755c1e8d8f6d8401d.jpg"
   },
   {
+    "id": "wx-9cb7ce7c9b2c",
+    "title": "Seed Audio 1.5 最懂视频的声音模型",
+    "summary": "半年之前，Seed Audio 1.0 横空出世，这是人类第一次将声音赋予智能，当时我对它的评价是「声音模型的 Seedance 时刻」。\n\n这个模型可以根据你的想象，生成一切你所需要的声音，包括角色对白、情绪演绎、空间环境声、动作音效与背景配乐。\n\n但声音看不见摸不着，要用好这个模型，需要学会一套",
+    "source": "微信公众号",
+    "sourceUrl": "https://mp.weixin.qq.com/s/BF8F5DPEjKmxNdiMpfZh7w",
+    "author": "橘AI",
+    "tags": [
+      "Agent",
+      "提示词",
+      "语音"
+    ],
+    "format": "图文",
+    "level": 2,
+    "chars": 4390,
+    "quality": 63,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2026-12-01",
+    "cover": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/iaRO6UqGzhbaicBWcbaWPtfViaOXwgBNuZEMZBwBlV2xQiaNLv7ibr3k6XgfPEATuN5f21rYyGY9Pfc9icJKiadv0eco91icf2icp9icWyUoyvoJsGxlA/0?wx_fmt=jpeg"
+  },
+  {
+    "id": "bili-BV1hJ4m1K741",
+    "title": "裁员潮之下，想靠AI继命？下一个被AI淘汰的岗位是产品经理？科研蓝血 大厂高P 行业专家都可有可无 AI宏大叙事的泡沫与经济周期 | LI道长的产品岗生存指南",
+    "summary": "裁员潮之下，想靠AI继命？下一个被AI淘汰的岗位是产品经理？科研蓝血 大厂高P 行业专家都可有可无 AI宏大叙事的泡沫与经济周期 | LI道长的产品岗生存指南 LI道长躺不平 · 2024-05-05 · 7.3 万 次播放 · 12:10 裁员潮之下，还想靠AI继命？ 产品经理对AI项目是否真那么重要？ 可能真相，会",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1hJ4m1K741",
+    "author": "LI道长躺不平",
+    "tags": [
+      "产品",
+      "学习",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 1,
+    "chars": 329,
+    "quality": 63,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2024-05-05",
+    "cover": "https://i2.hdslb.com/bfs/archive/b0395f0953ae5062f46d38b84c42c5d598c5cc29.jpg"
+  },
+  {
+    "id": "bili-BV1677s6UErR",
+    "title": "分享一下我对于 Codex 和 Claude 的一些看法",
+    "summary": "分享一下我对于 Codex 和 Claude 的一些看法 oil欧呦 · 2026-06-27 · 11 万 次播放 · 16:21 深度用过 Codex 和 Claude 之后，分享我对桌面端产品设计、模型体验和日常工作流的真实感受。 在 B 站观看原视频",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1677s6UErR",
+    "author": "oil欧呦",
+    "tags": [
+      "模型",
+      "Agent",
+      "图像"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 183,
+    "quality": 63,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2026-06-27",
+    "cover": "https://i0.hdslb.com/bfs/archive/71154211c016cce122380e7731973dd3b795f30e.jpg"
+  },
+  {
+    "id": "bili-BV1wS9MBhENR",
+    "title": "「ComfyUI」TTS语音克隆高级运用教程，为你的影视二创制作出丝滑无破绽的人物对白、Seedance好辅助、保持人物声音和情感一致性的利器",
+    "summary": "「ComfyUI」TTS语音克隆高级运用教程，为你的影视二创制作出丝滑无破绽的人物对白、Seedance好辅助、保持人物声音和情感一致性的利器 YZ金鱼 · 2026-04-03 · 7.7 万 次播放 · 23:18 小助理的 V：YXM0501 （进交流群） 注册领1000RH币：https://www.runni",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1wS9MBhENR",
+    "author": "YZ_金鱼",
+    "tags": [
+      "音频",
+      "学习",
+      "Agent"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 428,
+    "quality": 63,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2026-04-03",
+    "cover": "https://i1.hdslb.com/bfs/archive/e927a0ef4868ac4826393416d99cf658760011c9.jpg"
+  },
+  {
+    "id": "bili-BV1trxM6qEJu",
+    "title": "大肥鱼接入QQ教程 克隆声音、自动发语音 deepseek+本地部署 详细教程",
+    "summary": "大肥鱼接入QQ教程 克隆声音、自动发语音 deepseek+本地部署 详细教程 不止设计工作室 · 2026-10-27 · 6.1 万 次播放 · 12:34 肥鱼可爱捏 本期资料：pan.quark.cn/s/d38d82c21bf8 开源项目地址：github.com/Mai-with-u/MaiBotOneKe",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1trxM6qEJu",
+    "author": "不止设计工作室",
+    "tags": [
+      "模型",
+      "学习",
+      "音频"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 325,
+    "quality": 63,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2026-10-27",
+    "cover": "https://i1.hdslb.com/bfs/archive/af5f20a4d506342e003f9553834a4bf6b6e6137b.jpg"
+  },
+  {
+    "id": "bili-BV1ce4y1p7jF",
+    "title": "卷积神经网络的底层是傅里叶变换，傅里叶变换的底层是希尔伯特空间坐标变换",
+    "summary": "卷积神经网络的底层是傅里叶变换，傅里叶变换的底层是希尔伯特空间坐标变换 王木头学科学 · 2022-10-08 · 42 万 次播放 · 38:26 卷积神经网络（CNN）为什么可以识别特征？ 从傅里叶变换角度解释其中的原理 + 从希尔伯特空间坐标系变换解释傅里叶变换 在 B 站观看原视频",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1ce4y1p7jF",
+    "author": "王木头学科学",
+    "tags": [
+      "视频"
+    ],
+    "format": "视频",
+    "level": 3,
+    "chars": 199,
+    "quality": 63,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2022-10-08",
+    "cover": "https://i2.hdslb.com/bfs/archive/3e313a4724b9a1169bd148ea776cc01ef59045d4.jpg"
+  },
+  {
+    "id": "bili-BV1FP411j7oW",
+    "title": "学习分享一年，对神经网络的理解全都在这40分钟里了",
+    "summary": "学习分享一年，对神经网络的理解全都在这40分钟里了 王木头学科学 · 2022-08-16 · 22 万 次播放 · 43:18 （该视频暂无文字简介，可直接在站内播放器观看。） 在 B 站观看原视频",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1FP411j7oW",
+    "author": "王木头学科学",
+    "tags": [
+      "学习",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 1,
+    "chars": 154,
+    "quality": 63,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2022-08-16",
+    "cover": "https://i2.hdslb.com/bfs/archive/e15023e84db6ff7e58bb86545cab29e538b5663f.jpg"
+  },
+  {
+    "id": "bili-BV15J411u7Ly",
+    "title": "超有趣的神经网络可视化工具Tensorflow-Playground",
+    "summary": "超有趣的神经网络可视化工具Tensorflow-Playground 同济子豪兄 · 2019-09-24 · 9.4 万 次播放 · 13:39 超有趣的神经网络可视化工具：Tensorflow-Playground 在不同类型的数据集上在线训练神经网络完成分类和回归任务。并一目了然看到所有中间结果。 自定义神经网络",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV15J411u7Ly",
+    "author": "同济子豪兄",
+    "tags": [
+      "产品",
+      "视频",
+      "模型"
+    ],
+    "format": "视频",
+    "level": 3,
+    "chars": 345,
+    "quality": 63,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2019-09-24",
+    "cover": "https://i2.hdslb.com/bfs/archive/c43688d19ea7733532ede1a4ef44c151ab598dd8.jpg"
+  },
+  {
+    "id": "bili-BV1stFzzqEe3",
+    "title": "(超爽中英!) 2026公认最好的吴恩达【Gemini CLI】谷歌大佬亲授教程！附课件代码——DeepLearning.ai",
+    "summary": "(超爽中英!) 2026公认最好的吴恩达【Gemini CLI】谷歌大佬亲授教程！附课件代码——DeepLearning.ai 吴恩达机器学习 · 2026-02-06 · 1.4 万 次播放 · 52:56 【代码已整理】 本门 Gemini CLI 短期课程由谷歌开发者推广专家杰克・沃瑟斯庞（Jack Wother",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1stFzzqEe3",
+    "author": "吴恩达机器学习",
+    "tags": [
+      "AI 编程",
+      "学习",
+      "模型"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 425,
+    "quality": 63,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2026-02-06",
+    "cover": "https://i2.hdslb.com/bfs/archive/dd092fddae60f86b08b269a94b1a6d006e0b4a18.jpg"
+  },
+  {
     "id": "bili-BV12LR1B3EUt",
     "title": "Harness Engineering 到底是什么？概念、实战与争议，一次全部讲清楚",
     "summary": "继 Prompt Engineering、Context Engineering 之后，AI 圈最近又冒出了一个新名词，叫做 Harness Engineering。本期视频，我会带大家了解关于 Harness Engineering 的一切，具体包括： Harness Engineering 是什",
@@ -4408,7 +4923,8 @@
     "chars": 9030,
     "quality": 63,
     "crawledAt": "2026-12-05",
-    "publishedAt": "2026-12-03"
+    "publishedAt": "2026-12-03",
+    "cover": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.width-1300.png"
   },
   {
     "id": "bili-BV1kJ2LYME9t",
@@ -5517,6 +6033,245 @@
     "cover": "https://i2.hdslb.com/bfs/archive/80f57af72555c9f0610c2bf42e2c2bbd7ceb1ad5.jpg"
   },
   {
+    "id": "wx-aa64a82ee7a9",
+    "title": "公开1个能给你任何常用Agent装上AI视频工作流的新技巧",
+    "summary": "我发现一个痛点，\n\n不少Agent都自带视频生成能力，Muse能生，Grok Bot也能生。\n\n但真的很少有人提这件事，或者说要整一个工作流出来。我用了一阵子之后理解了原因。在这俩 Agent里生视频，感觉就像临时接了一个接口。你说一句话，它给你一段片子，然后就没了。\n\n想传一张参考图让它照着来？想",
+    "source": "微信公众号",
+    "sourceUrl": "https://mp.weixin.qq.com/s/MYpWpRwIcpOjBiaUeauQbA",
+    "author": "AI沃茨",
+    "tags": [
+      "Agent",
+      "提示词"
+    ],
+    "format": "图文",
+    "level": 2,
+    "chars": 3227,
+    "quality": 62,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2026-11-30",
+    "cover": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/VNz1x8bH8FwsI9srlS7MdC7kzFzPfhf6oXQ551BjXCRkJibUP5Bl7MGdianbmevum1uCxiakia9sMms3ibVJo72rb5nETpB9beIFYQrHiaV5r4xz8/0?wx_fmt=jpeg"
+  },
+  {
+    "id": "bili-BV1d4Yk68ETo",
+    "title": "【喂饭教程】30分钟教会你用DeepSeek+RAGFlow构建个人知识库，2026最新最详细本地化部署！超详细喂饭教程，小白也能轻松拿捏！！AI大模型|LLM",
+    "summary": "【喂饭教程】30分钟教会你用DeepSeek+RAGFlow构建个人知识库，2026最新最详细本地化部署！超详细喂饭教程，小白也能轻松拿捏！！AI大模型|LLM AI智能体搭建- · 2026-09-14 · 4.4 万 次播放 · 32:26 【喂饭教程】30分钟教会你用DeepSeek+RAGFlow构建个人知识库",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1d4Yk68ETo",
+    "author": "AI智能体搭建-",
+    "tags": [
+      "模型",
+      "学习",
+      "Agent"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 268,
+    "quality": 62,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2026-09-14",
+    "cover": "https://i1.hdslb.com/bfs/archive/f61fb4870c2bbf2936ef3f1a3f1eda652166aa53.jpg"
+  },
+  {
+    "id": "bili-BV1DSyVzpE9H",
+    "title": "大肥鱼桌宠：一键导入Live2D模型，克隆语音！最新教程 安装和扩展介绍【B站AI创造公开赛】",
+    "summary": "大肥鱼桌宠：一键导入Live2D模型，克隆语音！最新教程 安装和扩展介绍【B站AI创造公开赛】 PalAILab · 2026-11-22 · 5.2 万 次播放 · 15:21 我们是 Pal AI Lab，把最新的 AI 技术变成你身边触手可及的伙伴！ 联系方式： phantivia@gmail.com 仓库地址：",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1DSyVzpE9H",
+    "author": "PalAILab",
+    "tags": [
+      "模型",
+      "学习",
+      "音频"
+    ],
+    "format": "视频",
+    "level": 1,
+    "chars": 363,
+    "quality": 62,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2026-11-22",
+    "cover": "https://i0.hdslb.com/bfs/archive/eab495a033f759bd6e02ab4b0455dfcc0f1ad72a.jpg"
+  },
+  {
+    "id": "bili-BV1ee411n71E",
+    "title": "【GPT-SoVITS】AI音色克隆超详细教程，一分钟语音，十分钟训练就可以得到一个效果完美的声音克隆模型，分分钟打造专属的AI语音合成模型",
+    "summary": "【GPT-SoVITS】AI音色克隆超详细教程，一分钟语音，十分钟训练就可以得到一个效果完美的声音克隆模型，分分钟打造专属的AI语音合成模型 阴沉的怪咖 · 2024-01-21 · 5.5 万 次播放 · 11:15 本期视频将实操一下GPT-SoVITS这个项目的声音克隆训练流程，视频时间会有点长，但基本上把我自己",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1ee411n71E",
+    "author": "阴沉的怪咖",
+    "tags": [
+      "模型",
+      "学习",
+      "音频"
+    ],
+    "format": "视频",
+    "level": 3,
+    "chars": 428,
+    "quality": 62,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2024-01-21",
+    "cover": "https://i2.hdslb.com/bfs/archive/98038ae4a3c0aa7b2975c8ae90748095a8c7bef8.jpg"
+  },
+  {
+    "id": "bili-BV1qxto6fERw",
+    "title": "MiniMax H3神器易主！世界第一开源TTS Breeze 2，T8已开源整合包及节点，支持逐句情感演绎，更好的语音表现-comfyui教程",
+    "summary": "MiniMax H3神器易主！世界第一开源TTS Breeze 2，T8已开源整合包及节点，支持逐句情感演绎，更好的语音表现-comfyui教程 T8star-Aix · 2026-09-03 · 5.2 万 次播放 · 13:35 工作流在评论区，使用需遵守规范，回声问题是WHISPER文字识别不对，你们又没有去改导",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1qxto6fERw",
+    "author": "T8star-Aix",
+    "tags": [
+      "音频",
+      "学习",
+      "Agent"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 436,
+    "quality": 62,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2026-09-03",
+    "cover": "https://i1.hdslb.com/bfs/archive/b54838135a175c79d5ecd23330516a480e2ad92f.jpg"
+  },
+  {
+    "id": "bili-BV1KdpazyEgq",
+    "title": "index TTS 2彻底颠覆声音克隆：完美复刻情绪，跨语言翻译让任何人说任何话！",
+    "summary": "index TTS 2彻底颠覆声音克隆：完美复刻情绪，跨语言翻译让任何人说任何话！ 有趣的80后程序员 · 2025-09-18 · 2.4 万 次播放 · 11:0 🔥最近爆火的让《让子弹飞》里的角色说英文的AI就是它！B站开源的index TTS 2模型，不仅能完美克隆任何人的音色，还能精准控制高兴、愤怒、悲伤等",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1KdpazyEgq",
+    "author": "有趣的80后程序员",
+    "tags": [
+      "音频",
+      "模型",
+      "提示词"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 394,
+    "quality": 62,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2025-09-18",
+    "cover": "https://i1.hdslb.com/bfs/archive/babd12241ae8792c6bad261ed7fe0268eeea387e.jpg"
+  },
+  {
+    "id": "bili-BV18R1VYkEC4",
+    "title": "(超爽中英!) 2024公认最好的【Agent智能体】系列教程！带你从0到1构建自己的智能体！",
+    "summary": "(超爽中英!) 2024公认最好的【Agent智能体】系列教程！带你从0到1构建自己的智能体！ 大模型AI饲养员 · 2024-10-28 · 5.9 万 次播放 · 59:10 ➤视频提到的学习资料都已经打包好了[打call] ➤在评论区留言【已三连求分享】，我将逐一发送给大家[热词系列三连] ➤如果对你有帮助，麻烦",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV18R1VYkEC4",
+    "author": "大模型AI饲养员",
+    "tags": [
+      "Agent",
+      "学习",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 236,
+    "quality": 62,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2024-10-28",
+    "cover": "https://i0.hdslb.com/bfs/archive/f8c75cbe071cb169b3bc72d3847f5b2c1b154aa1.jpg"
+  },
+  {
+    "id": "bili-BV1cE4m197FH",
+    "title": "(超爽中英!) 2024公认最好的【Agent智能体】系列教程！附课件代码 Building Your Own Database Agent",
+    "summary": "(超爽中英!) 2024公认最好的【Agent智能体】系列教程！附课件代码 Building Your Own Database Agent 吴恩达深度学习 · 2024-09-02 · 4.8 万 次播放 · 58:54 吴恩达《构建你自己的数据库智能体|Building Your Own Database Agen",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1cE4m197FH",
+    "author": "吴恩达深度学习",
+    "tags": [
+      "Agent",
+      "学习",
+      "AI 编程"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 227,
+    "quality": 62,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2024-09-02",
+    "cover": "https://i0.hdslb.com/bfs/archive/d4c1575d22eb327efec5bb57798188b6e4371ef2.png"
+  },
+  {
+    "id": "bili-BV18m421u7zD",
+    "title": "吴恩达《使用LlamaIndex构建主动式RAG|Building Agentic RAG with LlamaIndex》中英字幕",
+    "summary": "吴恩达《使用LlamaIndex构建主动式RAG|Building Agentic RAG with LlamaIndex》中英字幕 GPT中英字幕课程资源 · 2024-05-09 · 2.9 万 次播放 · 44:46 https://www.deeplearning.ai/short-courses/buildi",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV18m421u7zD",
+    "author": "GPT中英字幕课程资源",
+    "tags": [
+      "Agent",
+      "模型",
+      "学习"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 431,
+    "quality": 62,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2024-05-09",
+    "cover": "https://i0.hdslb.com/bfs/archive/7f756d69fd9aefda4c4d80e634ed4963d43eff86.jpg"
+  },
+  {
+    "id": "bili-BV1d34y1w79S",
+    "title": "吴恩达2023年最新演讲：AI带来的巨大机会-人工智能/机器学习/深度学习",
+    "summary": "吴恩达2023年最新演讲：AI带来的巨大机会-人工智能/机器学习/深度学习 李子明白了 · 2023-09-22 · 3.4 万 次播放 · 36:55 该演讲主要有以下几个内容： 1.人工智能技术和工具的趋势 2.监督学习 3.生成式人工智能 4.人工智能的采用 5.人工智能的机遇 6.创业公司构建过程 7.人工智能",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1d34y1w79S",
+    "author": "李子明白了",
+    "tags": [
+      "学习",
+      "产品",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 1,
+    "chars": 266,
+    "quality": 62,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2023-09-22",
+    "cover": "https://i0.hdslb.com/bfs/archive/ad4834d1f2ced819ca806eeeedfd6120347a3e9b.jpg"
+  },
+  {
+    "id": "bili-BV1HeZNYMEyf",
+    "title": "【吴恩达】手把手教你构建《自主式RAG》（附课件代码）：Building Agentic RAG with LlamaIndex——大模型/LLM/Llama",
+    "summary": "【吴恩达】手把手教你构建《自主式RAG》（附课件代码）：Building Agentic RAG with LlamaIndex——大模型/LLM/Llama 吴恩达机器学习 · 2025-03-27 · 1.2 万 次播放 · 44:46 1. 构建代理型RAG的最简形式——路由查询引擎 功能描述：根据用户查询，路由",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1HeZNYMEyf",
+    "author": "吴恩达机器学习",
+    "tags": [
+      "模型",
+      "Agent",
+      "学习"
+    ],
+    "format": "视频",
+    "level": 3,
+    "chars": 441,
+    "quality": 62,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2025-03-27",
+    "cover": "https://i0.hdslb.com/bfs/archive/da33bd08a81bacfd09d855360c54981cd8e3a93b.jpg"
+  },
+  {
+    "id": "bili-BV156oUBzEz1",
+    "title": "【让科研像聊天一样简单】V20260417版本软件教程：基于大模型辅助PPT生成、基金课题、可视绘图、文献综述、研究论文、教材专著等",
+    "summary": "【让科研像聊天一样简单】V20260417版本软件教程：基于大模型辅助PPT生成、基金课题、可视绘图、文献综述、研究论文、教材专著等 北航90后副教授何静 · 2026-04-25 · 8.4 万 次播放 · 27:29 让科研像聊天一样简单V20260417版发布：基金课题和PPT模块上线，功能体验同步优化 《让科研",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV156oUBzEz1",
+    "author": "北航90后副教授何静",
+    "tags": [
+      "模型",
+      "学习",
+      "图像"
+    ],
+    "format": "视频",
+    "level": 3,
+    "chars": 419,
+    "quality": 62,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2026-04-25",
+    "cover": "https://i0.hdslb.com/bfs/archive/a89d4b643627b9f225cc0d3a5c071382054e75f7.jpg"
+  },
+  {
     "id": "web-f3e30d8cdb28",
     "title": "百万美金“掀翻”大模型牌桌！这家AI初创让搞模型不再是大厂专利",
     "summary": "模型、数据、训练框架都开源了 一水 发自 凹非寺 量子位 | 公众号QbitAI 过去一周，一个全新的开源模型持续在圈内引发关注。 InfiX-V1、209B总参数（14B激活参数）、百万美元级预训练成本。 这几个关键词搁在一起，直接把原本一线基座大模型动辄数千万",
@@ -5533,7 +6288,8 @@
     "chars": 6757,
     "quality": 62,
     "crawledAt": "2026-12-07",
-    "publishedAt": "2026-12-07"
+    "publishedAt": "2026-12-07",
+    "cover": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png"
   },
   {
     "id": "bili-BV1D6cfeCE93",
@@ -5628,7 +6384,8 @@
     "chars": 7949,
     "quality": 62,
     "crawledAt": "2026-12-05",
-    "publishedAt": "2026-11-30"
+    "publishedAt": "2026-11-30",
+    "cover": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x1566.width-1300.png"
   },
   {
     "id": "bili-BV1Wb4y1J7DK",
@@ -6259,6 +7016,303 @@
     "cover": "https://i2.hdslb.com/bfs/archive/64c146d0add360ce4e1ffde20e58dd9d6dad3c64.jpg"
   },
   {
+    "id": "bili-BV1fXPNe2Eox",
+    "title": "【喂饭教程】20分钟教会你本地部署DeepSeek-R1，并搭建自己的知识库！小白也能轻松上手！（附Windows安装包+使用技巧）大模型|LLM",
+    "summary": "【喂饭教程】20分钟教会你本地部署DeepSeek-R1，并搭建自己的知识库！小白也能轻松上手！（附Windows安装包+使用技巧）大模型|LLM 大模型美少女 · 2025-02-22 · 6.4 万 次播放 · 33:14 DeepSeek-R1部署文档+大模型相关资源备好了！ 在 B 站观看原视频",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1fXPNe2Eox",
+    "author": "大模型美少女",
+    "tags": [
+      "模型",
+      "学习",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 206,
+    "quality": 61,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2025-02-22",
+    "cover": "https://i2.hdslb.com/bfs/archive/16a82ffccaf730b4976b43315a18ffb5057be178.jpg"
+  },
+  {
+    "id": "bili-BV1RvNJeEEfP",
+    "title": "B站首推！2025最新DeepSeek R1本地部署教程，全程干货无废话，还学不会我退出IT界！",
+    "summary": "B站首推！2025最新DeepSeek R1本地部署教程，全程干货无废话，还学不会我退出IT界！ 哔哩AI学习中心 · 2025-02-06 · 5.2 万 次播放 · 30:50 B站首推！2025最新DeepSeek R1本地部署教程，全程干货无废话，还学不会我退出IT界！ 在 B 站观看原视频",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1RvNJeEEfP",
+    "author": "哔哩AI学习中心",
+    "tags": [
+      "学习",
+      "模型",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 204,
+    "quality": 61,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2025-02-06",
+    "cover": "https://i2.hdslb.com/bfs/archive/052c38f61066dd35c1354b887ef8f6183e525617.png"
+  },
+  {
+    "id": "bili-BV16kVqzxEif",
+    "title": "为什么DeepSeek这么牛逼，在你手上却稀烂？",
+    "summary": "为什么DeepSeek这么牛逼，在你手上却稀烂？ AI产品经理小蓝 · 2025-05-05 · 12 万 次播放 · 38:1 为什么DeepSeek这么牛逼，在你手上却稀烂？ 在 B 站观看原视频",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV16kVqzxEif",
+    "author": "AI产品经理小蓝",
+    "tags": [
+      "模型",
+      "视频",
+      "产品"
+    ],
+    "format": "视频",
+    "level": 1,
+    "chars": 154,
+    "quality": 61,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2025-05-05",
+    "cover": "https://i1.hdslb.com/bfs/archive/a17f106984b57d742aabde66a79959720f7e0a7a.jpg"
+  },
+  {
+    "id": "bili-BV1cxsHzGEyQ",
+    "title": "【喂饭教程】30分钟教会你用DeepSeek+RAGFlow构建个人知识库，2025最新最详细本地化部署！超详细喂饭教程，小白也能轻松拿捏！！AI大模型|LLM",
+    "summary": "【喂饭教程】30分钟教会你用DeepSeek+RAGFlow构建个人知识库，2025最新最详细本地化部署！超详细喂饭教程，小白也能轻松拿捏！！AI大模型|LLM AI智能体搭建- · 2025-10-24 · 2.5 万 次播放 · 32:27 【喂饭教程】30分钟教会你用DeepSeek+RAGFlow构建个人知识库",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1cxsHzGEyQ",
+    "author": "AI智能体搭建-",
+    "tags": [
+      "模型",
+      "学习",
+      "Agent"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 268,
+    "quality": 61,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2025-10-24",
+    "cover": "https://i2.hdslb.com/bfs/archive/4e3dbdafdfbc2c545eeef3b8ceffe6f412104d6d.jpg"
+  },
+  {
+    "id": "bili-BV1CwCRYGE6J",
+    "title": "全面超越GraphRAG，速度更快，效果更好，落地部署更方便。从原理、本地Qwen2.5-3B模型部署到源码解读，带你全流程解析LightRAG",
+    "summary": "全面超越GraphRAG，速度更快，效果更好，落地部署更方便。从原理、本地Qwen2.5-3B模型部署到源码解读，带你全流程解析LightRAG 偷星九月333 · 2024-10-19 · 4.2 万 次播放 · 38:20 更快、更强、更经济的RAG系统LightRAG，从原理讲解，本地大模型部署到源码解析，带你一",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1CwCRYGE6J",
+    "author": "偷星九月333",
+    "tags": [
+      "模型",
+      "产品",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 3,
+    "chars": 244,
+    "quality": 61,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2024-10-19",
+    "cover": "https://i1.hdslb.com/bfs/archive/7f5497c540367156acd3be3f354297324bd6a335.jpg"
+  },
+  {
+    "id": "bili-BV17Mgzz2E4C",
+    "title": "【本地知识库】手把手教你搭建个人知识库，全网最详细的DeepSeek+RAGFlow本地部署及个人知识库搭建教程，零基础也能轻松学会！",
+    "summary": "【本地知识库】手把手教你搭建个人知识库，全网最详细的DeepSeek+RAGFlow本地部署及个人知识库搭建教程，零基础也能轻松学会！ 智泊AI官网 · 2025-07-21 · 1.8 万 次播放 · 33:11 视频配套仔料+大模型入门到进阶全套仔料 已经整理打包好 如果视频对你有用的话请一键三连【长按点赞】支持一",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV17Mgzz2E4C",
+    "author": "智泊AI官网",
+    "tags": [
+      "学习",
+      "模型",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 229,
+    "quality": 61,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2025-07-21",
+    "cover": "https://i0.hdslb.com/bfs/archive/afc3991eb77230ed22263bc4f293d35dcfdc512c.jpg"
+  },
+  {
+    "id": "bili-BV1vT421Y7fZ",
+    "title": "Facefusion 高效的AI换脸/对口型 工具",
+    "summary": "Facefusion 高效的AI换脸/对口型 工具 程序员哈利 · 2024-06-12 · 7.5 万 次播放 · 11:57 哈利的博客：https://hali.life 在 B 站观看原视频",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1vT421Y7fZ",
+    "author": "程序员哈利",
+    "tags": [
+      "产品",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 1,
+    "chars": 153,
+    "quality": 61,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2024-06-12",
+    "cover": "https://i0.hdslb.com/bfs/archive/ff73c0f3446d2dc04a3083c2b2b61cd0e631ea48.jpg"
+  },
+  {
+    "id": "bili-BV1QwKSzdE4d",
+    "title": "【小in分享】你的声音，我的了！最强AI声音克隆GPT-SoVITS保姆级教学，1分钟拥有任何人的声音|本地部署|离线运行|免费开源",
+    "summary": "【小in分享】你的声音，我的了！最强AI声音克隆GPT-SoVITS保姆级教学，1分钟拥有任何人的声音|本地部署|离线运行|免费开源 小in分享 · 2025-06-29 · 3.9 万 次播放 · 15:23 ⚠警告：你的声音可能正在被AI盗用！ 只需3秒原声，免费克隆特朗普/派蒙/韩立（甚至你自己）的声音！ ✅ 普",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1QwKSzdE4d",
+    "author": "小in分享",
+    "tags": [
+      "模型",
+      "学习",
+      "AI 编程"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 426,
+    "quality": 61,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2025-06-29",
+    "cover": "https://i2.hdslb.com/bfs/archive/6b8e7d8fcd3371055e8bf16a4a5ae9dab6e0a64e.jpg"
+  },
+  {
+    "id": "bili-BV1UdmUY1EKF",
+    "title": "AI语音克隆哪家强？教你快速上手FireRedTTS和CosyVoice",
+    "summary": "AI语音克隆哪家强？教你快速上手FireRedTTS和CosyVoice 鱼摆摆喂 · 2024-11-11 · 5.1 万 次播放 · 20:27 【UP主强烈推荐】 语音项目智灵云端一键直达：https://serverless.datastone.cn/sprite/app/register?marketingi",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1UdmUY1EKF",
+    "author": "鱼摆摆喂",
+    "tags": [
+      "音频",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 1,
+    "chars": 390,
+    "quality": 61,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2024-11-11",
+    "cover": "https://i1.hdslb.com/bfs/archive/4276d0e9e148ec46bd64351ca1f5e1f653c2cc1c.jpg"
+  },
+  {
+    "id": "bili-BV1Yu411A7v9",
+    "title": "赶紧收藏！吴恩达2023年最新演讲：人工智能将带来哪些机遇？",
+    "summary": "赶紧收藏！吴恩达2023年最新演讲：人工智能将带来哪些机遇？ 超正经学术君 · 2023-09-14 · 4.6 万 次播放 · 36:51 日前，人工智能（AI）领域的著名学者、斯坦福大学客座教授、前百度首席科学家吴恩达，在题为“Opportunities in AI - 2023”的最新演讲中，详细介绍了生成式 A",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1Yu411A7v9",
+    "author": "超正经学术君",
+    "tags": [
+      "视频",
+      "企业",
+      "学习"
+    ],
+    "format": "视频",
+    "level": 1,
+    "chars": 389,
+    "quality": 61,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2023-09-14",
+    "cover": "https://i2.hdslb.com/bfs/archive/9eb636749474b86fd68217871e215de15f31e2d8.jpg"
+  },
+  {
+    "id": "bili-BV1yE411g7NY",
+    "title": "【吴恩达团队Tensorflow2.0实践系列课程第二课】卷积神经网络在TensorFlow2.0中的应用",
+    "summary": "【吴恩达团队Tensorflow2.0实践系列课程第二课】卷积神经网络在TensorFlow2.0中的应用 啥都会一点的研究生 · 2020-03-08 · 3.4 万 次播放 · 56:40 看此教学前请认真看完up的这段话： 1这门课官方只给出了英文字幕，但每节课不到5分钟，重点是jupyter中教学内容 2吴恩达",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1yE411g7NY",
+    "author": "啥都会一点的研究生",
+    "tags": [
+      "企业",
+      "学习",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 1,
+    "chars": 411,
+    "quality": 61,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2020-03-08",
+    "cover": "https://i2.hdslb.com/bfs/archive/bbf81d52125c83258411f154befe646928a7af6a.jpg"
+  },
+  {
+    "id": "bili-BV1rh4y1N78U",
+    "title": "吴恩达2023斯坦福最新演讲：AI新机遇",
+    "summary": "吴恩达2023斯坦福最新演讲：AI新机遇 嵘夏 · 2023-08-31 · 3.2 万 次播放 · 36:55 本次讨论于2023年7月26日在斯坦福大学西美斯礼堂举行，由斯坦福大学商学研究生院主办。演讲主要涵盖以下内容： 1. 人工智能技术和工具的趋势 2. 监督学习 3. 生成式人工智能 4. 人工智能的采用 5",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1rh4y1N78U",
+    "author": "嵘夏",
+    "tags": [
+      "产品",
+      "视频",
+      "学习"
+    ],
+    "format": "视频",
+    "level": 1,
+    "chars": 261,
+    "quality": 61,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2023-08-31",
+    "cover": "https://i0.hdslb.com/bfs/archive/15beb1b19efb89545239ce5b9cfbfe3c8ec7a0fb.jpg"
+  },
+  {
+    "id": "bili-BV1gmWDeLEMZ",
+    "title": "大模型微调看这个视频就够了 SFT NEFTune",
+    "summary": "大模型微调看这个视频就够了 SFT NEFTune RethinkFun · 2024-08-23 · 6.4 万 次播放 · 13:23 大模型微调看这个视频就够了。包含ChatTempate，Completion Only，NEFTune，SFTTrainer的讲解和代码实现。 视频代码：https://githu",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1gmWDeLEMZ",
+    "author": "RethinkFun",
+    "tags": [
+      "视频",
+      "模型",
+      "AI 编程"
+    ],
+    "format": "视频",
+    "level": 3,
+    "chars": 255,
+    "quality": 61,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2024-08-23",
+    "cover": "https://i0.hdslb.com/bfs/archive/d17a8f57b7e50a3f5f3d8283139aabb6909d6b3f.jpg"
+  },
+  {
+    "id": "bili-BV1XXVHzYEK2",
+    "title": "【原理】如何构造微调数据集？对话数据、指令数据、Function call数据、思考链数据构造方法详解",
+    "summary": "【原理】如何构造微调数据集？对话数据、指令数据、Function call数据、思考链数据构造方法详解 九天Hector · 2025-05-06 · 2.4 万 次播放 · 25:25 如何构造大模型微调数据集，一站式详解对话数据、指令数据、Function call数据、思考链数据构造方法，深度剖析大模型微调数据集",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1XXVHzYEK2",
+    "author": "九天Hector",
+    "tags": [
+      "Agent",
+      "AI 编程",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 3,
+    "chars": 322,
+    "quality": 61,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2025-05-06",
+    "cover": "https://i2.hdslb.com/bfs/archive/605944cccc713a146241287bcfd52f87e7b17cd9.jpg"
+  },
+  {
+    "id": "bili-BV1jE516ZE74",
+    "title": "马嘉祺 Bug 背后：MiniMax 拆解大模型后训练阶段的“独立 Token 遗忘症”（Qwen 2.5 跨模型复现/全词表扫描）",
+    "summary": "马嘉祺 Bug 背后：MiniMax 拆解大模型后训练阶段的“独立 Token 遗忘症”（Qwen 2.5 跨模型复现/全词表扫描） 圣徒城的小诺 · 2026-05-13 · 7.3 万 次播放 · 12:50 🚀 一句话总结本期实测：基于 MiniMax 技术报告验证大模型后训练（SFT）阶段独立 Token 退",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1jE516ZE74",
+    "author": "圣徒城的小诺",
+    "tags": [
+      "模型",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 3,
+    "chars": 430,
+    "quality": 61,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2026-05-13",
+    "cover": "https://i1.hdslb.com/bfs/archive/718752649082a74bf06cc87c311e081320ce1cc3.jpg"
+  },
+  {
     "id": "x-2129365734069329958",
     "title": "美东时间 12 月 5 日，Anthropic 和 OpenAI 两家公司罕见地在官网发了同一份联合声明。",
     "summary": "弱点藏在底层数学公式里，不是新造出来的漏洞。它不影响新一代后量子加密标准，对公众没有现实威胁。 2. 涉及哪种算法、用了什么方法、哪天发现的，声明没有提。两家拒绝公布方法和发现时间，防止有人拿去搞破坏。 3. 两家把自家系统换成后量子加密的期限，从“几年后”提前到 2027 年上半年，核心系统排在前",
@@ -6275,7 +7329,8 @@
     "chars": 3151,
     "quality": 61,
     "crawledAt": "2026-12-07",
-    "publishedAt": "2026-12-06"
+    "publishedAt": "2026-12-06",
+    "cover": "https://pbs.twimg.com/card_img/2129427143415484417/H_to16kY?format=jpg&amp;name=medium"
   },
   {
     "id": "bili-BV1mHCmBRECG",
@@ -6331,7 +7386,8 @@
     "chars": 1942,
     "quality": 61,
     "crawledAt": "2026-12-05",
-    "publishedAt": "2026-10-02"
+    "publishedAt": "2026-10-02",
+    "cover": "https://pbs.twimg.com/media/HTlaHqgbwAAS1lv?format=webp&amp;name=large"
   },
   {
     "id": "x-2102140576498065758",
@@ -6350,7 +7406,8 @@
     "chars": 5369,
     "quality": 61,
     "crawledAt": "2026-12-05",
-    "publishedAt": "2026-09-21"
+    "publishedAt": "2026-09-21",
+    "cover": "https://pbs.twimg.com/card_img/2128026704233041920/Pn9h597-?format=jpg&amp;name=medium"
   },
   {
     "id": "bili-BV1xh9iBjEEb",
@@ -6982,6 +8039,222 @@
     "cover": "https://i1.hdslb.com/bfs/archive/da045df56b59769760ba67722078d1cdb46e1816.jpg"
   },
   {
+    "id": "bili-BV121GtzzEbn",
+    "title": "首发！只需24G显存实现满血版 Qwen3-235B + ktransformers部署",
+    "summary": "首发！只需24G显存实现满血版 Qwen3-235B + ktransformers部署 小海豚学AI · 2025-04-30 · 6.4 万 次播放 · 44:58 ktransformers混合推理实现消费级Qwen3-235B部署 在 B 站观看原视频",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV121GtzzEbn",
+    "author": "小海豚学AI",
+    "tags": [
+      "模型",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 3,
+    "chars": 184,
+    "quality": 60,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2025-04-30",
+    "cover": "https://i1.hdslb.com/bfs/archive/73566a792753e19481e85007810c5c1f684c8bf1.jpg"
+  },
+  {
+    "id": "bili-BV1Us4y1v7Wn",
+    "title": "AI 声音克隆！堪称翻唱神器，文字转语音、语音转换，包教包会！全网最详细的 So-VITS-SVC 使用教程 | 零度解说",
+    "summary": "AI 声音克隆！堪称翻唱神器，文字转语音、语音转换，包教包会！全网最详细的 So-VITS-SVC 使用教程 | 零度解说 零度解说 · 2023-06-11 · 4.9 万 次播放 · 18:6 So-VITS-SVC 4.1一键安装包下载：https://bittly.cc/xFQqJ 在 B 站观看原视频",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1Us4y1v7Wn",
+    "author": "零度解说",
+    "tags": [
+      "学习",
+      "音频",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 1,
+    "chars": 211,
+    "quality": 60,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2023-06-11",
+    "cover": "https://i1.hdslb.com/bfs/archive/adc73b9ec651aa11026a2ca621ed5e985fcd040c.jpg"
+  },
+  {
+    "id": "bili-BV1Cf421m7Ft",
+    "title": "一分钟完美声音克隆：MacOS的GPT-SoVITS最简单一键部署版，支持一键启动与更新（M系列）",
+    "summary": "一分钟完美声音克隆：MacOS的GPT-SoVITS最简单一键部署版，支持一键启动与更新（M系列） 薯片鲨 · 2024-05-14 · 3.6 万 次播放 · 15:49 Mac教程文档和报错合集：https://www.yuque.com/baicaigongchang1145haoyuangong/ib3g1e/",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1Cf421m7Ft",
+    "author": "薯片鲨",
+    "tags": [
+      "模型",
+      "AI 编程",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 404,
+    "quality": 60,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2024-05-14",
+    "cover": "https://i1.hdslb.com/bfs/archive/0e5d9ea500fe7d8ab814ec8e224435e434cd730e.jpg"
+  },
+  {
+    "id": "bili-BV13ikEYnE5A",
+    "title": "GPT-SoVITS 语音克隆教学，技术向+小白整合包",
+    "summary": "GPT-SoVITS 语音克隆教学，技术向+小白整合包 非哥黑科技 · 2024-12-17 · 1.6 万 次播放 · 12:47 这是我用过上限最高、效果最好的 AI 语音克隆工具，花了两天多制作了一万多字的教学文档，视频文案四千字，涵盖技术向的本地部署，和小白也能直接用的官方整合包，从安装到推理，像素级别的教学，",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV13ikEYnE5A",
+    "author": "非哥黑科技",
+    "tags": [
+      "模型",
+      "音频",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 238,
+    "quality": 60,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2024-12-17",
+    "cover": "https://i2.hdslb.com/bfs/archive/1293e2c24b3533bd8db1778a6629ed4385ef891e.jpg"
+  },
+  {
+    "id": "bili-BV1J441137V6",
+    "title": "李宏毅-Transformer",
+    "summary": "李宏毅-Transformer DeepOnlineMr · 2019-06-20 · 9.8 万 次播放 · 49:32 YouTube Transformer 在 B 站观看原视频",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1J441137V6",
+    "author": "DeepOnline_Mr",
+    "tags": [
+      "视频"
+    ],
+    "format": "视频",
+    "level": 1,
+    "chars": 147,
+    "quality": 60,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2019-06-20",
+    "cover": "https://i2.hdslb.com/bfs/archive/ca9254e1968a4f455ad453187e131a6c09956eba.jpg"
+  },
+  {
+    "id": "bili-BV1Tf421q7SE",
+    "title": "太强了！李宏毅教授精讲的Stable Diffusion模型，原理详解+论文精读，深度剖析生成式AI背后的原理应用！只用半小时我就全学会了！人工智能/神经网络",
+    "summary": "太强了！李宏毅教授精讲的Stable Diffusion模型，原理详解+论文精读，深度剖析生成式AI背后的原理应用！只用半小时我就全学会了！人工智能/神经网络 李宏毅大模型 · 2024-07-03 · 4.3 万 次播放 · 39:11 Stable Diffusion模型源码资料已经打包好了！ 小伙伴们评论区自取即",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1Tf421q7SE",
+    "author": "李宏毅大模型",
+    "tags": [
+      "图像",
+      "模型",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 3,
+    "chars": 256,
+    "quality": 60,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2024-07-03",
+    "cover": "https://i1.hdslb.com/bfs/archive/a6d961fe9ad12f6b6776f2a3bc479cfd6fb8a51d.jpg"
+  },
+  {
+    "id": "bili-BV1MP411D7cY",
+    "title": "【中英文字幕】吴恩达-扩散模型diffusion的工作原理",
+    "summary": "【中英文字幕】吴恩达-扩散模型diffusion的工作原理 平凡pppf · 2023-06-01 · 4.8 万 次播放 · 36:1 这是吴恩达开设的时长一小时的diffusion 扩散模型工作原理的简介，已经添加中英文双字幕。 更多AIGC内容以及prompt工程笔记入口： https://n8bidt92lmb",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1MP411D7cY",
+    "author": "平凡pppf",
+    "tags": [
+      "模型",
+      "提示词",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 3,
+    "chars": 302,
+    "quality": 60,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2023-06-01",
+    "cover": "https://i0.hdslb.com/bfs/archive/69d07d97f09ee2da8cf7169e8083edd2467dcef0.jpg"
+  },
+  {
+    "id": "bili-BV1XT3t6hEEH",
+    "title": "吴恩达最新ai课，119讲：AI写的代码，你根本看不过来！Qodo亲授AI代码审查：为什么review质量取决于上下文而不是模型？动手搭建上下文引擎+安全专家",
+    "summary": "吴恩达最新ai课，119讲：AI写的代码，你根本看不过来！Qodo亲授AI代码审查：为什么review质量取决于上下文而不是模型？动手搭建上下文引擎+安全专家 吴恩达AI课程研究院 · 2026-08-04 · 1.9 万 次播放 · 54:22 吴恩达DeepLearning.AI最新课程第116讲：Qodo亲授AI",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1XT3t6hEEH",
+    "author": "吴恩达AI课程研究院",
+    "tags": [
+      "AI 编程",
+      "模型",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 353,
+    "quality": 60,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2026-08-04",
+    "cover": "https://i0.hdslb.com/bfs/archive/c3bcb420346b9d100dbe5d0b49f8ad3fa8bf6e2e.jpg"
+  },
+  {
+    "id": "bili-BV1PzPwzuEKC",
+    "title": "吴恩达：泡沫真实存在，或将引发人工智能寒冬",
+    "summary": "吴恩达：泡沫真实存在，或将引发人工智能寒冬 伏本轩主 · 2026-03-03 · 3.5 万 次播放 · 54:7 2026 年我们能迎来通用人工智能（AGI）吗？人工智能代理会取代程序员吗？开源人工智能时代是否即将终结——而中国是否已经领先一步？在本期节目中，吴恩达将深入剖析“通用人工智能”（AGI）为何沦为营销术",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1PzPwzuEKC",
+    "author": "伏本轩主",
+    "tags": [
+      "企业",
+      "Agent",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 304,
+    "quality": 60,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2026-03-03",
+    "cover": "https://i2.hdslb.com/bfs/archive/1fdb4428f68ce1d9b9ab02c88a72046006eac863.jpg"
+  },
+  {
+    "id": "bili-BV1iBoSYJEU8",
+    "title": "AI教父Hinton多伦多讲座：20万亿参数后，性能仅微增2%，大模型陷入增长停滞",
+    "summary": "AI教父Hinton多伦多讲座：20万亿参数后，性能仅微增2%，大模型陷入增长停滞 伏本轩主 · 2025-03-24 · 7.3 万 次播放 · 26:29 在2月25日，2024年诺贝尔物理学奖得主、被誉为\"AI教父\"的Geoffrey Hinton在多伦多大学举办的一场重要讲座中，明确指出了这一AI行业困境。 \"",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1iBoSYJEU8",
+    "author": "伏本轩主",
+    "tags": [
+      "模型",
+      "企业",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 1,
+    "chars": 332,
+    "quality": 60,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2025-03-24",
+    "cover": "https://i2.hdslb.com/bfs/archive/e4047f8032e10ada4797d42acbc4da804233733f.jpg"
+  },
+  {
+    "id": "bili-BV1UaPmzrESw",
+    "title": "【LLM训练】12分钟一起微调一个开源大模型：用 SFT + LoRA 为模型注入动漫人格",
+    "summary": "【LLM训练】12分钟一起微调一个开源大模型：用 SFT + LoRA 为模型注入动漫人格 认真工作的JIA · 2026-03-09 · 4.3 万 次播放 · 12:15 这期视频，我们用 12 分钟完整跑了一遍大模型的微调流程：通过 SFT + LoRA 给大语言模型注入动漫人格，让模型学会用傲娇、病娇、元气、笨",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1UaPmzrESw",
+    "author": "认真工作的JIA",
+    "tags": [
+      "模型",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 3,
+    "chars": 299,
+    "quality": 60,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2026-03-09",
+    "cover": "https://i0.hdslb.com/bfs/archive/17ecbb6d486323099ee8e9b3d536597f70fe36ca.jpg"
+  },
+  {
     "id": "x-2129962742786277793",
     "title": "MCP 解决了工具调用的统一标准",
     "summary": "比如你让 Agent 做一个视频，你希望马上就能看到做成了什么样子，而不是等半小时以上才看到最终成品视频，这时候想调整已经烧了很多 Token 了。",
@@ -6998,7 +8271,8 @@
     "chars": 1038,
     "quality": 60,
     "crawledAt": "2026-12-07",
-    "publishedAt": "2026-12-07"
+    "publishedAt": "2026-12-07",
+    "cover": "https://pbs.twimg.com/amplify_video_thumb/2129962594601402369/img/mfaQc-7zPDMpUSWR?format=webp&amp;name=large"
   },
   {
     "id": "x-2083749667410727319",
@@ -7015,7 +8289,8 @@
     "chars": 1731,
     "quality": 60,
     "crawledAt": "2026-12-06",
-    "publishedAt": "2026-08-02"
+    "publishedAt": "2026-08-02",
+    "cover": "https://pbs.twimg.com/amplify_video_thumb/2083744791876292608/img/tWEKnM_bdE_nlfYD?format=webp&amp;name=large"
   },
   {
     "id": "x-2069547676849557725",
@@ -7032,7 +8307,8 @@
     "chars": 979,
     "quality": 60,
     "crawledAt": "2026-12-06",
-    "publishedAt": "2026-06-23"
+    "publishedAt": "2026-06-23",
+    "cover": "https://pbs.twimg.com/profile_images/1296667294148382721/9Pr6XrPB_400x400.jpg"
   },
   {
     "id": "x-2125779541952246039",
@@ -7049,7 +8325,8 @@
     "chars": 1738,
     "quality": 60,
     "crawledAt": "2026-12-05",
-    "publishedAt": "2026-11-26"
+    "publishedAt": "2026-11-26",
+    "cover": "https://pbs.twimg.com/amplify_video_thumb/2125775560517570561/img/GDE8h47dSgwy5uSy?format=webp&amp;name=large"
   },
   {
     "id": "x-2116957135661945283",
@@ -7066,7 +8343,8 @@
     "chars": 1432,
     "quality": 60,
     "crawledAt": "2026-12-05",
-    "publishedAt": "2026-11-01"
+    "publishedAt": "2026-11-01",
+    "cover": "https://pbs.twimg.com/media/HWDnuuCaIAA__wa?format=webp&amp;name=large"
   },
   {
     "id": "bili-BV18fdmYPEWU",
@@ -7600,6 +8878,125 @@
     "cover": "https://i0.hdslb.com/bfs/archive/0b3ea8fe4bf02acc2116e018a71a0b080420cd19.jpg"
   },
   {
+    "id": "bili-BV1wnN9eoEHy",
+    "title": "手把手教会你如何写一个优雅的深度学习项目",
+    "summary": "手把手教会你如何写一个优雅的深度学习项目 这里是可无语 · 2025-02-10 · 2.1 万 次播放 · 35:34 合格的炼丹师都这么做 在 B 站观看原视频",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1wnN9eoEHy",
+    "author": "这里是可无语",
+    "tags": [
+      "学习",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 1,
+    "chars": 136,
+    "quality": 59,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2025-02-10",
+    "cover": "https://i0.hdslb.com/bfs/archive/ff990b375aa9e2101deca50365bebe6120e8d32d.jpg"
+  },
+  {
+    "id": "bili-BV1Cand6nEXk",
+    "title": "【2026·中英字幕】吴恩达《AI code review》，AI能生成代码，但怎么让AI靠谱地审代码、找漏洞？",
+    "summary": "【2026·中英字幕】吴恩达《AI code review》，AI能生成代码，但怎么让AI靠谱地审代码、找漏洞？ 半途不而废的程序猿 · 2026-10-26 · 1.5 万 次播放 · 54:8 核心内容： AI 代码审查的边界、最佳实践 上下文对代码评审结果的影响（重点！很多人用 AI 审代码翻车就是缺上下文） 构",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1Cand6nEXk",
+    "author": "半途不而废的程序猿",
+    "tags": [
+      "AI 编程",
+      "Agent",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 264,
+    "quality": 59,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2026-10-26",
+    "cover": "https://i0.hdslb.com/bfs/archive/412aa63e7464b4d8766f4e8f1821d4abf39a4941.jpg"
+  },
+  {
+    "id": "bili-BV1RD421M7xK",
+    "title": "吴恩达《构建你自己的数据库智能体|Building Your Own Database Agent》中英字幕",
+    "summary": "吴恩达《构建你自己的数据库智能体|Building Your Own Database Agent》中英字幕 GPT中英字幕课程资源 · 2024-06-13 · 1.4 万 次播放 · 58:53 https://www.deeplearning.ai/short-courses/building-your-own-",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1RD421M7xK",
+    "author": "GPT中英字幕课程资源",
+    "tags": [
+      "Agent",
+      "AI 编程",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 416,
+    "quality": 59,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2024-06-13",
+    "cover": "https://i2.hdslb.com/bfs/archive/411d09a21bf826a07d4858596740d7309b71b832.jpg"
+  },
+  {
+    "id": "bili-BV19d4y1f7F7",
+    "title": "[中英字幕] 吴恩达、李飞飞探讨以人为本的人工智能",
+    "summary": "[中英字幕] 吴恩达、李飞飞探讨以人为本的人工智能 AInsight · 2023-05-13 · 2.3 万 次播放 · 41:43 今年早些时候，吴恩达与李飞飞教授坐下来讨论人工智能的过去和现状，以及一些仍有待回答的“大胆问题”。 如果您想开始学习 AI，那么由 Stanford Online 和 DeepLear",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV19d4y1f7F7",
+    "author": "AInsight",
+    "tags": [
+      "AI 编程",
+      "视频",
+      "学习"
+    ],
+    "format": "视频",
+    "level": 1,
+    "chars": 386,
+    "quality": 59,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2023-05-13",
+    "cover": "https://i0.hdslb.com/bfs/archive/e6bb80717d58f2c7f38865ea9ea759e4c4e32957.jpg"
+  },
+  {
+    "id": "bili-BV1nvdfYJEDN",
+    "title": "基于MCP+数据库新思路：比RAG更高效的检索方式！",
+    "summary": "基于MCP+数据库新思路：比RAG更高效的检索方式！ AI大模型 · 2025-04-15 · 2.3 万 次播放 · 22:45 MCP干货教程！ 在 B 站观看原视频",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1nvdfYJEDN",
+    "author": "AI大模型_",
+    "tags": [
+      "Agent",
+      "视频",
+      "模型"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 140,
+    "quality": 59,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2025-04-15",
+    "cover": "https://i1.hdslb.com/bfs/archive/9bf9ed8a5a8162b7b27a805eb763433a81a200a2.jpg"
+  },
+  {
+    "id": "bili-BV1ks4y1u7qr",
+    "title": "DeepSpeed-Chat 模型训练实战",
+    "summary": "DeepSpeed-Chat 模型训练实战 大厂算法打工人 · 2023-05-14 · 1.9 万 次播放 · 16:54 https://www.youtube.com/watch?v=RR8E9jy1eWk 转载于：https://www.youtube.com/watch?v=RR8E9jy1eWk，有需要的可",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1ks4y1u7qr",
+    "author": "大厂算法打工人",
+    "tags": [
+      "模型",
+      "AI 编程",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 3,
+    "chars": 383,
+    "quality": 59,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2023-05-14",
+    "cover": "https://i2.hdslb.com/bfs/archive/9d8b3510dbe072d22ef96051a15497a185d5474a.jpg"
+  },
+  {
     "id": "web-18cd3fb0e4dd",
     "title": "高考志愿填报进入AI助理时代：一个AI如何串起升学规划全流程？",
     "summary": "万用户验证、覆盖29省招录库 允中 发自 凹非寺 量子位 | 公众号QbitAI",
@@ -7616,7 +9013,8 @@
     "chars": 6211,
     "quality": 59,
     "crawledAt": "2026-12-07",
-    "publishedAt": "2026-12-07"
+    "publishedAt": "2026-12-07",
+    "cover": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png"
   },
   {
     "id": "x-2125573832039891119",
@@ -7635,7 +9033,8 @@
     "chars": 3102,
     "quality": 59,
     "crawledAt": "2026-12-06",
-    "publishedAt": "2026-11-25"
+    "publishedAt": "2026-11-25",
+    "cover": "https://pbs.twimg.com/amplify_video_thumb/2125573803728314368/img/gVzO7gytGDxmBNa9?format=webp&amp;name=large"
   },
   {
     "id": "x-2098097512544444447",
@@ -7652,7 +9051,8 @@
     "chars": 1061,
     "quality": 59,
     "crawledAt": "2026-12-05",
-    "publishedAt": "2026-09-10"
+    "publishedAt": "2026-09-10",
+    "cover": "https://pbs.twimg.com/card_img/2129426706339631104/P548F0a6?format=jpg&amp;name=medium"
   },
   {
     "id": "bili-BV1y4421F7Hm",
@@ -8064,6 +9464,86 @@
     "cover": "https://i2.hdslb.com/bfs/archive/939ccfed81c38e4e0523d8cf797ff6fb23ac49ef.jpg"
   },
   {
+    "id": "bili-BV16zyhBAETx",
+    "title": "AI大模型应用开发工程师：面试指导（真实面试场景12问-Agent多智能体/Mivus/RAG的准确率和召回率）",
+    "summary": "AI大模型应用开发工程师：面试指导（真实面试场景12问-Agent多智能体/Mivus/RAG的准确率和召回率） 马士兵老师 · 2025-10-30 · 1.4 万 次播放 · 26:0 学员真实面试遇到的12个面试难题，老师一对一电话指导 在 B 站观看原视频",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV16zyhBAETx",
+    "author": "马士兵老师",
+    "tags": [
+      "Agent",
+      "AI 编程",
+      "模型"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 186,
+    "quality": 58,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2025-10-30",
+    "cover": "https://i2.hdslb.com/bfs/archive/a07eb5277d0efc302e6cd270aadeb55ca0984c97.jpg"
+  },
+  {
+    "id": "bili-BV16vgy6HEUX",
+    "title": "全新 Krea 2 Edit identity v1.2 大升级！角色表生成 参考、图像编辑媲美闭源模型",
+    "summary": "全新 Krea 2 Edit identity v1.2 大升级！角色表生成 参考、图像编辑媲美闭源模型 大凯AI · 2026-07-22 · 1.1 万 次播放 · 11:24 本视频由大凯辰光工作室 & 数智研修平台（www.shuzihub.net）整理发布，承接工作流定制、独立软件开发、欢迎独立开发者入驻，已",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV16vgy6HEUX",
+    "author": "大凯AI",
+    "tags": [
+      "图像",
+      "模型",
+      "Agent"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 411,
+    "quality": 58,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2026-07-22",
+    "cover": "https://i0.hdslb.com/bfs/archive/7e212fb72032e568430ef537a6574b0cbeca3ccf.jpg"
+  },
+  {
+    "id": "bili-BV1XCJF6rECF",
+    "title": "单卡5090，10小时预训练+SFT+DPO训练出能聊天、ToolCall的大模型",
+    "summary": "单卡5090，10小时预训练+SFT+DPO训练出能聊天、ToolCall的大模型 AI桐木 · 2026-06-14 · 1.8 万 次播放 · 11:12 大概64M参数，单卡5090，3块钱，从零训出一个能聊天的小模型。Pretrain→SFT→DPO三步走，基于MiniMind开源项目，纯PyTorch零封装。",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1XCJF6rECF",
+    "author": "AI桐木",
+    "tags": [
+      "模型",
+      "视频",
+      "学习"
+    ],
+    "format": "视频",
+    "level": 3,
+    "chars": 225,
+    "quality": 58,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2026-06-14",
+    "cover": "https://i1.hdslb.com/bfs/archive/ef42218ea2158f1cb8d5ce687ff406168b6394fb.jpg"
+  },
+  {
+    "id": "bili-BV1EMX9YQEiE",
+    "title": "自己还能训练大模型？手把手教你自己训练一个电商领域的大模型",
+    "summary": "自己还能训练大模型？手把手教你自己训练一个电商领域的大模型 小北爱滑雪 · 2025-03-01 · 1.7 万 次播放 · 11:28 （该视频暂无文字简介，可直接在站内播放器观看。） 在 B 站观看原视频",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1EMX9YQEiE",
+    "author": "小北爱滑雪",
+    "tags": [
+      "模型",
+      "学习",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 3,
+    "chars": 158,
+    "quality": 58,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2025-03-01",
+    "cover": "https://i2.hdslb.com/bfs/archive/70608338bed48453ad3300870f537e588013757f.jpg"
+  },
+  {
     "id": "x-2124118137671155887",
     "title": "how to write Agent SKILLS that actually work:",
     "summary": "watch the agent fail before you write anything (run it on 3 real tasks with no skill, write down everything it gets wrong. that list is your skill, th",
@@ -8080,7 +9560,8 @@
     "chars": 3234,
     "quality": 58,
     "crawledAt": "2026-12-07",
-    "publishedAt": "2026-11-21"
+    "publishedAt": "2026-11-21",
+    "cover": "https://pbs.twimg.com/profile_images/1578327351544360960/YFpWSWIX_400x400.jpg"
   },
   {
     "id": "x-2129935558189498429",
@@ -8099,7 +9580,8 @@
     "chars": 2823,
     "quality": 58,
     "crawledAt": "2026-12-07",
-    "publishedAt": "2026-12-07"
+    "publishedAt": "2026-12-07",
+    "cover": "https://pbs.twimg.com/amplify_video_thumb/2129935527508054016/img/9PZTPPzjwLcNNwc2?format=webp&amp;name=large"
   },
   {
     "id": "web-83a0658b69c4",
@@ -8118,7 +9600,8 @@
     "chars": 10011,
     "quality": 58,
     "crawledAt": "2026-12-06",
-    "publishedAt": "2026-11-30"
+    "publishedAt": "2026-11-30",
+    "cover": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/ForgottenHidden-TWLIFB-1200x627-1.png"
   },
   {
     "id": "x-2125947339739378081",
@@ -8137,7 +9620,8 @@
     "chars": 2734,
     "quality": 58,
     "crawledAt": "2026-12-06",
-    "publishedAt": "2026-11-26"
+    "publishedAt": "2026-11-26",
+    "cover": "https://pbs.twimg.com/media/HYDh1r7a8AAwOMR?format=webp&amp;name=large"
   },
   {
     "id": "web-cf4c73d79350",
@@ -8154,7 +9638,8 @@
     "chars": 6403,
     "quality": 58,
     "crawledAt": "2026-12-05",
-    "publishedAt": "2026-12-03"
+    "publishedAt": "2026-12-03",
+    "cover": "https://images.ctfassets.net/kftzwdyauwt9/2L72uPoBSjK97itM3XrvHr/8c94fd50ce5f79ed125d5791815b46a7/Intuit-NightFalcon-SEO.png?w=1600&amp;h=900&amp;fit=fill"
   },
   {
     "id": "bili-BV1ANkAYxELX",
@@ -8213,6 +9698,44 @@
     "cover": "https://i1.hdslb.com/bfs/archive/33d916637ae3e4346a25c36714d197ece0dc8e19.png"
   },
   {
+    "id": "bili-BV1s9hR6CE1n",
+    "title": "吴恩达最新访谈：AI最大的机会，普通人比大厂更抓得住",
+    "summary": "吴恩达最新访谈：AI最大的机会，普通人比大厂更抓得住 眼镜搞不懂AI · 2026-09-26 · 2.2 万 次播放 · 34:26 提到的资料可在gong众号【Abner说Ai】回复【12】即可无偿获取 在 B 站观看原视频",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1s9hR6CE1n",
+    "author": "眼镜搞不懂AI",
+    "tags": [
+      "视频"
+    ],
+    "format": "视频",
+    "level": 1,
+    "chars": 168,
+    "quality": 57,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2026-09-26",
+    "cover": "https://i1.hdslb.com/bfs/archive/3c1b0bf2ba3b87fc5ca0d65bc2badc819a77be44.jpg"
+  },
+  {
+    "id": "bili-BV1HS4y1779H",
+    "title": "2022大型纪录片《人工智能历史·赛博工作与新美国梦》",
+    "summary": "2022大型纪录片《人工智能历史·赛博工作与新美国梦》 Python大本营 · 2022-07-20 · 1.0 万 次播放 · 55:17 https://www.youtube.com/watch?v=q6U9mhKAFFA 拓展学习资料《探寻人工智能1·2季全集》未来已来，黑科技降临，杨澜带你探寻人工智能的奇妙：",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1HS4y1779H",
+    "author": "Python大本营",
+    "tags": [
+      "视频",
+      "企业",
+      "学习"
+    ],
+    "format": "视频",
+    "level": 1,
+    "chars": 325,
+    "quality": 57,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2022-07-20",
+    "cover": "https://i0.hdslb.com/bfs/archive/f783f2b0388952a1074b8e8338745efd59a9c148.png"
+  },
+  {
     "id": "x-2080333504446108104",
     "title": "Announcing OpenWorker!",
     "summary": "Ask it to prepare a customer brief, untangle your calendar, draft a report, or triage a Slack alert. It works across your files and everyday tools, pr",
@@ -8229,7 +9752,8 @@
     "chars": 1257,
     "quality": 57,
     "crawledAt": "2026-12-06",
-    "publishedAt": "2026-07-23"
+    "publishedAt": "2026-07-23",
+    "cover": "https://pbs.twimg.com/amplify_video_thumb/2080332687571886080/img/lsEwhZahLuR12r0p?format=webp&amp;name=large"
   },
   {
     "id": "x-2129197875880174051",
@@ -8248,7 +9772,8 @@
     "chars": 2310,
     "quality": 57,
     "crawledAt": "2026-12-06",
-    "publishedAt": "2026-12-05"
+    "publishedAt": "2026-12-05",
+    "cover": "https://pbs.twimg.com/amplify_video_thumb/2129197853402955776/img/1045nWHPzK0JxYFy?format=webp&amp;name=large"
   },
   {
     "id": "x-2128475224190636051",
@@ -8267,7 +9792,8 @@
     "chars": 2418,
     "quality": 57,
     "crawledAt": "2026-12-05",
-    "publishedAt": "2026-12-03"
+    "publishedAt": "2026-12-03",
+    "cover": "https://pbs.twimg.com/media/HYnc76EaYAAI0R8?format=webp&amp;name=large"
   },
   {
     "id": "x-2128118997896077628",
@@ -8286,7 +9812,8 @@
     "chars": 1814,
     "quality": 57,
     "crawledAt": "2026-12-05",
-    "publishedAt": "2026-12-02"
+    "publishedAt": "2026-12-02",
+    "cover": "https://pbs.twimg.com/amplify_video_thumb/2128118967646699520/img/jEk2nifw5n18-qfe?format=webp&amp;name=large"
   },
   {
     "id": "x-2127391137258426469",
@@ -8305,7 +9832,8 @@
     "chars": 1822,
     "quality": 57,
     "crawledAt": "2026-12-05",
-    "publishedAt": "2026-11-30"
+    "publishedAt": "2026-11-30",
+    "cover": "https://pbs.twimg.com/amplify_video_thumb/2127391105104891905/img/4wyF6posKVENJl7Y?format=webp&amp;name=large"
   },
   {
     "id": "x-2130010175675179317",
@@ -8324,7 +9852,8 @@
     "chars": 1395,
     "quality": 56,
     "crawledAt": "2026-12-08",
-    "publishedAt": "2026-12-07"
+    "publishedAt": "2026-12-07",
+    "cover": "https://pbs.twimg.com/profile_images/561086911561736192/6_g58vEs_400x400.jpeg"
   },
   {
     "id": "x-2130021565748429019",
@@ -8379,6 +9908,24 @@
     "quality": 56,
     "crawledAt": "2026-12-08",
     "publishedAt": "2026-11-22"
+  },
+  {
+    "id": "bili-BV1PMkfzcED5",
+    "title": "超多朋友期待的Ai真人短片制作流程来啦！",
+    "summary": "超多朋友期待的Ai真人短片制作流程来啦！ LibTV-Creator · 2026-12-08 · 1.2 万 次播放 · 17:14 超多朋友期待Ai真人短片制作流程来啦！ 希望大家一起加油！ 在 B 站观看原视频",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1PMkfzcED5",
+    "author": "LibTV-Creator",
+    "tags": [
+      "视频"
+    ],
+    "format": "视频",
+    "level": 1,
+    "chars": 162,
+    "quality": 56,
+    "crawledAt": "2026-12-08",
+    "publishedAt": "2026-12-08",
+    "cover": "https://i1.hdslb.com/bfs/archive/dbb575a60ed1bf817ca965b40b54eb178fd403e0.jpg"
   },
   {
     "id": "x-2123783051344011770",
@@ -8964,161 +10511,5 @@
     "crawledAt": "2026-12-08",
     "publishedAt": "2026-03-30",
     "cover": "https://i.ytimg.com/vi/Ll-wk8x3G_g/hqdefault.jpg"
-  },
-  {
-    "id": "wx-82291de60c5b",
-    "title": "实测Midjourney Niji V8，依旧插画审美天花板。",
-    "summary": "嗨大家好！我是阿真！\n\nMidjourney 终于上线了 Niji V8 模型，实测下来确实有实打实的进步。既然我 V6、V7 都写过，V8 自然也不能错过。\n\n首先要说的是，大家不要对 Niji V8 抱有美感提升以外的过多期待，带着这个心态继续看下去就心平气和了哈哈哈。\n\n经常有朋友问我到底该怎",
-    "source": "微信公众号",
-    "sourceUrl": "https://mp.weixin.qq.com/s/4N9WfTqWBGI-rje99BnPGQ",
-    "author": "阿真",
-    "tags": [
-      "Agent",
-      "RAG",
-      "提示词"
-    ],
-    "format": "图文",
-    "level": 2,
-    "chars": 35933,
-    "quality": 78,
-    "crawledAt": "2026-12-08",
-    "publishedAt": "2026-12-02",
-    "_type": "wechat"
-  },
-  {
-    "id": "wx-e4e604811e15",
-    "title": "分享6个快速学习陌生领域的新技巧，黎曼猜想我都能看懂了。",
-    "summary": "这两天应该没有人没看过黎曼猜想被攻克的消息吧，\n\n前情提要一下，11 月 20 号，Anthropic数学家 Alpöge放出一份证明，说自己和Claude合作攻克了黎曼猜想。\n\n只隔了一天，Lean和Mathlib社区就发联合声明正式背书。\n\n确认是真的。\n\n但离谱的地方来了。\n\nAlpöge交出",
-    "source": "微信公众号",
-    "sourceUrl": "https://mp.weixin.qq.com/s/AOzbkjSG4LitswF8F2EzOA",
-    "author": "AI沃茨",
-    "tags": [
-      "提示词"
-    ],
-    "format": "图文",
-    "level": 2,
-    "chars": 5641,
-    "quality": 64,
-    "crawledAt": "2026-12-08",
-    "publishedAt": "2026-11-26",
-    "_type": "wechat"
-  },
-  {
-    "id": "wx-a40dcaaf0471",
-    "title": "横评Step5、GLM-5.4、DeepSeek V4.1 Flash，究竟谁更强？",
-    "summary": "大家好，我是冷逸。\n\n还记得上周爆火的HungerG吗？今天正式揭晓答案，原来是阶跃星辰的Step 5。\n\n两个月前，他们发布了Step 5 Preview，今天是Step 5的正式版。\n\n一句话认识这个模型：依旧是MoE稀疏架构，1M上下文，原生多模态，支持文/图/视频输入，最大输出64K tok",
-    "source": "微信公众号",
-    "sourceUrl": "https://mp.weixin.qq.com/s/A_73w8wuxoKKjRC8LtVadQ",
-    "author": "冷逸",
-    "tags": [
-      "Agent",
-      "提示词"
-    ],
-    "format": "图文",
-    "level": 2,
-    "chars": 4868,
-    "quality": 64,
-    "crawledAt": "2026-12-08",
-    "publishedAt": "2026-12-01",
-    "_type": "wechat"
-  },
-  {
-    "id": "wx-9cb7ce7c9b2c",
-    "title": "Seed Audio 1.5 最懂视频的声音模型",
-    "summary": "半年之前，Seed Audio 1.0 横空出世，这是人类第一次将声音赋予智能，当时我对它的评价是「声音模型的 Seedance 时刻」。\n\n这个模型可以根据你的想象，生成一切你所需要的声音，包括角色对白、情绪演绎、空间环境声、动作音效与背景配乐。\n\n但声音看不见摸不着，要用好这个模型，需要学会一套",
-    "source": "微信公众号",
-    "sourceUrl": "https://mp.weixin.qq.com/s/BF8F5DPEjKmxNdiMpfZh7w",
-    "author": "橘AI",
-    "tags": [
-      "Agent",
-      "提示词",
-      "语音"
-    ],
-    "format": "图文",
-    "level": 2,
-    "chars": 4390,
-    "quality": 63,
-    "crawledAt": "2026-12-08",
-    "publishedAt": "2026-12-01",
-    "_type": "wechat"
-  },
-  {
-    "id": "wx-74fcadc92ffc",
-    "title": "当智能越来越便宜，企业手里什么东西会越来越值钱？从行业经验到商业定价权【AIE观察07】",
-    "summary": "写在前面\n\n企业经营中有一个长期存在的矛盾：越有价值的经验，往往越难复制。一个老师傅能解决整条产线的难题，一个老销售能听出客户的真实需求，一个经营多年的老板知道什么订单能接、什么钱不能赚。可这些能力很难传给新人，更难复制到一百家门店、一千个客户身上。\n\nAI 正在改变这种限制。从美妆、传统制造到跨境",
-    "source": "微信公众号",
-    "sourceUrl": "https://mp.weixin.qq.com/s/BxTyrAsDvOOqze4b3aQTNQ",
-    "author": "iaiuse",
-    "tags": [
-      "Agent",
-      "大模型",
-      "AI 编程"
-    ],
-    "format": "图文",
-    "level": 2,
-    "chars": 15667,
-    "quality": 73,
-    "crawledAt": "2026-12-08",
-    "publishedAt": "2026-12-03",
-    "_type": "wechat"
-  },
-  {
-    "id": "wx-cb622c0b7b98",
-    "title": "后 AI 时代最重要的问题",
-    "summary": "（全文约8000字，读完大约需要15~30分钟）\n\n当人工智能（AI）在生产端大规模取代人类劳动后，整个社会应该如何看待人的价值？\n\n这个问题听上去像一句书斋里的哲学清谈，但只要顺着现实往下稍作推演，很快就会撞上千家万户的饭碗与迫在眉睫的抉择，最终变成一道决定财富与尊严如何分配的政经必答题。\n\n如果",
-    "source": "微信公众号",
-    "sourceUrl": "https://mp.weixin.qq.com/s/Cx4glqRTxpIbUv6MiAA-9w",
-    "author": "冯骥",
-    "tags": [
-      "提示词",
-      "大模型",
-      "AI 编程"
-    ],
-    "format": "图文",
-    "level": 2,
-    "chars": 9540,
-    "quality": 67,
-    "crawledAt": "2026-12-08",
-    "publishedAt": "2026-11-27",
-    "_type": "wechat"
-  },
-  {
-    "id": "wx-7a49530098c8",
-    "title": "模型越来越便宜，为什么企业AI账单反而越来越贵？Agent时代，钱到底该花在哪里？【AIE观察03】",
-    "summary": "写在前面\n\n过去企业早把架构打磨到了极致：程序挂了就地重启，数据库按活跃规格养着，接口返回成功码就算完事。可一旦把 Agent 放进这套老地基，很快发现越顺手的第一反应，往往埋着最贵的学费。\n\n公司的 K8s，接不住会过夜的 Agent；真正拉开差距的，是沙箱快照、存储分层、网关粘性和越降越贵的推理",
-    "source": "微信公众号",
-    "sourceUrl": "https://mp.weixin.qq.com/s/Gl1suADz5Nonb9NYjZHK9g",
-    "author": "iaiuse",
-    "tags": [
-      "Agent",
-      "提示词",
-      "大模型"
-    ],
-    "format": "图文",
-    "level": 2,
-    "chars": 14336,
-    "quality": 71,
-    "crawledAt": "2026-12-08",
-    "publishedAt": "2026-11-30",
-    "_type": "wechat"
-  },
-  {
-    "id": "wx-aa64a82ee7a9",
-    "title": "公开1个能给你任何常用Agent装上AI视频工作流的新技巧",
-    "summary": "我发现一个痛点，\n\n不少Agent都自带视频生成能力，Muse能生，Grok Bot也能生。\n\n但真的很少有人提这件事，或者说要整一个工作流出来。我用了一阵子之后理解了原因。在这俩 Agent里生视频，感觉就像临时接了一个接口。你说一句话，它给你一段片子，然后就没了。\n\n想传一张参考图让它照着来？想",
-    "source": "微信公众号",
-    "sourceUrl": "https://mp.weixin.qq.com/s/MYpWpRwIcpOjBiaUeauQbA",
-    "author": "AI沃茨",
-    "tags": [
-      "Agent",
-      "提示词"
-    ],
-    "format": "图文",
-    "level": 2,
-    "chars": 3227,
-    "quality": 62,
-    "crawledAt": "2026-12-08",
-    "publishedAt": "2026-11-30",
-    "_type": "wechat"
   }
 ]

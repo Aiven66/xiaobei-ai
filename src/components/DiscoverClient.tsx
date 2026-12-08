@@ -60,6 +60,9 @@ export function DiscoverClient() {
   const toggleTag = (tag: string) =>
     setActiveTags((prev) => (prev.includes(tag) ? prev.filter((t) => t !== tag) : [...prev, tag]));
 
+  // 延迟记录已读，避免点击瞬间触发重排造成页面跳变
+  const scheduleView = (id: string) => setTimeout(() => recordView(id), 700);
+
   const profile = useMemo(() => {
     const level = done.size < 6 ? 1 : done.size < 24 ? 2 : 3;
     return {
@@ -72,7 +75,7 @@ export function DiscoverClient() {
     };
   }, [interests, activeTags, done, seen, saved, favorites, hidden, seed]);
 
-  const items = useMemo(() => discoverFeed(profile, 600), [profile]);
+  const items = useMemo(() => discoverFeed(profile, 800), [profile]);
 
   const counts = useMemo(
     () => ({ video: items.filter((i) => isVideo(i.format, i.id)).length, article: items.filter((i) => !isVideo(i.format, i.id)).length }),
@@ -288,7 +291,7 @@ export function DiscoverClient() {
                     className="group relative mb-4 flex break-inside-avoid flex-col overflow-hidden rounded-lg border border-line/[0.1] bg-panel/40 transition-all duration-300 hover:-translate-y-0.5 hover:border-line/25"
                   >
                     {video && (
-                      <Link href={item.href} onClick={() => recordView(item.id)} className="relative block aspect-video overflow-hidden bg-[#0b0c0d]">
+                      <Link href={item.href} onClick={() => scheduleView(item.id)} className="relative block aspect-video overflow-hidden bg-[#0b0c0d]">
                         <div className="absolute inset-0 grid place-items-center bg-gradient-to-br from-[#1a1c20] to-[#0b0c0d]">
                           <Film size={26} className="text-muted/25" />
                         </div>
@@ -312,6 +315,39 @@ export function DiscoverClient() {
                         </span>
                       </Link>
                     )}
+                    {!video && (
+                      <Link href={item.href} onClick={() => scheduleView(item.id)} className="relative block aspect-[16/9] overflow-hidden">
+                        <div className="absolute inset-0 overflow-hidden bg-gradient-to-br from-[#22252a] via-[#16181b] to-[#0b0c0d]">
+                          <div className="absolute -right-8 -top-10 h-40 w-40 rounded-full bg-accent/15 blur-2xl" />
+                          <div className="absolute -left-6 bottom-0 h-32 w-32 rounded-full bg-[#3D6B5B]/20 blur-2xl" />
+                          <span className="mono absolute left-4 top-3 text-[9px] uppercase tracking-[0.18em] text-white/40">{item.source}</span>
+                          <span className="absolute inset-0 grid place-items-center font-display text-[62px] leading-none text-white/[0.16]">
+                            {item.title.trim().slice(0, 1)}
+                          </span>
+                          <span className="mono absolute bottom-3 right-4 text-[8.5px] uppercase tracking-[0.16em] text-white/30">
+                            READ · {item.readMinutes} MIN
+                          </span>
+                          <span className="absolute bottom-3 left-4 flex gap-1">
+                            {item.tags.slice(0, 2).map((t) => (
+                              <span key={t} className="rounded-full border border-white/10 px-2 py-0.5 text-[8.5px] text-white/40">{t}</span>
+                            ))}
+                          </span>
+                        </div>
+                        {item.cover && (
+                          <img
+                            src={item.cover}
+                            alt=""
+                            loading="lazy"
+                            referrerPolicy="no-referrer"
+                            onError={(e) => { e.currentTarget.style.opacity = "0"; }}
+                            className="relative h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.03]"
+                          />
+                        )}
+                        <span className="absolute left-2.5 top-2.5 inline-flex items-center gap-1 rounded-full bg-black/55 px-2 py-0.5 text-[9px] text-white/85 backdrop-blur">
+                          <BookOpen size={9} /> {pick({ zh: "图文", en: "Read" })}
+                        </span>
+                      </Link>
+                    )}
 
                     <div className="flex min-w-0 flex-1 flex-col p-4 sm:p-5">
                       <div className="mono flex flex-wrap items-center gap-x-2 text-[9px] uppercase tracking-[0.12em] text-muted/45">
@@ -331,7 +367,7 @@ export function DiscoverClient() {
 
                       <Link
                         href={item.href}
-                        onClick={() => recordView(item.id)}
+                        onClick={() => scheduleView(item.id)}
                         className={`mt-2.5 line-clamp-3 font-display tracking-[-0.01em] text-ink transition-colors group-hover:text-accent ${
                           video ? "text-[19px] leading-[1.28]" : "text-[20px] leading-[1.24]"
                         }`}
@@ -353,7 +389,7 @@ export function DiscoverClient() {
                         <div className="mt-3 flex items-center gap-1.5">
                           <Link
                             href={item.href}
-                            onClick={() => recordView(item.id)}
+                            onClick={() => scheduleView(item.id)}
                             className="inline-flex items-center gap-1 rounded-full bg-accent px-3 py-1.5 text-[10.5px] font-medium text-[#140c07] transition-transform hover:translate-x-0.5"
                           >
                             {video ? pick({ zh: "立即观看", en: "Watch" }) : pick({ zh: "去读", en: "Read" })}

@@ -1,0 +1,6 @@
+{
+  "id": "bili-BV1HeZNYMEyf",
+  "title": "【吴恩达】手把手教你构建《自主式RAG》（附课件代码）：Building Agentic RAG with LlamaIndex——大模型/LLM/Llama",
+  "content": "# 【吴恩达】手把手教你构建《自主式RAG》（附课件代码）：Building Agentic RAG with LlamaIndex——大模型/LLM/Llama\n\n> 吴恩达机器学习 · 2025-03-27 · 1.2 万 次播放 · 44:46\n\n1. 构建代理型RAG的最简形式——路由查询引擎 功能描述：根据用户查询，路由查询引擎将从两个子引擎（问答引擎或摘要引擎）中选择其一，对单个文档执行检索与生成。 2. 为路由代理添加工具调用功能 实现逻辑：通过大型语言模型（LLM），不仅选择需执行的功能（如问答或摘要），还能推断需传递给该功能的参数（如关键词、范围限制等）。 3. 构建研究助手代理 核心特性：与单次工具调用不同，该代理可基于多步推理动态选择工具（如先检索资料再分析数据），实现复杂任务的分阶段处理。 4. 构建多文档代理 扩展能力：在研究助\n\n[在 B 站观看原视频](https://www.bilibili.com/video/BV1HeZNYMEyf)",
+  "sourceUrl": "https://www.bilibili.com/video/BV1HeZNYMEyf"
+}
