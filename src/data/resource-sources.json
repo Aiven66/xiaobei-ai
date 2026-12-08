@@ -171,9 +171,9 @@
     "id": "bilibili-ai",
     "name": "B 站 · AI 学习",
     "type": "bilibili",
-    "url": "大模型 教程,AI Agent 开发,AI 编程 实战,AI 绘画 教程,提示词 教程,RAG 检索增强",
+    "url": "大模型 教程,AI Agent 开发,AI 编程 实战,AI 绘画 教程,提示词 教程,RAG 检索增强,LangChain 教程,ComfyUI 教程,机器学习 入门,深度学习 入门,Claude Code 教程,AI 工具 使用",
     "enabled": true,
-    "limit": 12
+    "limit": 40
   },
   {
     "id": "zhihu-ai",

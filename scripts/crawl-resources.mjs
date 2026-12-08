@@ -292,7 +292,7 @@ function isLearningWorthy(item) {
   return true;
 }
 
-function buildResource({ id, title, content, source, sourceUrl, author, publishedAt, type, boost = 0, format }) {
+function buildResource({ id, title, content, source, sourceUrl, author, publishedAt, type, boost = 0, format, cover }) {
   const body = normalizeText(content).slice(0, MAX_CHARS);
   const safeTitle = plain(title).slice(0, 120) || "未命名资源";
   return {
@@ -309,6 +309,7 @@ function buildResource({ id, title, content, source, sourceUrl, author, publishe
     quality: qualityScore(safeTitle, body, source, boost),
     crawledAt: today,
     publishedAt: publishedAt || null,
+    ...(cover ? { cover } : {}),
     _type: type,
     _content: body,
   };
@@ -693,6 +694,7 @@ async function crawlBilibili(source, existingUrls) {
           type: "bilibili",
           format: "视频",
           boost: playBoost(v.play, v.favorites) + 12,
+          cover: v.pic ? `https:${String(v.pic).replace(/^http:/, "")}` : undefined,
         }),
       );
       await sleep(120);

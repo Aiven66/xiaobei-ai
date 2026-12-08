@@ -14,6 +14,7 @@ export interface Resource {
   quality: number;
   crawledAt: string;
   publishedAt: string | null;
+  cover?: string;
 }
 
 export const resources = raw as Resource[];
