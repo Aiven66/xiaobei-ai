@@ -1,0 +1,6 @@
+{
+  "id": "bili-BV1cM4y187Xc",
+  "title": "图像分类模型部署-Pytorch转ONNX",
+  "content": "# 图像分类模型部署-Pytorch转ONNX\n\n> 同济子豪兄 · 2023-05-10 · 9.6 万 次播放 · 16:41\n\n两天搞定图像分类毕业设计 代码教程：https://github.com/TommyZihao/TrainCustomDataset 前面的视频中，我们已构建了自己的30类图像分类数据集，用Pytorch迁移学习训练得到自己的图像分类模型。但原生Pytorch模型的推理预测速度慢，且无法完美兼容适配在各种终端硬件设备上。 本讲视频，分别演示将Pytorch模型库预训练ImageNet模型，和自己训练得到的水果分类模型，转换为机器学习通用中间格式ONNX，为后续ONNX Runtime、TensorR\n\n[在 B 站观看原视频](https://www.bilibili.com/video/BV1cM4y187Xc)",
+  "sourceUrl": "https://www.bilibili.com/video/BV1cM4y187Xc"
+}

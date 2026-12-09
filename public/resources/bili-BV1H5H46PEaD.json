@@ -1,0 +1,6 @@
+{
+  "id": "bili-BV1H5H46PEaD",
+  "title": "【经典大模型论文导读】Qwen技术演进：从Qwen2.5到Qwen3.5",
+  "content": "# 【经典大模型论文导读】Qwen技术演进：从Qwen2.5到Qwen3.5\n\n> AVCLab · 2026-10-05 · 1.2 万 次播放 · 31:57\n\n本视频围绕 Qwen 系列大模型的技术演进，从基础模型类型与 Transformer 核心组件出发，系统梳理 Qwen2.5、Qwen3、Qwen3-Next、Qwen3-VL 与 Qwen3.5 Agent 的架构及训练思路，并结合 LoRA 微调实验说明大模型的高效适配流程。 【主要内容】 • Dense 与 MoE、Base / Instruct / Thinking 等基础概念 • GQA、MQA、RoPE、SwiGLU、Pre-RMSNorm 等关键组件 • Qwen2.5 的预训练、后训练及\n\n[在 B 站观看原视频](https://www.bilibili.com/video/BV1H5H46PEaD)",
+  "sourceUrl": "https://www.bilibili.com/video/BV1H5H46PEaD"
+}

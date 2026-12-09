@@ -1,0 +1,6 @@
+{
+  "id": "bili-BV1ifVU6PEj1",
+  "title": "Harness 工程实践 | 纯Python手搓生产级Agent系统,告别LangChain｜大模型Agent面试必备",
+  "content": "# Harness 工程实践 | 纯Python手搓生产级Agent系统,告别LangChain｜大模型Agent面试必备\n\n> Hi_王汉三 · 2026-05-31 · 1.7 万 次播放 · 20:41\n\n还在用 LangChain、LangGraph 调框架跑 demo?这期我从零手写了一个生产级架构的复杂 Agent 系统——Praxis,纯 Python,不依赖任何现成框架。我的目的不是把 demo 跑起来,而是真正吃透 Harness 工程——也就是\"驾驭大模型的那一整套载体\"到底是怎么运转的。整个骨架我全部自己实现了一遍:从 ReAct 循环、工具系统、MCP 接入,到 Skills 渐进式披露、上下文压缩、子智能体隔离,再到 Web 实时可视化——把平时看不见摸不着的上下文工程,直接做到肉眼可见\n\n[在 B 站观看原视频](https://www.bilibili.com/video/BV1ifVU6PEj1)",
+  "sourceUrl": "https://www.bilibili.com/video/BV1ifVU6PEj1"
+}

@@ -1,0 +1,6 @@
+{
+  "id": "bili-BV1TSg7zuEqR",
+  "title": "Agent 的概念、原理与构建模式 —— 从零打造一个简化版的 Claude Code",
+  "content": "# Agent 的概念、原理与构建模式 —— 从零打造一个简化版的 Claude Code\n\n> 马克的技术工作坊 · 2025-07-22 · 62 万 次播放 · 28:7\n\nAgent 的概念、原理与构建模式 —— 从零打造一个简化版的 Claude Code 我们将以 ReAct 和 Plan-And-Execute 这两种模式为例，为大家讲解 Agent 的概念、原理与构建模式，并在这个过程中为大家演示如何从零打造一个简化版的 Claude Code，让大家彻底明白 Agent 是如何运作的。 时间轴： 00:00 视频内容介绍 00:33 什么是 Agent 03:43 ReAct 模式的运行流程 05:27 ReAct 模式的实现原理 10:49 动手实现一个\n\n[在 B 站观看原视频](https://www.bilibili.com/video/BV1TSg7zuEqR)",
+  "sourceUrl": "https://www.bilibili.com/video/BV1TSg7zuEqR"
+}

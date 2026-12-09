@@ -1,0 +1,6 @@
+{
+  "id": "bili-BV1vThYz1Ef7",
+  "title": "[大模型面试] 主流LLM为何选用MoE架构? MoE相较Dense的核心优点? LLM不可能三角",
+  "content": "# [大模型面试] 主流LLM为何选用MoE架构? MoE相较Dense的核心优点? LLM不可能三角\n\n> EZ-Encoder · 2025-08-30 · 4.2 万 次播放 · 27:27\n\n🎯 MOE模型架构详解 | 面试必备知识点 在这个视频中，我将为大家深入讲解Mixture of Experts (MOE)模型的架构原理，这是当前大模型面试中的热门话题。从DeepSeek V3的火爆到Google Switch Transformer的经典实现，MOE架构正在重塑大语言模型的发展方向。 📚 本视频涵盖内容： • MOE模型的基本概念和架构原理 • Sparse模型 vs Dense模型的区别 • MOE解决的核心问题：不可能三角 • 实验数据对比：MOE的性能优势 • 技术细节：F\n\n[在 B 站观看原视频](https://www.bilibili.com/video/BV1vThYz1Ef7)",
+  "sourceUrl": "https://www.bilibili.com/video/BV1vThYz1Ef7"
+}
