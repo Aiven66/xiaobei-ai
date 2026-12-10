@@ -1,0 +1,6 @@
+{
+  "id": "bili-BV1gwcAzkEhw",
+  "title": "Claude Code Agent Teams上手指南+项目实测",
+  "content": "# Claude Code Agent Teams上手指南+项目实测\n\n> 程序员阿江-Relakkes · 2026-02-08 · 3.7 万 次播放 · 10:7\n\n用Claude Code干复杂任务总碰到三个问题： 上下文越来越长开始遗忘、任务只能串行效率低、单Agent视角单一容易漏检。 Claude官方发布的Agent Teams功能正好解决这些痛点 一个Team Lead拆任务，多个Teammate并行执行，还能互相通信协调。 本期视频从核心概念、使用场景、底层架构到真实项目实战，带你完整搞懂Agent Teams的正确打开方式。\n\n[在 B 站观看原视频](https://www.bilibili.com/video/BV1gwcAzkEhw)",
+  "sourceUrl": "https://www.bilibili.com/video/BV1gwcAzkEhw"
+}

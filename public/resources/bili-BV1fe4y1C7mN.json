@@ -1,0 +1,6 @@
+{
+  "id": "bili-BV1fe4y1C7mN",
+  "title": "CAM可解释性论文精读：Learning Deep Features for Discriminative Localization",
+  "content": "# CAM可解释性论文精读：Learning Deep Features for Discriminative Localization\n\n> 同济子豪兄 · 2022-09-13 · 3.6 万 次播放 · 50:15\n\n同济子豪兄可解释人工智能公开课，包含人工智能可解释性分析、显著性分析领域的综述导论、经典论文精读、代码实战、前沿讲座。 Learning Deep Features for Discriminative Localization, CVPR2016 通过全局平均池化（GAP）层，获得指定类别对最后一层卷积层输出的每个特征图Channel的权重，进而计算CAM类激活热力图，展示指定类别在原图上重点关注的特征区域。并巧妙用图像分类实现弱监督定位。 打破深度学习的黑箱子，让人工智能展示自己的“注意力”和“学到的\n\n[在 B 站观看原视频](https://www.bilibili.com/video/BV1fe4y1C7mN)",
+  "sourceUrl": "https://www.bilibili.com/video/BV1fe4y1C7mN"
+}

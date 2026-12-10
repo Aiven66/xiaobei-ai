@@ -1,0 +1,6 @@
+{
+  "id": "bili-BV11N411y7dT",
+  "title": "手把手带你实现：基于Langchain和chatglm-6b构建本地知识库的自动问答应用",
+  "content": "# 手把手带你实现：基于Langchain和chatglm-6b构建本地知识库的自动问答应用\n\n> 二次元的Datawhale · 2023-05-26 · 6.7 万 次播放 · 54:17\n\n手把手带你实现基于LangChain和ChatGLM-6B的针对本地知识库的自动问答应用，做一个属于你的ChatGPT应用 【分享嘉宾】 颜鑫：Datawhale成员 【内容大纲】 1、应用背景与需求，技术路线选型 2、LangChain及ChatGLM简介 3、应用逻辑及关键代码分析 4、代码实操，部署指南 【开源地址】 https://github.com/thomas-yanxin/LangChain-ChatGLM-Webui\n\n[在 B 站观看原视频](https://www.bilibili.com/video/BV11N411y7dT)",
+  "sourceUrl": "https://www.bilibili.com/video/BV11N411y7dT"
+}

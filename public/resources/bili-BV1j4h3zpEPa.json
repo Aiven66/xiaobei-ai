@@ -1,0 +1,6 @@
+{
+  "id": "bili-BV1j4h3zpEPa",
+  "title": "【Anthropic官方分享】Prompt提示词工程技巧分享",
+  "content": "# 【Anthropic官方分享】Prompt提示词工程技巧分享\n\n> 请叫我AI学委 · 2025-08-03 · 1.7 万 次播放 · 24:53\n\n一、 理念转变：从对话到任务指令 挑战： 简单的、对话式的指令往往导致模型产生误解（如将车祸报告理解为滑雪事故），输出结果不稳定、不自信，难以用于自动化流程。 目标： 构建一个“一次性成功”的提示词（Prompt），让模型在单次API调用中，就能精准、可靠地完成任务，并返回结构化的数据。 二、 优质提示词的黄金结构 (Anatomy of a Great Prompt) 一个高质量的提示词如同一个完整的任务简报，应遵循特定的结构，以确保模型能最大限度地理解并执行任务。 在任务开始前，为模型清晰地定义其角色\n\n[在 B 站观看原视频](https://www.bilibili.com/video/BV1j4h3zpEPa)",
+  "sourceUrl": "https://www.bilibili.com/video/BV1j4h3zpEPa"
+}

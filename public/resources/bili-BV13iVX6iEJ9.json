@@ -1,0 +1,6 @@
+{
+  "id": "bili-BV13iVX6iEJ9",
+  "title": "大模型训练全链路拆解：预训练→SFT→RLHF→量化蒸馏，手写代码跑通端侧部署！",
+  "content": "# 大模型训练全链路拆解：预训练→SFT→RLHF→量化蒸馏，手写代码跑通端侧部署！\n\n> Agent实战笔记 · 2026-06-04 · 1.0 万 次播放 · 47:52\n\n一键三连 +助理老师 lujing017 免费领取大模型学习资料！ 大模型训练真不是“调参玄学”！这期手把手拆解从随机初始化→预训练→SFT→RLHF→量化蒸馏的全链路，用可跑代码+动态流程图讲清：为什么预训练=高级文字接龙？SFT如何注入领域知识？RLHF奖励模型怎么建？手机端部署靠哪几步“减肥”？顺带厘清LoRA微调、开源/闭源本质差异，拒绝概念搬运，只留硬核落地逻辑。文末附完整训练流程图PDF+Colab实操链接。大模型 AI模型 RAG\n\n[在 B 站观看原视频](https://www.bilibili.com/video/BV13iVX6iEJ9)",
+  "sourceUrl": "https://www.bilibili.com/video/BV13iVX6iEJ9"
+}

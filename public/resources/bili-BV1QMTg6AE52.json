@@ -1,0 +1,6 @@
+{
+  "id": "bili-BV1QMTg6AE52",
+  "title": "超细致Agent评估全流程讲解及面试真题解析",
+  "content": "# 超细致Agent评估全流程讲解及面试真题解析\n\n> 不转到大模型不改名 · 2026-06-29 · 1.9 万 次播放 · 41:21\n\nAgent性能评估，无需强调，是大模型开发行业几乎必考的内容。 本篇视频笔记参考了3本书籍+1篇论文，总结了Agent开发性能评测问题。 整理思路为：将评测内容贯穿于整个Agent开发的整个生命周期： 从模型选型 - 开发中组件测试，集成测试-流水线测试 - 上线后的监控 这些阶段，讲解Agent评估应该如何做。 笔记覆盖了超过15+个面试真题，结合面试真题讲解。 看完视频和笔记，你能够： 1.掌握科学，标准的Agent评估方法和理论，掌握EDD(Evaluation Drive Developmen\n\n[在 B 站观看原视频](https://www.bilibili.com/video/BV1QMTg6AE52)",
+  "sourceUrl": "https://www.bilibili.com/video/BV1QMTg6AE52"
+}
