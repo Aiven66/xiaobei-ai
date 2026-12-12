@@ -456,6 +456,25 @@
     "publishedAt": null
   },
   {
+    "id": "web-e1ef4f5d509e",
+    "title": "每月花几千块订阅全球 12 家 AI：2026 大模型年终实测盘点，附避坑攻略 - 少数派",
+    "summary": "Matrix 首页推荐Matrix 是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选 Matrix 最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点，少数派仅对标题和排版略作修改。AI 辅助创作声明：本文封面图由 GPT 生成；正文写作过程中使用了 Gemin",
+    "source": "少数派",
+    "sourceUrl": "https://sspai.com/post/120297",
+    "author": "少数派",
+    "tags": [
+      "模型",
+      "AI 编程",
+      "企业"
+    ],
+    "format": "案例",
+    "level": 3,
+    "chars": 14607,
+    "quality": 73,
+    "crawledAt": "2026-12-12",
+    "publishedAt": "2026-12-12"
+  },
+  {
     "id": "wx-74fcadc92ffc",
     "title": "当智能越来越便宜，企业手里什么东西会越来越值钱？从行业经验到商业定价权【AIE观察07】",
     "summary": "写在前面\n\n企业经营中有一个长期存在的矛盾：越有价值的经验，往往越难复制。一个老师傅能解决整条产线的难题，一个老销售能听出客户的真实需求，一个经营多年的老板知道什么订单能接、什么钱不能赚。可这些能力很难传给新人，更难复制到一百家门店、一千个客户身上。\n\nAI 正在改变这种限制。从美妆、传统制造到跨境",
@@ -2372,6 +2391,46 @@
     "publishedAt": null
   },
   {
+    "id": "bili-BV1AW421N7Y1",
+    "title": "全网最强 AI 视频去马赛克教程！跟破格子说再见！JavPlayer+TG-PLUS 最细上手指南",
+    "summary": "全网最强 AI 视频去马赛克教程！跟破格子说再见！JavPlayer+TG-PLUS 最细上手指南 那个牧之 · 2024-02-22 · 28 万 次播放 · 11:54 马赛克的技术原理决定了图像一旦被打上码，就不可能恢复到原本的样子，但 AI 的出现，让人们终于有机会跟视频马赛克说再见 这是你能找到的最详细的 J",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1AW421N7Y1",
+    "author": "那个牧之",
+    "tags": [
+      "学习",
+      "视频",
+      "AI 编程"
+    ],
+    "format": "视频",
+    "level": 3,
+    "chars": 349,
+    "quality": 65,
+    "crawledAt": "2026-12-12",
+    "publishedAt": "2024-02-22",
+    "cover": "https://i2.hdslb.com/bfs/archive/5c9019a61fa784f6726e6a87ff4c4ea7d287d142.jpg"
+  },
+  {
+    "id": "bili-BV1AL4y1Y7gu",
+    "title": "【完结】73 - 课程总结和进阶学习【动手学深度学习v2】",
+    "summary": "【完结】73 - 课程总结和进阶学习【动手学深度学习v2】 跟李沐学AI · 2021-08-25 · 58 万 次播放 · 27:55 动手学深度学习 v2 - 从零开始介绍深度学习算法和代码实现 课程主页：https://courses.d2l.ai/zh-v2/ 教材：https://zh-v2.d2l.ai/ ",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1AL4y1Y7gu",
+    "author": "跟李沐学AI",
+    "tags": [
+      "学习",
+      "AI 编程",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 3,
+    "chars": 224,
+    "quality": 65,
+    "crawledAt": "2026-12-12",
+    "publishedAt": "2021-08-25",
+    "cover": "https://i2.hdslb.com/bfs/archive/bf4efc4f5181bf8ee3c9f29b6011fe0ab8b102ae.jpg"
+  },
+  {
     "id": "bili-BV1ab42187er",
     "title": "ComfyUI“不好用”？这期视频，帮你找到最正确的入门姿势！全面掌握高清修复+重绘+LoRA+ControlNet，无缝丝滑上手SD Comfy UI教程",
     "summary": "ComfyUI“不好用”？这期视频，帮你找到最正确的入门姿势！全面掌握高清修复+重绘+LoRA+ControlNet，无缝丝滑上手SD Comfy UI教程 Nenly同学 · 2024-05-06 · 47 万 次播放 · 37:9 如果你之前用过ComfyUI，却因为它那复杂的节点操作方式和工作流逻辑被“劝退”过，",
@@ -3255,6 +3314,25 @@
     "quality": 65,
     "crawledAt": "2026-12-05",
     "publishedAt": null
+  },
+  {
+    "id": "bili-BV1S5miBvEsu",
+    "title": "Token 到底是什么？—— 揭秘大模型背后的“文字压缩术”",
+    "summary": "Token 到底是什么？—— 揭秘大模型背后的“文字压缩术” 马克的技术工作坊 · 2025-12-14 · 30 万 次播放 · 10:32 Token 到底是什么？—— 揭秘大模型背后的“文字压缩术” token tokenizer llm ai chatgpt bpe contextwindow transfor",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1S5miBvEsu",
+    "author": "马克的技术工作坊",
+    "tags": [
+      "模型",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 3,
+    "chars": 384,
+    "quality": 64,
+    "crawledAt": "2026-12-12",
+    "publishedAt": "2025-12-14",
+    "cover": "https://i1.hdslb.com/bfs/archive/90d448ee2f3dd419cbc9a201c11b60c9c09f3f7f.jpg"
   },
   {
     "id": "bili-BV1uronYREWR",
@@ -4352,6 +4430,123 @@
     "crawledAt": "2026-12-05",
     "publishedAt": "2026-10-11",
     "cover": "https://pbs.twimg.com/profile_images/1296667294148382721/9Pr6XrPB_400x400.jpg"
+  },
+  {
+    "id": "bili-BV1GPYj6nEo3",
+    "title": "【怒烧50万积分最全AI白模教程】AI视频版本答案GPT-6 Astra x Blender！最细AI白模的各种使用方法及案例",
+    "summary": "【怒烧50万积分最全AI白模教程】AI视频版本答案GPT-6 Astra x Blender！最细AI白模的各种使用方法及案例 Foyege弗曳哥 · 2026-09-11 · 13 万 次播放 · 10:38 （该视频暂无文字简介，可直接在站内播放器观看。） 在 B 站观看原视频",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1GPYj6nEo3",
+    "author": "Foyege弗曳哥",
+    "tags": [
+      "视频",
+      "模型",
+      "学习"
+    ],
+    "format": "视频",
+    "level": 1,
+    "chars": 195,
+    "quality": 63,
+    "crawledAt": "2026-12-12",
+    "publishedAt": "2026-09-11",
+    "cover": "https://i1.hdslb.com/bfs/archive/e1e8223d41ce7eb63a5629a220523706b03c9da9.jpg"
+  },
+  {
+    "id": "bili-BV1skY76VEoP",
+    "title": "狂揽亿播放！红果AI漫剧精品教学掀翻全场！（附全流程教程制作）",
+    "summary": "狂揽亿播放！红果AI漫剧精品教学掀翻全场！（附全流程教程制作） AI漫剧制作全教程 · 2026-09-11 · 24 万 次播放 · 11:39 （该视频暂无文字简介，可直接在站内播放器观看。） 在 B 站观看原视频",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1skY76VEoP",
+    "author": "AI漫剧制作全教程",
+    "tags": [
+      "学习",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 1,
+    "chars": 163,
+    "quality": 63,
+    "crawledAt": "2026-12-12",
+    "publishedAt": "2026-09-11",
+    "cover": "https://i0.hdslb.com/bfs/archive/e19f21671c43a21d285ba793efdb8baa7be14028.jpg"
+  },
+  {
+    "id": "bili-BV1XGM3zpEVH",
+    "title": "这是一条价值10w的教程！AI广告片全流程拆解，手把手教程",
+    "summary": "这是一条价值10w的教程！AI广告片全流程拆解，手把手教程 Xuan酱 · 2025-06-10 · 33 万 次播放 · 12:56 用AI 给兰博基尼做个广告片，制作全流程教程分享～ 在 B 站观看原视频",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1XGM3zpEVH",
+    "author": "Xuan_酱",
+    "tags": [
+      "学习",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 1,
+    "chars": 159,
+    "quality": 63,
+    "crawledAt": "2026-12-12",
+    "publishedAt": "2025-06-10",
+    "cover": "https://i0.hdslb.com/bfs/archive/e6ffee9fb072cc37d00ef42a869ba0f470400107.jpg"
+  },
+  {
+    "id": "bili-BV1LGbozkEDY",
+    "title": "肝了6个月的AudioLLM，开源了【100亿模型计划】",
+    "summary": "肝了6个月的AudioLLM，开源了【100亿模型计划】 跟李沐学AI · 2025-07-23 · 35 万 次播放 · 23:40 （该视频暂无文字简介，可直接在站内播放器观看。） 在 B 站观看原视频",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1LGbozkEDY",
+    "author": "跟李沐学AI",
+    "tags": [
+      "模型",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 1,
+    "chars": 157,
+    "quality": 63,
+    "crawledAt": "2026-12-12",
+    "publishedAt": "2025-07-23",
+    "cover": "https://i2.hdslb.com/bfs/archive/e273d3cb940b6c92285a586a94affc3ce73630cc.jpg"
+  },
+  {
+    "id": "bili-BV1brk8Y1En7",
+    "title": "100%用AI写代码制作的Unity游戏长啥样？",
+    "summary": "100%用AI写代码制作的Unity游戏长啥样？ 同济子豪兄 · 2024-12-21 · 9.9 万 次播放 · 10:40 100%用AI写代码制作的Unity游戏长啥样？ 在亚马逊云科技发布的【AI编程助手Amazon Q Developer】的帮助下，在我完全不懂C这门编程语言的前提下，AI竟然顺利帮我生成了按",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1brk8Y1En7",
+    "author": "同济子豪兄",
+    "tags": [
+      "AI 编程",
+      "视频",
+      "模型"
+    ],
+    "format": "视频",
+    "level": 1,
+    "chars": 382,
+    "quality": 63,
+    "crawledAt": "2026-12-12",
+    "publishedAt": "2024-12-21",
+    "cover": "https://i2.hdslb.com/bfs/archive/fdbb5bb2587c417a0fb5482f428e66d9da4f73cf.jpg"
+  },
+  {
+    "id": "bili-BV1wc3izUEUb",
+    "title": "使用Python构建RAG系统 —— 用代码还原 RAG系统的每个细节",
+    "summary": "使用Python构建RAG系统 —— 用代码还原 RAG系统的每个细节 马克的技术工作坊 · 2025-07-06 · 24 万 次播放 · 17:31 使用Python构建RAG系统 —— 用代码还原 RAG系统的每个细节 时间轴： 00:00 RAG 原理回顾 01:37 代码地址与工具准备 02:25 项目环境搭",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1wc3izUEUb",
+    "author": "马克的技术工作坊",
+    "tags": [
+      "AI 编程",
+      "视频",
+      "产品"
+    ],
+    "format": "视频",
+    "level": 3,
+    "chars": 238,
+    "quality": 63,
+    "crawledAt": "2026-12-12",
+    "publishedAt": "2025-07-06",
+    "cover": "https://i1.hdslb.com/bfs/archive/4dd689ca0565e783f1ab8ce9b59237ae432018d4.jpg"
   },
   {
     "id": "bili-BV1zjao66EhE",
@@ -7806,6 +8001,64 @@
     "cover": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x1566.width-1300.png"
   },
   {
+    "id": "web-b9e4a669246d",
+    "title": "京东这个Personal Agent，已经进化到替我尽孝了",
+    "summary": "< img id=\"wximg\" src=\"https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png\" width=\"400\" height=\"400\" 2026-12-12 10:40:24 来源：量子位 把自家生态整闭环了… 梦瑶 发自 凹非寺",
+    "source": "量子位",
+    "sourceUrl": "https://www.qbitai.com/2026/12/516677.html",
+    "author": "量子位",
+    "tags": [
+      "模型",
+      "Agent",
+      "产品"
+    ],
+    "format": "文章",
+    "level": 2,
+    "chars": 6111,
+    "quality": 61,
+    "crawledAt": "2026-12-12",
+    "publishedAt": "2026-12-12"
+  },
+  {
+    "id": "web-c7cf57931213",
+    "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
+    "summary": "< img id=\"wximg\" src=\"https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png\" width=\"400\" height=\"400\" 2026-12-11 21:53:48 来源：量子位 SenseNova Realita 金磊",
+    "source": "量子位",
+    "sourceUrl": "https://www.qbitai.com/2026/12/516571.html",
+    "author": "量子位",
+    "tags": [
+      "模型",
+      "视频",
+      "AI 编程"
+    ],
+    "format": "文章",
+    "level": 3,
+    "chars": 6126,
+    "quality": 61,
+    "crawledAt": "2026-12-12",
+    "publishedAt": "2026-12-11"
+  },
+  {
+    "id": "bili-BV1R44y1377T",
+    "title": "生成对抗网络GAN交互式可视化",
+    "summary": "生成对抗网络GAN交互式可视化 同济子豪兄 · 2022-04-15 · 5.7 万 次播放 · 19:26 GAN Lab网页：https://poloclub.github.io/ganlab/ 生成对抗神经网络GAN，近年来成为人工智能和深度学习的热门研究领域。GAN广泛应用于图像生成、风格迁移、AI艺术、黑白老",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1R44y1377T",
+    "author": "同济子豪兄",
+    "tags": [
+      "AI 编程",
+      "图像",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 3,
+    "chars": 374,
+    "quality": 61,
+    "crawledAt": "2026-12-12",
+    "publishedAt": "2022-04-15",
+    "cover": "https://i0.hdslb.com/bfs/archive/bc3485ace63e5850c3541af0f68a18675cbfdc19.jpg"
+  },
+  {
     "id": "bili-BV1S9uw6jE12",
     "title": "《群侠传：幸存者》47分钟完整实机演示+开发者全程解说【B站AI创造公开赛】",
     "summary": "《群侠传：幸存者》47分钟完整实机演示+开发者全程解说【B站AI创造公开赛】 Nenly同学 · 2026-08-04 · 22 万 次播放 · 47:55 开发过程见：BV1MPMd64EiD 游戏现已上架Steam，EA期间完全免费，欢迎添加愿望单 在 B 站观看原视频",
@@ -9276,6 +9529,25 @@
     "crawledAt": "2026-12-05",
     "publishedAt": "2026-09-21",
     "cover": "https://pbs.twimg.com/card_img/2128026704233041920/Pn9h597-?format=jpg&amp;name=medium"
+  },
+  {
+    "id": "web-1f0b40ac3e39",
+    "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
+    "summary": "< img id=\"wximg\" src=\"https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png\" width=\"400\" height=\"400\" 2026-12-12 12:21:43 来源：量子位 机器人必须及时应对变化 编辑部 整理自M",
+    "source": "量子位",
+    "sourceUrl": "https://www.qbitai.com/2026/12/516713.html",
+    "author": "量子位",
+    "tags": [
+      "模型",
+      "产品",
+      "Agent"
+    ],
+    "format": "文章",
+    "level": 1,
+    "chars": 5358,
+    "quality": 60,
+    "crawledAt": "2026-12-12",
+    "publishedAt": "2026-12-12"
   },
   {
     "id": "bili-BV13K1QzFEHb",
@@ -10825,6 +11097,25 @@
     "cover": "https://pbs.twimg.com/media/HWDnuuCaIAA__wa?format=webp&amp;name=large"
   },
   {
+    "id": "web-184f8807af67",
+    "title": "Qwen-SVG离大谱，连声音都能Coding了",
+    "summary": "< img id=\"wximg\" src=\"https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png\" width=\"400\" height=\"400\" 2026-12-12 14:51:10 来源：量子位 纯代码Coding出有声视频 闻乐 发自",
+    "source": "量子位",
+    "sourceUrl": "https://www.qbitai.com/2026/12/516721.html",
+    "author": "量子位",
+    "tags": [
+      "AI 编程",
+      "模型",
+      "图像"
+    ],
+    "format": "文章",
+    "level": 3,
+    "chars": 5026,
+    "quality": 59,
+    "crawledAt": "2026-12-12",
+    "publishedAt": "2026-12-12"
+  },
+  {
     "id": "bili-BV1wF4m1774D",
     "title": "【训练行业大模型】千帆ModelBuilder模型SFT精调教程",
     "summary": "【训练行业大模型】千帆ModelBuilder模型SFT精调教程 同济子豪兄 · 2024-02-14 · 1.6 万 次播放 · 10:32 使用百度智能云千帆大模型平台（千帆ModelBuilder），SFT精调训练自己的行业大模型 如果： 你有刘慈欣所有小说的文本语料，想训练一个AI，仿照他的风格写科幻小说 你有",
@@ -11688,6 +11979,25 @@
     "crawledAt": "2026-12-05",
     "publishedAt": "2026-09-10",
     "cover": "https://pbs.twimg.com/card_img/2129426706339631104/P548F0a6?format=jpg&amp;name=medium"
+  },
+  {
+    "id": "web-51d5108110b9",
+    "title": "网易有道CEO周枫：2026 年终观察——生产力 AI 的起点",
+    "summary": "< img id=\"wximg\" src=\"https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png\" width=\"400\" height=\"400\" 2026-12-11 16:36:54 来源：量子位 网易有道CEO周枫在个人公众号发表《20",
+    "source": "量子位",
+    "sourceUrl": "https://www.qbitai.com/2026/12/516554.html",
+    "author": "量子位",
+    "tags": [
+      "AI 编程",
+      "视频",
+      "企业"
+    ],
+    "format": "案例",
+    "level": 3,
+    "chars": 3907,
+    "quality": 58,
+    "crawledAt": "2026-12-12",
+    "publishedAt": "2026-12-11"
   },
   {
     "id": "bili-BV14r3JzjEVe",

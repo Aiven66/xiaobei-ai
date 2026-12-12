@@ -1,0 +1,6 @@
+{
+  "id": "bili-BV1S5miBvEsu",
+  "title": "Token 到底是什么？—— 揭秘大模型背后的“文字压缩术”",
+  "content": "# Token 到底是什么？—— 揭秘大模型背后的“文字压缩术”\n\n> 马克的技术工作坊 · 2025-12-14 · 30 万 次播放 · 10:32\n\nToken 到底是什么？—— 揭秘大模型背后的“文字压缩术” token tokenizer llm ai chatgpt bpe contextwindow transformers 📌 本视频带你彻底搞懂大模型中最基础但也最易被忽略的概念：Token 与 Tokenizer，你将学到： - 为什么 40 万 Context Window 不等于 40 万个字？ - Tokenizer 如何把人类文字变成机器能懂的数字 - BPE 算法全演示：看机器如何通过“找规律”合并字符（训练过程\n\n[在 B 站观看原视频](https://www.bilibili.com/video/BV1S5miBvEsu)",
+  "sourceUrl": "https://www.bilibili.com/video/BV1S5miBvEsu"
+}
