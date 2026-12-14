@@ -1,0 +1,6 @@
+{
+  "id": "bili-BV1uY41167xS",
+  "title": "[AI 繪圖教學] 超擬真系列 | Realistic | 快速複製 Civitai | LoRA 兩種使用方式 | ChilloutMixss 效果",
+  "content": "# [AI 繪圖教學] 超擬真系列 | Realistic | 快速複製 Civitai | LoRA 兩種使用方式 | ChilloutMixss 效果\n\n> joeMultimedia · 2023-03-03 · 2.1 万 次播放 · 16:42\n\n因為很多人被 LoRA 的使用方式所困擾，所以這次介紹如何整合兩種 LoRA 的使用方式，讓 tag 跟滑桿都可以用來控制 LoRA 的權重。同時介紹如何快速複製 Civitai 的參數到 Stable Diffusion 中，雖然這些參數訊息不足，但至少給我們一些調整的線索，足以調出類似的圖片。 另外新的 LoRA 模型 ChilloutMixss 剛出來不久，我融合了 taiwan-doll-likeness 模型，調整了權重，得到不錯的效果。 最後介紹了 Textual inversions 模型的\n\n[在 B 站观看原视频](https://www.bilibili.com/video/BV1uY41167xS)",
+  "sourceUrl": "https://www.bilibili.com/video/BV1uY41167xS"
+}

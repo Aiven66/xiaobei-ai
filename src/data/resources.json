@@ -1076,6 +1076,26 @@
     "cover": "https://thegradient.pub/content/images/2024/07/wellbeing_ai_cover_image.webp"
   },
   {
+    "id": "bili-BV1Y854zmEg9",
+    "title": "MCP终极指南 - 带你深入掌握MCP（进阶篇）",
+    "summary": "MCP终极指南 - 带你深入掌握MCP（进阶篇） 马克的技术工作坊 · 2025-04-19 · 15 万 次播放 · 27:21 MCP终极指南 带你深入掌握MCP（进阶篇） mcp llm ai 编程 代码 教程 deepseek cline vscode 时间轴： 00:00 视频内容介绍 01:12 自己动手写",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1Y854zmEg9",
+    "author": "马克的技术工作坊",
+    "tags": [
+      "学习",
+      "Agent",
+      "AI 编程"
+    ],
+    "format": "视频",
+    "level": 3,
+    "chars": 359,
+    "quality": 67,
+    "crawledAt": "2026-12-14",
+    "publishedAt": "2025-04-19",
+    "cover": "https://i2.hdslb.com/bfs/archive/b2dfca6f119562d4f9e7d714669d9ab8538f8bb1.jpg"
+  },
+  {
     "id": "bili-BV1yg411K72z",
     "title": "三个月从零入门深度学习，保姆级学习路线图",
     "summary": "因为思维导图被某些培训机构拿去收费了，所以调整分享方式为：公众号【DASOU】回复【资料】，加我微信，我手动发你对应的资料大礼包 我是无偿分享，欢迎大家可以学术分享，但是请不要商业化！！请不要商业化！！",
@@ -1525,6 +1545,26 @@
     "crawledAt": "2026-12-05",
     "publishedAt": "2024-11-16",
     "cover": "https://thegradient.pub/content/images/2024/11/DALL-E-2024-11-15-15.40.52---Create-an-abstract-image-that-illustrates-how-ReLU-based-neural-networks-shatter-input-space-into-numerous-polygonal-regions--each-behaving-like-a-lin.webp"
+  },
+  {
+    "id": "bili-BV1S44y1Z7QA",
+    "title": "影视从业者 AI 工具指南 Midjourney+Chatgpt",
+    "summary": "影视从业者 AI 工具指南 Midjourney+Chatgpt 云山叙-费无极 · 2022-12-21 · 20 万 次播放 · 14:31 不会画画的我如何做出红岸基地概念图。 视频中用到文本AI Chatgpt 和图像AI Midjourney。 在 B 站观看原视频",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1S44y1Z7QA",
+    "author": "云山叙-费无极",
+    "tags": [
+      "图像",
+      "模型",
+      "学习"
+    ],
+    "format": "视频",
+    "level": 1,
+    "chars": 192,
+    "quality": 66,
+    "crawledAt": "2026-12-14",
+    "publishedAt": "2022-12-21",
+    "cover": "https://i2.hdslb.com/bfs/archive/58e57ecff71f4f5ba2917e555a46ec44736c3dd4.jpg"
   },
   {
     "id": "bili-BV1V11kzrECa",
@@ -3374,6 +3414,26 @@
     "quality": 65,
     "crawledAt": "2026-12-05",
     "publishedAt": null
+  },
+  {
+    "id": "bili-BV18p4y1h7Dr",
+    "title": "03 安装【动手学深度学习v2】",
+    "summary": "03 安装【动手学深度学习v2】 跟李沐学AI · 2021-03-20 · 92 万 次播放 · 19:57 动手学深度学习 v2 - 从零开始介绍深度学习算法和代码实现 课程主页：https://courses.d2l.ai/zh-v2/ 教材：https://zh-v2.d2l.ai/ 在 B 站观看原视频",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV18p4y1h7Dr",
+    "author": "跟李沐学AI",
+    "tags": [
+      "学习",
+      "AI 编程",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 3,
+    "chars": 211,
+    "quality": 64,
+    "crawledAt": "2026-12-14",
+    "publishedAt": "2021-03-20",
+    "cover": "https://i2.hdslb.com/bfs/archive/30ebcfc8eb95125d796a3a917f17cf19f2b701ae.jpg"
   },
   {
     "id": "bili-BV19T411r7GL",
@@ -6283,6 +6343,64 @@
     "crawledAt": "2026-12-05",
     "publishedAt": "2026-12-03",
     "cover": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.width-1300.png"
+  },
+  {
+    "id": "bili-BV1yr4y1R7co",
+    "title": "【AI变声器】最新官方版本RVC部署教程 手把手教你使用免费模型化身萌妹",
+    "summary": "【AI变声器】最新官方版本RVC部署教程 手把手教你使用免费模型化身萌妹 苏维埃驻川大使知白白 · 2023-08-24 · 3.7 万 次播放 · 28:17 RVC萌新防骗避坑交流分享1群：548963902（已满） 2群：700435642 感谢花儿不哭及开发组大佬对RVC所做贡献 花儿不哭最新版本已支持A卡、i",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1yr4y1R7co",
+    "author": "苏维埃驻川大使知白白",
+    "tags": [
+      "学习",
+      "模型",
+      "AI 编程"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 401,
+    "quality": 62,
+    "crawledAt": "2026-12-14",
+    "publishedAt": "2023-08-24",
+    "cover": "https://i1.hdslb.com/bfs/archive/e0cf67a9d57c9d696409bf50206d0a75951af9f9.jpg"
+  },
+  {
+    "id": "bili-BV1xbkkYGEQq",
+    "title": "给小朋友做的AI工具：把喜欢的书读出来",
+    "summary": "给小朋友做的AI工具：把喜欢的书读出来 跟李沐学AI · 2024-12-19 · 18 万 次播放 · 13:28 更一期【动手用AI】系列。 工具在 https://readtogether.ai/ 还相当早期哈。 使用和讨论请点 https://readtogether.canny.io/discussion 在",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1xbkkYGEQq",
+    "author": "跟李沐学AI",
+    "tags": [
+      "产品",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 1,
+    "chars": 223,
+    "quality": 62,
+    "crawledAt": "2026-12-14",
+    "publishedAt": "2024-12-19",
+    "cover": "https://i1.hdslb.com/bfs/archive/cdce40657a944e61d23fbf56ea7e92153014c5c2.jpg"
+  },
+  {
+    "id": "bili-BV1cmTu6mEL3",
+    "title": "如何使用第三方模型驱动 Codex（无需 OpenAI 账号）",
+    "summary": "如何使用第三方模型驱动 Codex（无需 OpenAI 账号） 马克的技术工作坊 · 2026-06-28 · 12 万 次播放 · 10:17 （该视频暂无文字简介，可直接在站内播放器观看。） 在 B 站观看原视频",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1cmTu6mEL3",
+    "author": "马克的技术工作坊",
+    "tags": [
+      "模型",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 1,
+    "chars": 162,
+    "quality": 62,
+    "crawledAt": "2026-12-14",
+    "publishedAt": "2026-06-28",
+    "cover": "https://i1.hdslb.com/bfs/archive/61802b5782b07351938fbea97c0d604de884dd06.jpg"
   },
   {
     "id": "bili-BV1ZaCjzqEgK",
@@ -9884,6 +10002,26 @@
     "cover": "https://pbs.twimg.com/card_img/2128026704233041920/Pn9h597-?format=jpg&amp;name=medium"
   },
   {
+    "id": "bili-BV1JXbLzPEr5",
+    "title": "Ai动画129-Wan2.2进阶用法！化腐朽为神奇！6步差异模型Sigma调度3迭代高质量视频生成，本地解码小工具Only-T8 Comfyui教程",
+    "summary": "Ai动画129-Wan2.2进阶用法！化腐朽为神奇！6步差异模型Sigma调度3迭代高质量视频生成，本地解码小工具Only-T8 Comfyui教程 T8star-Aix · 2025-08-14 · 1.8 万 次播放 · 19:35 Wan2.2 All-in-one V7图生视频极速版V1（本地解码N版） htt",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1JXbLzPEr5",
+    "author": "T8star-Aix",
+    "tags": [
+      "视频",
+      "模型",
+      "学习"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 439,
+    "quality": 60,
+    "crawledAt": "2026-12-14",
+    "publishedAt": "2025-08-14",
+    "cover": "https://i0.hdslb.com/bfs/archive/fb5f90ea1eca549bc984d3fe8092dcad386fd9c8.jpg"
+  },
+  {
     "id": "bili-BV1dz421q7ZQ",
     "title": "【AI视频】ComfyUI快速生成视频全流程演示-指定面部+控制动作-AnimateDiffLCM工作流分享",
     "summary": "【AI视频】ComfyUI快速生成视频全流程演示-指定面部+控制动作-AnimateDiffLCM工作流分享 洗衣约基因 · 2024-07-05 · 2.0 万 次播放 · 27:51 本期视频既是我自己学习的笔记，也是对@秋葉aaaki 秋葉大神和@惫懒の欧阳川 欧阳老师的致敬和感谢，还有更多制作了开源插件和网站镜",
@@ -11470,6 +11608,86 @@
     "cover": "https://pbs.twimg.com/media/HWDnuuCaIAA__wa?format=webp&amp;name=large"
   },
   {
+    "id": "bili-BV1uY41167xS",
+    "title": "[AI 繪圖教學] 超擬真系列 | Realistic | 快速複製 Civitai | LoRA 兩種使用方式 | ChilloutMixss 效果",
+    "summary": "[AI 繪圖教學] 超擬真系列 | Realistic | 快速複製 Civitai | LoRA 兩種使用方式 | ChilloutMixss 效果 joeMultimedia · 2023-03-03 · 2.1 万 次播放 · 16:42 因為很多人被 LoRA 的使用方式所困擾，所以這次介紹如何整合兩種 LoR",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1uY41167xS",
+    "author": "joeMultimedia",
+    "tags": [
+      "图像",
+      "视频",
+      "模型"
+    ],
+    "format": "视频",
+    "level": 1,
+    "chars": 443,
+    "quality": 59,
+    "crawledAt": "2026-12-14",
+    "publishedAt": "2023-03-03",
+    "cover": "https://i1.hdslb.com/bfs/archive/3e1d1ad69b441123ea0d1a7d4dc869e0b2da680a.jpg"
+  },
+  {
+    "id": "bili-BV1Lxz9BkEw3",
+    "title": "【ComfyUI】Wan2.2Animate进阶，换头换身体，动作迁移，角色替换，支持多人，长视频及运镜，12G显存可玩",
+    "summary": "【ComfyUI】Wan2.2Animate进阶，换头换身体，动作迁移，角色替换，支持多人，长视频及运镜，12G显存可玩 像素幻想Lab · 2026-01-28 · 1.6 万 次播放 · 16:34 模型/工作流网盘：https://pan.quark.cn/s/9384a49313b5 https://pan.b",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1Lxz9BkEw3",
+    "author": "像素幻想Lab",
+    "tags": [
+      "视频",
+      "Agent",
+      "模型"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 421,
+    "quality": 59,
+    "crawledAt": "2026-12-14",
+    "publishedAt": "2026-01-28",
+    "cover": "https://i2.hdslb.com/bfs/archive/9e0a2311a81045c68ed04b03b8942d5424c3a0ad.jpg"
+  },
+  {
+    "id": "bili-BV1hRAczLEjt",
+    "title": "LTX2.3视频生成极限喂饭教程",
+    "summary": "LTX2.3视频生成极限喂饭教程 FaboroHacks · 2026-03-21 · 1.4 万 次播放 · 24:25 ComfyUI LTX2.3 强化版 图文生视频，音频驱动数字人。 提示词强化，特殊概念强化，字幕修复。 常见问题一起互助交流：https://pan.quark.cn/s/f5771e88dce",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1hRAczLEjt",
+    "author": "FaboroHacks",
+    "tags": [
+      "视频",
+      "学习",
+      "Agent"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 379,
+    "quality": 59,
+    "crawledAt": "2026-12-14",
+    "publishedAt": "2026-03-21",
+    "cover": "https://i0.hdslb.com/bfs/archive/6eb099b5c9cb5cbf9ce04a8db42c86339697439b.jpg"
+  },
+  {
+    "id": "bili-BV1yiYi6FEQP",
+    "title": "MiniMax H3 Dasiwa V2 Vs 10Eros Beta5，文戏去油与武戏高动态的精准控制方法！大家要的提示词画廊已上线，永久免费更新！",
+    "summary": "MiniMax H3 Dasiwa V2 Vs 10Eros Beta5，文戏去油与武戏高动态的精准控制方法！大家要的提示词画廊已上线，永久免费更新！ T8star-Aix · 2026-09-13 · 2.5 万 次播放 · 17:36 工作流在评论区，使用需遵守规范 模型及工作流轮子节点：https://pan.q",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1yiYi6FEQP",
+    "author": "T8star-Aix",
+    "tags": [
+      "提示词",
+      "Agent",
+      "AI 编程"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 439,
+    "quality": 59,
+    "crawledAt": "2026-12-14",
+    "publishedAt": "2026-09-13",
+    "cover": "https://i0.hdslb.com/bfs/archive/75dfe74d78b5acb7ba4941adb5c9ff8172516f87.jpg"
+  },
+  {
     "id": "web-184f8807af67",
     "title": "Qwen-SVG离大谱，连声音都能Coding了",
     "summary": "< img id=\"wximg\" src=\"https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png\" width=\"400\" height=\"400\" 2026-12-12 14:51:10 来源：量子位 纯代码Coding出有声视频 闻乐 发自",
@@ -12352,6 +12570,45 @@
     "crawledAt": "2026-12-05",
     "publishedAt": "2026-09-10",
     "cover": "https://pbs.twimg.com/card_img/2129426706339631104/P548F0a6?format=jpg&amp;name=medium"
+  },
+  {
+    "id": "web-ab4a661aebfb",
+    "title": "2026年度AI十大趋势发布｜量子位智库",
+    "summary": "< img id=\"wximg\" src=\"https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png\" width=\"400\" height=\"400\" 2026-12-13 22:40:54 来源：量子位 如何组织智能成为关键命题 组委会 发自 ",
+    "source": "量子位",
+    "sourceUrl": "https://www.qbitai.com/2026/12/516918.html",
+    "author": "量子位",
+    "tags": [
+      "Agent",
+      "模型",
+      "企业"
+    ],
+    "format": "文章",
+    "level": 3,
+    "chars": 4206,
+    "quality": 58,
+    "crawledAt": "2026-12-14",
+    "publishedAt": "2026-12-13"
+  },
+  {
+    "id": "bili-BV1gxkXzsEeC",
+    "title": "扔掉ComfyUI！H3视频新引擎整合包！6G显卡极速出高质量视频，一个h3-tela-Studio引擎包实现H3生视频的所有模式",
+    "summary": "扔掉ComfyUI！H3视频新引擎整合包！6G显卡极速出高质量视频，一个h3-tela-Studio引擎包实现H3生视频的所有模式 大圣Ai自习室 · 2026-12-07 · 2.0 万 次播放 · 13:52 点赞、投币、关注走一波！ 祝你人见人爱，花见花开！ 本期工具仓库地址：https://github.com",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1gxkXzsEeC",
+    "author": "大圣Ai自习室",
+    "tags": [
+      "视频",
+      "AI 编程",
+      "产品"
+    ],
+    "format": "视频",
+    "level": 3,
+    "chars": 290,
+    "quality": 58,
+    "crawledAt": "2026-12-14",
+    "publishedAt": "2026-12-07",
+    "cover": "https://i1.hdslb.com/bfs/archive/949d1142e2ec8774761f2a0c4ba006fca2ba74c0.jpg"
   },
   {
     "id": "web-51d5108110b9",
