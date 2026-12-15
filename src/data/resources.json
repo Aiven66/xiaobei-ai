@@ -3416,6 +3416,46 @@
     "publishedAt": null
   },
   {
+    "id": "bili-BV1264y1i7R1",
+    "title": "64 注意力机制【动手学深度学习v2】",
+    "summary": "64 注意力机制【动手学深度学习v2】 跟李沐学AI · 2021-08-11 · 44 万 次播放 · 23:58 动手学深度学习 v2 - 从零开始介绍深度学习算法和代码实现 课程主页：https://courses.d2l.ai/zh-v2/ 教材：https://zh-v2.d2l.ai/ 在 B 站观看原视频",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1264y1i7R1",
+    "author": "跟李沐学AI",
+    "tags": [
+      "学习",
+      "AI 编程",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 3,
+    "chars": 214,
+    "quality": 64,
+    "crawledAt": "2026-12-15",
+    "publishedAt": "2021-08-11",
+    "cover": "https://i0.hdslb.com/bfs/archive/3fb3eec0f4eb91f564b150fbcf447d5d33960486.jpg"
+  },
+  {
+    "id": "bili-BV1KA411N7Px",
+    "title": "07 自动求导【动手学深度学习v2】",
+    "summary": "07 自动求导【动手学深度学习v2】 跟李沐学AI · 2021-03-21 · 77 万 次播放 · 24:27 动手学深度学习 v2 - 从零开始介绍深度学习算法和代码实现 课程主页：https://courses.d2l.ai/zh-v2/ 教材：https://zh-v2.d2l.ai/ 在 B 站观看原视频",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1KA411N7Px",
+    "author": "跟李沐学AI",
+    "tags": [
+      "学习",
+      "AI 编程",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 3,
+    "chars": 213,
+    "quality": 64,
+    "crawledAt": "2026-12-15",
+    "publishedAt": "2021-03-21",
+    "cover": "https://i1.hdslb.com/bfs/archive/feadafc9bf7283f84caacc60d841a4202b0395eb.jpg"
+  },
+  {
     "id": "bili-BV18p4y1h7Dr",
     "title": "03 安装【动手学深度学习v2】",
     "summary": "03 安装【动手学深度学习v2】 跟李沐学AI · 2021-03-20 · 92 万 次播放 · 19:57 动手学深度学习 v2 - 从零开始介绍深度学习算法和代码实现 课程主页：https://courses.d2l.ai/zh-v2/ 教材：https://zh-v2.d2l.ai/ 在 B 站观看原视频",
@@ -4610,6 +4650,25 @@
     "crawledAt": "2026-12-05",
     "publishedAt": "2026-10-11",
     "cover": "https://pbs.twimg.com/profile_images/1296667294148382721/9Pr6XrPB_400x400.jpg"
+  },
+  {
+    "id": "bili-BV1ioFyekEWj",
+    "title": "使用 DeepSeek-R1 与 AnythingLLM 搭建本地知识库",
+    "summary": "使用 DeepSeek-R1 与 AnythingLLM 搭建本地知识库 马克的技术工作坊 · 2025-02-02 · 10 万 次播放 · 10:21 使用 DeekSeek-R1 和 AnythingLLM 搭建本地知识库，完全本地化，无需联网，并解决大模型杜撰问题。DeepSeek DeepSeek-R1 An",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1ioFyekEWj",
+    "author": "马克的技术工作坊",
+    "tags": [
+      "模型",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 1,
+    "chars": 386,
+    "quality": 63,
+    "crawledAt": "2026-12-15",
+    "publishedAt": "2025-02-02",
+    "cover": "https://i2.hdslb.com/bfs/archive/d29e9d0cfa39ae4a3289d0e813d7316050402229.jpg"
   },
   {
     "id": "bili-BV1eTpR6iEHv",
@@ -6343,6 +6402,65 @@
     "crawledAt": "2026-12-05",
     "publishedAt": "2026-12-03",
     "cover": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.width-1300.png"
+  },
+  {
+    "id": "bili-BV1DdHrzrEXz",
+    "title": "Chatbox保姆级教程，一键连接所有AI语言模型！手把手安装使用指南！跨平台+MCP+知识库+开源+免费！",
+    "summary": "Chatbox保姆级教程，一键连接所有AI语言模型！手把手安装使用指南！跨平台+MCP+知识库+开源+免费！ 大模型零基础入门 · 2025-09-12 · 5.8 万 次播放 · 31:18 （该视频暂无文字简介，可直接在站内播放器观看。） 在 B 站观看原视频",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1DdHrzrEXz",
+    "author": "大模型零基础入门",
+    "tags": [
+      "学习",
+      "Agent",
+      "模型"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 186,
+    "quality": 62,
+    "crawledAt": "2026-12-15",
+    "publishedAt": "2025-09-12",
+    "cover": "https://i1.hdslb.com/bfs/archive/897dac508a851ab325d16f263d64e4345e3fc120.jpg"
+  },
+  {
+    "id": "bili-BV1C5a76BEwh",
+    "title": "吊打99%付费！原来做AI视频能这么简单？",
+    "summary": "吊打99%付费！原来做AI视频能这么简单？ Ksr桑 · 2026-09-29 · 13 万 次播放 · 11:10 本作品在 TapNow 制作 恭喜你刷到我的教程！我的所有SKILL都会免费无偿分享与提供，有时候要的人太多了发不过来，所以如果我没有反应，记得私信踢我一下... 在 B 站观看原视频",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1C5a76BEwh",
+    "author": "Ksr桑",
+    "tags": [
+      "视频",
+      "学习"
+    ],
+    "format": "视频",
+    "level": 1,
+    "chars": 205,
+    "quality": 62,
+    "crawledAt": "2026-12-15",
+    "publishedAt": "2026-09-29",
+    "cover": "https://i2.hdslb.com/bfs/archive/6754e6ad24164404853e184a0518aaad46d87d11.jpg"
+  },
+  {
+    "id": "bili-BV15YJTzkENC",
+    "title": "MCP 与 Function Calling 到底什么关系，以及为什么我认为大部分人的观点都是错误的",
+    "summary": "MCP 与 Function Calling 到底什么关系，以及为什么我认为大部分人的观点都是错误的 马克的技术工作坊 · 2025-05-18 · 10 万 次播放 · 27:17 MCP 与 Function Calling 到底什么关系 —— 以及为什么我认为大部分人的观点都是错误的。 时间轴： 00:00 前言",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV15YJTzkENC",
+    "author": "马克的技术工作坊",
+    "tags": [
+      "Agent",
+      "AI 编程",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 401,
+    "quality": 62,
+    "crawledAt": "2026-12-15",
+    "publishedAt": "2025-05-18",
+    "cover": "https://i2.hdslb.com/bfs/archive/fd2ebd853fbead450e104431da6fdedb68742d8b.jpg"
   },
   {
     "id": "bili-BV1yr4y1R7co",
@@ -8433,6 +8551,43 @@
     "cover": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x1566.width-1300.png"
   },
   {
+    "id": "x-2132572492434682273",
+    "title": "ChatGPT 推出 Skydive：说句话它就替你操作 Mac，比原来的电脑操作快 10 倍以上；只给 Pro 和 Business 高级席位，全周额度花在它",
+    "summary": "宝玉 · X 宝玉 (@dotey) · 2026-12-14 ChatGPT 推出 Skydive：说句话它就替你操作 Mac，比原来的电脑操作快 10 倍以上；只给 Pro 和 Business 高级席位，全周额度花在它身上 Pro 100 美元档只够 5 小时。 有点像原来的 Live Chat + Comput",
+    "source": "宝玉 · X",
+    "sourceUrl": "https://x.com/dotey/status/2132572492434682273",
+    "author": "宝玉 (@dotey)",
+    "tags": [
+      "模型",
+      "音频",
+      "Agent"
+    ],
+    "format": "文章",
+    "level": 1,
+    "chars": 2424,
+    "quality": 61,
+    "crawledAt": "2026-12-15",
+    "publishedAt": "2026-12-14"
+  },
+  {
+    "id": "bili-BV12oWi6VEzP",
+    "title": "新人入坑必看！原来AI视频还能这样做？",
+    "summary": "新人入坑必看！原来AI视频还能这样做？ Ksr桑 · 2026-11-13 · 14 万 次播放 · 27:20 欢迎来到宇宙第一的aigc教学。 全流程解析！我是真想教会你！！ 三连私信可以拿到我的全套小道具ww 在 B 站观看原视频",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV12oWi6VEzP",
+    "author": "Ksr桑",
+    "tags": [
+      "视频"
+    ],
+    "format": "视频",
+    "level": 1,
+    "chars": 172,
+    "quality": 61,
+    "crawledAt": "2026-12-15",
+    "publishedAt": "2026-11-13",
+    "cover": "https://i2.hdslb.com/bfs/archive/c0d9b22f7383d401bdbda8a5aea07bde4f38562c.jpg"
+  },
+  {
     "id": "bili-BV12Y5X6hEFx",
     "title": "AI生成视频软件之comfyui下载安装教程（2026全新版本）本地部署AI软件，可快速生成视频及图片！",
     "summary": "AI生成视频软件之comfyui下载安装教程（2026全新版本）本地部署AI软件，可快速生成视频及图片！ workbuddy生成视频- · 2026-05-14 · 11 万 次播放 · 24:12 AI生成视频软件之comfyui下载安装教程（2026全新版本）本地部署AI软件，可快速生成视频及图片！ 在 B 站观看",
@@ -10000,6 +10155,25 @@
     "crawledAt": "2026-12-05",
     "publishedAt": "2026-09-21",
     "cover": "https://pbs.twimg.com/card_img/2128026704233041920/Pn9h597-?format=jpg&amp;name=medium"
+  },
+  {
+    "id": "bili-BV1mMUmBAE2G",
+    "title": "国内最酷的创客集市！Maker Faire开源AI硬件大赏",
+    "summary": "国内最酷的创客集市！Maker Faire开源AI硬件大赏 同济子豪兄 · 2025-11-25 · 5.5 万 次播放 · 10:56 国内最酷的创客集市！Maker Faire深圳开源AI硬件大赏 在我三十岁生日这天，来到深圳柴火创客空间，参加一年一度的大湾区国际创客峰会Maker Faire，感受沸腾的AI硬件、",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1mMUmBAE2G",
+    "author": "同济子豪兄",
+    "tags": [
+      "AI 编程",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 3,
+    "chars": 389,
+    "quality": 60,
+    "crawledAt": "2026-12-15",
+    "publishedAt": "2025-11-25",
+    "cover": "https://i0.hdslb.com/bfs/archive/a6ccb4258bd0ecc02805c023f8a2642bda3970f1.jpg"
   },
   {
     "id": "bili-BV1JXbLzPEr5",
@@ -11608,6 +11782,44 @@
     "cover": "https://pbs.twimg.com/media/HWDnuuCaIAA__wa?format=webp&amp;name=large"
   },
   {
+    "id": "x-2132542309090603305",
+    "title": "ChatGPT 合并 Chat 和 Work：只有 Instant 文字聊天还不限量，思考、语音、生图都要和 Codex 共用一份额度",
+    "summary": "宝玉 · X 宝玉 (@dotey) · 2026-12-14 ChatGPT 合并 Chat 和 Work：只有 Instant 文字聊天还不限量，思考、语音、生图都要和 Codex 共用一份额度 OpenAI 12 月 14 日把 ChatGPT 的 Chat 和 Work 两个标签页合成一个对话界面，今天先推给 ",
+    "source": "宝玉 · X",
+    "sourceUrl": "https://x.com/dotey/status/2132542309090603305",
+    "author": "宝玉 (@dotey)",
+    "tags": [
+      "模型",
+      "音频",
+      "AI 编程"
+    ],
+    "format": "文章",
+    "level": 1,
+    "chars": 2427,
+    "quality": 59,
+    "crawledAt": "2026-12-15",
+    "publishedAt": "2026-12-14"
+  },
+  {
+    "id": "x-2132541837277598174",
+    "title": "Google 推出新版 Gemini agent：所有杂事放进一个对话，美国、加拿大、澳大利亚、韩国免费用；Gemini Live 挂断后还能接着干活",
+    "summary": "宝玉 · X 宝玉 (@dotey) · 2026-12-14 Google 推出新版 Gemini agent：所有杂事放进一个对话，美国、加拿大、澳大利亚、韩国免费用；Gemini Live 挂断后还能接着干活 Google 12 月 14 日发布新版 Gemini agent。Gemini 左侧菜单多了一个“Ag",
+    "source": "宝玉 · X",
+    "sourceUrl": "https://x.com/dotey/status/2132541837277598174",
+    "author": "宝玉 (@dotey)",
+    "tags": [
+      "模型",
+      "Agent",
+      "提示词"
+    ],
+    "format": "文章",
+    "level": 2,
+    "chars": 2730,
+    "quality": 59,
+    "crawledAt": "2026-12-15",
+    "publishedAt": "2026-12-14"
+  },
+  {
     "id": "bili-BV1uY41167xS",
     "title": "[AI 繪圖教學] 超擬真系列 | Realistic | 快速複製 Civitai | LoRA 兩種使用方式 | ChilloutMixss 效果",
     "summary": "[AI 繪圖教學] 超擬真系列 | Realistic | 快速複製 Civitai | LoRA 兩種使用方式 | ChilloutMixss 效果 joeMultimedia · 2023-03-03 · 2.1 万 次播放 · 16:42 因為很多人被 LoRA 的使用方式所困擾，所以這次介紹如何整合兩種 LoR",
@@ -12570,6 +12782,44 @@
     "crawledAt": "2026-12-05",
     "publishedAt": "2026-09-10",
     "cover": "https://pbs.twimg.com/card_img/2129426706339631104/P548F0a6?format=jpg&amp;name=medium"
+  },
+  {
+    "id": "web-c0fa7d4919a2",
+    "title": "刚刚，TRAE上线Agent Team：打工人的三省六部",
+    "summary": "< img id=\"wximg\" src=\"https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png\" width=\"400\" height=\"400\" 2026-12-14 14:40:07 来源：量子位 告别Session牢笼 Jay发自 凹非",
+    "source": "量子位",
+    "sourceUrl": "https://www.qbitai.com/2026/12/517110.html",
+    "author": "量子位",
+    "tags": [
+      "AI 编程",
+      "Agent",
+      "模型"
+    ],
+    "format": "文章",
+    "level": 2,
+    "chars": 4384,
+    "quality": 58,
+    "crawledAt": "2026-12-15",
+    "publishedAt": "2026-12-14"
+  },
+  {
+    "id": "web-246861557c95",
+    "title": "派早报：vivo 发布 vivo S70 系列新机等 - 少数派",
+    "summary": "12 月 14 日，vivo 发布 vivo S70 系列新机，包括 vivo S70 与 vivo S70 旗舰版。S70 系列主打人像与 Live 拍摄，推出前后置 4K 闪光 Live、闪光定格 Live、3D 空间 Live 等功能，并推出专业人像闪光套装与氙气闪柔小方灯等配件。vivo S70 采用天玑 84",
+    "source": "少数派",
+    "sourceUrl": "https://sspai.com/post/120722",
+    "author": "少数派",
+    "tags": [
+      "模型",
+      "写作",
+      "企业"
+    ],
+    "format": "文章",
+    "level": 1,
+    "chars": 4420,
+    "quality": 58,
+    "crawledAt": "2026-12-15",
+    "publishedAt": "2026-12-15"
   },
   {
     "id": "web-ab4a661aebfb",
