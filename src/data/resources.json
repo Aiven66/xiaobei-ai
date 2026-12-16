@@ -1547,6 +1547,25 @@
     "cover": "https://thegradient.pub/content/images/2024/11/DALL-E-2024-11-15-15.40.52---Create-an-abstract-image-that-illustrates-how-ReLU-based-neural-networks-shatter-input-space-into-numerous-polygonal-regions--each-behaving-like-a-lin.webp"
   },
   {
+    "id": "web-4172076ff70f",
+    "title": "你不知道的 AI 优雅食用指南（二）：先管好数据，再谈提示词 - 少数派",
+    "summary": "Matrix精选 2026年11月05日 19 分钟阅读 19 分钟阅读Matrix 首页推荐Matrix 是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选 Matrix 最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点，少数派仅对标题和排版略作修改。AI 辅",
+    "source": "少数派",
+    "sourceUrl": "https://sspai.com/post/118379",
+    "author": "少数派",
+    "tags": [
+      "模型",
+      "Agent",
+      "企业"
+    ],
+    "format": "教程",
+    "level": 3,
+    "chars": 9962,
+    "quality": 66,
+    "crawledAt": "2026-12-16",
+    "publishedAt": "2026-12-16"
+  },
+  {
     "id": "bili-BV1S44y1Z7QA",
     "title": "影视从业者 AI 工具指南 Midjourney+Chatgpt",
     "summary": "影视从业者 AI 工具指南 Midjourney+Chatgpt 云山叙-费无极 · 2022-12-21 · 20 万 次播放 · 14:31 不会画画的我如何做出红岸基地概念图。 视频中用到文本AI Chatgpt 和图像AI Midjourney。 在 B 站观看原视频",
@@ -3416,6 +3435,46 @@
     "publishedAt": null
   },
   {
+    "id": "bili-BV1JU4y1H7PC",
+    "title": "57 长短期记忆网络（LSTM）【动手学深度学习v2】",
+    "summary": "57 长短期记忆网络（LSTM）【动手学深度学习v2】 跟李沐学AI · 2021-07-26 · 30 万 次播放 · 17:55 动手学深度学习 v2 - 从零开始介绍深度学习算法和代码实现 课程主页：https://courses.d2l.ai/zh-v2/ 教材：https://zh-v2.d2l.ai/ 在 ",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1JU4y1H7PC",
+    "author": "跟李沐学AI",
+    "tags": [
+      "学习",
+      "AI 编程",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 3,
+    "chars": 222,
+    "quality": 64,
+    "crawledAt": "2026-12-16",
+    "publishedAt": "2021-07-26",
+    "cover": "https://i0.hdslb.com/bfs/archive/05748657d6dcc33037810daa434d1d6301f481d7.jpg"
+  },
+  {
+    "id": "bili-BV18rF8e4E9R",
+    "title": "DeepSeek-R1 真的那么强吗？客观评测 R1 与 o1 在编程、推理方面的效果",
+    "summary": "DeepSeek-R1 真的那么强吗？客观评测 R1 与 o1 在编程、推理方面的效果 马克的技术工作坊 · 2025-01-29 · 34 万 次播放 · 22:29 DeepSeek-R1 到底怎么样？让我们来客观评测下它在编程、推理等方面的效果，并与 OpenAI 的 o1 做个对比。DeepSeek OpenA",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV18rF8e4E9R",
+    "author": "马克的技术工作坊",
+    "tags": [
+      "模型",
+      "AI 编程",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 1,
+    "chars": 395,
+    "quality": 64,
+    "crawledAt": "2026-12-16",
+    "publishedAt": "2025-01-29",
+    "cover": "https://i2.hdslb.com/bfs/archive/cc71b4abb081a77fe68867ae9ede6e443b756994.jpg"
+  },
+  {
     "id": "bili-BV1264y1i7R1",
     "title": "64 注意力机制【动手学深度学习v2】",
     "summary": "64 注意力机制【动手学深度学习v2】 跟李沐学AI · 2021-08-11 · 44 万 次播放 · 23:58 动手学深度学习 v2 - 从零开始介绍深度学习算法和代码实现 课程主页：https://courses.d2l.ai/zh-v2/ 教材：https://zh-v2.d2l.ai/ 在 B 站观看原视频",
@@ -4650,6 +4709,24 @@
     "crawledAt": "2026-12-05",
     "publishedAt": "2026-10-11",
     "cover": "https://pbs.twimg.com/profile_images/1296667294148382721/9Pr6XrPB_400x400.jpg"
+  },
+  {
+    "id": "bili-BV1C69iBgEMk",
+    "title": "十分钟了解RAG基本原理",
+    "summary": "十分钟了解RAG基本原理 Ai林爻 · 2026-05-04 · 20 万 次播放 · 10:17 （该视频暂无文字简介，可直接在站内播放器观看。） 在 B 站观看原视频",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1C69iBgEMk",
+    "author": "Ai林爻",
+    "tags": [
+      "视频"
+    ],
+    "format": "视频",
+    "level": 3,
+    "chars": 139,
+    "quality": 63,
+    "crawledAt": "2026-12-16",
+    "publishedAt": "2026-05-04",
+    "cover": "https://i0.hdslb.com/bfs/archive/c6dd5905b73128aa28d766941be03c27a0aeb139.jpg"
   },
   {
     "id": "bili-BV1ioFyekEWj",
@@ -8551,6 +8628,25 @@
     "cover": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x1566.width-1300.png"
   },
   {
+    "id": "bili-BV1SL4y1t7ZL",
+    "title": "11.1 迁移学习【斯坦福21秋季：实用机器学习中文版】",
+    "summary": "11.1 迁移学习【斯坦福21秋季：实用机器学习中文版】 跟李沐学AI · 2022-01-04 · 12 万 次播放 · 29:58 课程主页：https://c.d2l.ai/stanford-cs329p/ 在 B 站观看原视频",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1SL4y1t7ZL",
+    "author": "跟李沐学AI",
+    "tags": [
+      "学习",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 1,
+    "chars": 171,
+    "quality": 61,
+    "crawledAt": "2026-12-16",
+    "publishedAt": "2022-01-04",
+    "cover": "https://i1.hdslb.com/bfs/archive/89c36bb160a09377cad0dfe924c9da8519cc9317.jpg"
+  },
+  {
     "id": "x-2132572492434682273",
     "title": "ChatGPT 推出 Skydive：说句话它就替你操作 Mac，比原来的电脑操作快 10 倍以上；只给 Pro 和 Business 高级席位，全周额度花在它",
     "summary": "宝玉 · X 宝玉 (@dotey) · 2026-12-14 ChatGPT 推出 Skydive：说句话它就替你操作 Mac，比原来的电脑操作快 10 倍以上；只给 Pro 和 Business 高级席位，全周额度花在它身上 Pro 100 美元档只够 5 小时。 有点像原来的 Live Chat + Comput",
@@ -10155,6 +10251,25 @@
     "crawledAt": "2026-12-05",
     "publishedAt": "2026-09-21",
     "cover": "https://pbs.twimg.com/card_img/2128026704233041920/Pn9h597-?format=jpg&amp;name=medium"
+  },
+  {
+    "id": "bili-BV1taSFBNEG4",
+    "title": "Temperature & Top-p：掌控大模型的创造力开关",
+    "summary": "Temperature & Top-p：掌控大模型的创造力开关 马克的技术工作坊 · 2025-11-29 · 5.5 万 次播放 · 17:28 Temperature & Top-p —— 掌控大模型的创造力开关 📌 本视频带你彻底搞懂大模型中的两个关键参数：Temperature 与 Top-p，你将学到： 大",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1taSFBNEG4",
+    "author": "马克的技术工作坊",
+    "tags": [
+      "模型",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 1,
+    "chars": 334,
+    "quality": 60,
+    "crawledAt": "2026-12-16",
+    "publishedAt": "2025-11-29",
+    "cover": "https://i1.hdslb.com/bfs/archive/1b1e17b59f2e7b139d88c95a6485814161a8257f.jpg"
   },
   {
     "id": "bili-BV1mMUmBAE2G",
@@ -11782,6 +11897,25 @@
     "cover": "https://pbs.twimg.com/media/HWDnuuCaIAA__wa?format=webp&amp;name=large"
   },
   {
+    "id": "web-080033e403c2",
+    "title": "派早报：问界新 M7 上市、DeepSeek V4.1 Flash-1214 发布等 - 少数派",
+    "summary": "12 月 15 日，鸿蒙智行举行问界新 M7 上市发布会。新车提供纯电和增程两种动力，增程版定价 28.98 万元起，纯电版 30.98 万元起。车身尺寸 5080×1999×1780 mm，轴距 3030 mm，风阻系数 0.249，车内配备 12.3 英寸仪表屏、16.1 英寸中控屏和 16 英寸副驾屏。问界新 M",
+    "source": "少数派",
+    "sourceUrl": "https://sspai.com/post/120800",
+    "author": "少数派",
+    "tags": [
+      "模型",
+      "视频",
+      "AI 编程"
+    ],
+    "format": "文章",
+    "level": 3,
+    "chars": 4763,
+    "quality": 59,
+    "crawledAt": "2026-12-16",
+    "publishedAt": "2026-12-16"
+  },
+  {
     "id": "x-2132542309090603305",
     "title": "ChatGPT 合并 Chat 和 Work：只有 Instant 文字聊天还不限量，思考、语音、生图都要和 Codex 共用一份额度",
     "summary": "宝玉 · X 宝玉 (@dotey) · 2026-12-14 ChatGPT 合并 Chat 和 Work：只有 Instant 文字聊天还不限量，思考、语音、生图都要和 Codex 共用一份额度 OpenAI 12 月 14 日把 ChatGPT 的 Chat 和 Work 两个标签页合成一个对话界面，今天先推给 ",
@@ -12782,6 +12916,44 @@
     "crawledAt": "2026-12-05",
     "publishedAt": "2026-09-10",
     "cover": "https://pbs.twimg.com/card_img/2129426706339631104/P548F0a6?format=jpg&amp;name=medium"
+  },
+  {
+    "id": "web-4003730d8f91",
+    "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
+    "summary": "< img id=\"wximg\" src=\"https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png\" width=\"400\" height=\"400\" 2026-12-15 21:06:02 来源：量子位 商汤SenseNova 6.9 Flas",
+    "source": "量子位",
+    "sourceUrl": "https://www.qbitai.com/2026/12/517454.html",
+    "author": "量子位",
+    "tags": [
+      "模型",
+      "AI 编程",
+      "视频"
+    ],
+    "format": "文章",
+    "level": 1,
+    "chars": 5203,
+    "quality": 58,
+    "crawledAt": "2026-12-16",
+    "publishedAt": "2026-12-15"
+  },
+  {
+    "id": "web-4a688ecfa686",
+    "title": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
+    "summary": "< img id=\"wximg\" src=\"https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png\" width=\"400\" height=\"400\" 2026-12-15 19:05:05 来源：量子位 世界模型不必二选一，群核开始批量生产机器",
+    "source": "量子位",
+    "sourceUrl": "https://www.qbitai.com/2026/12/517395.html",
+    "author": "量子位",
+    "tags": [
+      "企业",
+      "模型",
+      "图像"
+    ],
+    "format": "论文",
+    "level": 3,
+    "chars": 5247,
+    "quality": 58,
+    "crawledAt": "2026-12-16",
+    "publishedAt": "2026-12-15"
   },
   {
     "id": "web-c0fa7d4919a2",

@@ -1,0 +1,6 @@
+{
+  "id": "bili-BV1taSFBNEG4",
+  "title": "Temperature & Top-p：掌控大模型的创造力开关",
+  "content": "# Temperature & Top-p：掌控大模型的创造力开关\n\n> 马克的技术工作坊 · 2025-11-29 · 5.5 万 次播放 · 17:28\n\nTemperature & Top-p —— 掌控大模型的创造力开关 📌 本视频带你彻底搞懂大模型中的两个关键参数：Temperature 与 Top-p，你将学到： 大模型输出的完整三步：生成分数 → Softmax 概率 → 加权采样 Temperature 如何改变概率分布，让模型“稳定”或“狂野” Top-p 如何剪掉长尾垃圾词，阻止模型跑题 两者的区别、联系，以及怎么调最合理\n\n[在 B 站观看原视频](https://www.bilibili.com/video/BV1taSFBNEG4)",
+  "sourceUrl": "https://www.bilibili.com/video/BV1taSFBNEG4"
+}
