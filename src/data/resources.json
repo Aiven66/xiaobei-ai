@@ -1567,6 +1567,26 @@
     "cover": "https://i1.hdslb.com/bfs/archive/f1eb3fd811f0b68227a3a62038550aece464578e.jpg"
   },
   {
+    "id": "bili-BV1K6Te6bET4",
+    "title": "超火AI编程工作流mattpocock-skills，保姆级教程详细讲解",
+    "summary": "超火AI编程工作流mattpocock-skills，保姆级教程详细讲解 AI随风随风 · 2026-07-01 · 4.5 万 次播放 · 19:46 🔥 本期视频来实战一下最近 GitHub 上很火的 mattpocock-skills！ 很多人可能听过 Claude Code Skills，但真正用的时候会有一",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1K6Te6bET4",
+    "author": "AI随风随风",
+    "tags": [
+      "学习",
+      "AI 编程",
+      "Agent"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 399,
+    "quality": 66,
+    "crawledAt": "2026-12-17",
+    "publishedAt": "2026-07-01",
+    "cover": "https://i1.hdslb.com/bfs/archive/955b887ea458d5116b79abeec51292bd0041fcdb.jpg"
+  },
+  {
     "id": "web-4172076ff70f",
     "title": "你不知道的 AI 优雅食用指南（二）：先管好数据，再谈提示词 - 少数派",
     "summary": "Matrix精选 2026年11月05日 19 分钟阅读 19 分钟阅读Matrix 首页推荐Matrix 是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选 Matrix 最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点，少数派仅对标题和排版略作修改。AI 辅",
@@ -2488,6 +2508,26 @@
     "crawledAt": "2026-12-17",
     "publishedAt": "2026-12-03",
     "cover": "https://i1.hdslb.com/bfs/archive/a844f1b3aa9442b802cf7bf144199690b36d69be.jpg"
+  },
+  {
+    "id": "bili-BV1vfyczoE7U",
+    "title": "盘点外网AI高手的Skills，解读Matt跟土豆姐AI核心思想",
+    "summary": "盘点外网AI高手的Skills，解读Matt跟土豆姐AI核心思想 技术爬爬虾 · 2026-12-12 · 43 万 次播放 · 20:42 盘点外网顶尖AI高手的 Skills 仓库和背后驾驭AI的核心思想，这两位是近期外网热度最高的AI高手，左边的女生Lauren Tan，网名Poteto，中文区观众一般亲切的称她",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1vfyczoE7U",
+    "author": "技术爬爬虾",
+    "tags": [
+      "AI 编程",
+      "视频",
+      "学习"
+    ],
+    "format": "视频",
+    "level": 1,
+    "chars": 391,
+    "quality": 65,
+    "crawledAt": "2026-12-17",
+    "publishedAt": "2026-12-12",
+    "cover": "https://i1.hdslb.com/bfs/archive/564577784d938920fb80f5d4beb3c510dde18ab6.jpg"
   },
   {
     "id": "bili-BV1Hs4y1D7QJ",
@@ -4769,6 +4809,46 @@
     "crawledAt": "2026-12-05",
     "publishedAt": "2026-10-11",
     "cover": "https://pbs.twimg.com/profile_images/1296667294148382721/9Pr6XrPB_400x400.jpg"
+  },
+  {
+    "id": "bili-BV14rUTzMEyD",
+    "title": "小伙子，懂不懂什么叫做张力？（附提示词 Skill)｜LibTV 联合首发 Kling 4.5 Preview",
+    "summary": "小伙子，懂不懂什么叫做张力？（附提示词 Skill)｜LibTV 联合首发 Kling 4.5 Preview 灰渡丨Simon · 2026-12-15 · 9.8 万 次播放 · 11:18 关注+一键三连 后台发送:可灵skill 即可自动获取(目前仍处于早期版本,随时优化更新) LibTV 全球联合首发 Kli",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV14rUTzMEyD",
+    "author": "灰渡丨Simon",
+    "tags": [
+      "提示词",
+      "视频",
+      "模型"
+    ],
+    "format": "视频",
+    "level": 1,
+    "chars": 282,
+    "quality": 63,
+    "crawledAt": "2026-12-17",
+    "publishedAt": "2026-12-15",
+    "cover": "https://i0.hdslb.com/bfs/archive/5f9af3a82e00f644b9e18a0ec1703ea1fb1c3156.jpg"
+  },
+  {
+    "id": "bili-BV1af4y1L7Zu",
+    "title": "48 全连接卷积神经网络 FCN【动手学深度学习v2】",
+    "summary": "48 全连接卷积神经网络 FCN【动手学深度学习v2】 跟李沐学AI · 2021-07-11 · 17 万 次播放 · 26:55 动手学深度学习 v2 - 从零开始介绍深度学习算法和代码实现 课程主页：https://courses.d2l.ai/zh-v2/ 教材：https://zh-v2.d2l.ai/ 在 ",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1af4y1L7Zu",
+    "author": "跟李沐学AI",
+    "tags": [
+      "学习",
+      "AI 编程",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 3,
+    "chars": 222,
+    "quality": 63,
+    "crawledAt": "2026-12-17",
+    "publishedAt": "2021-07-11",
+    "cover": "https://i2.hdslb.com/bfs/archive/1c5388eac5758e87d1a53959eb0ba524ea2e3c3c.jpg"
   },
   {
     "id": "bili-BV1C69iBgEMk",
@@ -8747,6 +8827,26 @@
     "cover": "https://i1.hdslb.com/bfs/archive/6e74980153d4ad9a42f2cc66d67842f3812da96a.jpg"
   },
   {
+    "id": "bili-BV1vQ4y1e7LF",
+    "title": "9.1 模型调参【斯坦福21秋季：实用机器学习中文版】",
+    "summary": "9.1 模型调参【斯坦福21秋季：实用机器学习中文版】 跟李沐学AI · 2021-12-08 · 9.1 万 次播放 · 20:29 课程主页：https://c.d2l.ai/stanford-cs329p/ 在 B 站观看原视频",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1vQ4y1e7LF",
+    "author": "跟李沐学AI",
+    "tags": [
+      "学习",
+      "模型",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 1,
+    "chars": 171,
+    "quality": 61,
+    "crawledAt": "2026-12-17",
+    "publishedAt": "2021-12-08",
+    "cover": "https://i2.hdslb.com/bfs/archive/6641418b6974249f12e4399ab0b15ef20cdfdf19.jpg"
+  },
+  {
     "id": "bili-BV1SL4y1t7ZL",
     "title": "11.1 迁移学习【斯坦福21秋季：实用机器学习中文版】",
     "summary": "11.1 迁移学习【斯坦福21秋季：实用机器学习中文版】 跟李沐学AI · 2022-01-04 · 12 万 次播放 · 29:58 课程主页：https://c.d2l.ai/stanford-cs329p/ 在 B 站观看原视频",
@@ -10390,6 +10490,66 @@
     "crawledAt": "2026-12-17",
     "publishedAt": "2022-11-07",
     "cover": "https://i0.hdslb.com/bfs/archive/db38e545d02d0d5ca97fb959d0ed4506bde00db9.jpg"
+  },
+  {
+    "id": "bili-BV1Fc411s7G1",
+    "title": "产品经理如何使用ChatGPT提高工作效率？",
+    "summary": "产品经理如何使用ChatGPT提高工作效率？ PM维他命 · 2023-04-07 · 1.8 万 次播放 · 23:30 本视频是出自于知识星球的月度直播分享，最近一段时间研究了挺久的ChatGPT的内容，同时也在使用这个工具提升自己的工作效率，所以就剪辑了这一块的内容分享出来，其中有一些内容比较啰嗦，也是为了和大家",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1Fc411s7G1",
+    "author": "PM维他命",
+    "tags": [
+      "产品",
+      "模型",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 1,
+    "chars": 379,
+    "quality": 60,
+    "crawledAt": "2026-12-17",
+    "publishedAt": "2023-04-07",
+    "cover": "https://i1.hdslb.com/bfs/archive/3b24987e1b44369d74b057d71b81d2e063d48b91.jpg"
+  },
+  {
+    "id": "bili-BV1VsyUBiEiz",
+    "title": "Google Stitch 3.0：替代产品经理、设计以及前端UI的垂类manus来了，结合google AI Studio可替代整个产研团队",
+    "summary": "Google Stitch 3.0：替代产品经理、设计以及前端UI的垂类manus来了，结合google AI Studio可替代整个产研团队 AIGCLINK · 2025-10-29 · 3.6 万 次播放 · 15:30 Google Stitch 3.0：替代产品经理、设计以及前端UI的垂类manus来了，结合",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1VsyUBiEiz",
+    "author": "AIGCLINK",
+    "tags": [
+      "图像",
+      "企业",
+      "产品"
+    ],
+    "format": "视频",
+    "level": 1,
+    "chars": 250,
+    "quality": 60,
+    "crawledAt": "2026-12-17",
+    "publishedAt": "2025-10-29",
+    "cover": "https://i0.hdslb.com/bfs/archive/9b2b547e7c4ef78dc282178d54e33ffc88d70659.jpg"
+  },
+  {
+    "id": "bili-BV1bgxMebED9",
+    "title": "0编程经验的我，竟然用cursor两天做了个多模态交互的智能硬件？",
+    "summary": "0编程经验的我，竟然用cursor两天做了个多模态交互的智能硬件？ 康牛肉红烧师傅面 · 2024-09-28 · 1.9 万 次播放 · 13:0 是的，我用cursor从零到一完成了个带多模态交互的智能硬件。总共用了可能不到两天。c哥真的太强了，对于个人创业者的生产力提升，我觉得是革命性的 在 B 站观看原视频",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1bgxMebED9",
+    "author": "康牛肉红烧师傅面",
+    "tags": [
+      "AI 编程",
+      "模型",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 1,
+    "chars": 212,
+    "quality": 60,
+    "crawledAt": "2026-12-17",
+    "publishedAt": "2024-09-28",
+    "cover": "https://i2.hdslb.com/bfs/archive/46cdca6b5d6912c39e56c1cead7a57b70a747ad7.jpg"
   },
   {
     "id": "bili-BV1taSFBNEG4",
@@ -13074,6 +13234,83 @@
     "crawledAt": "2026-12-05",
     "publishedAt": "2026-09-10",
     "cover": "https://pbs.twimg.com/card_img/2129426706339631104/P548F0a6?format=jpg&amp;name=medium"
+  },
+  {
+    "id": "web-3d57441a6211",
+    "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
+    "summary": "< img id=\"wximg\" src=\"https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png\" width=\"400\" height=\"400\" 2026-12-17 18:54:26 来源：量子位 国产算力生态迎来新变量 允中 发自 凹非",
+    "source": "量子位",
+    "sourceUrl": "https://www.qbitai.com/2026/12/517805.html",
+    "author": "量子位",
+    "tags": [
+      "模型",
+      "AI 编程",
+      "企业"
+    ],
+    "format": "文章",
+    "level": 3,
+    "chars": 5244,
+    "quality": 58,
+    "crawledAt": "2026-12-17",
+    "publishedAt": "2026-12-17"
+  },
+  {
+    "id": "bili-BV1uB42167Gm",
+    "title": "AI，不只有卖课",
+    "summary": "AI，不只有卖课 彪哥解析库 · 2024-02-12 · 3.0 万 次播放 · 11:55 从软件生产者结合商业视角，带你看懂科技圈大佬们眼中的AI应用层发展前景，应用层案例，判断时机的逻辑，以及具有实操性的技能。 在 B 站观看原视频",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1uB42167Gm",
+    "author": "彪哥解析库",
+    "tags": [
+      "视频",
+      "企业",
+      "产品"
+    ],
+    "format": "视频",
+    "level": 1,
+    "chars": 174,
+    "quality": 58,
+    "crawledAt": "2026-12-17",
+    "publishedAt": "2024-02-12",
+    "cover": "https://i1.hdslb.com/bfs/archive/e07ae9e29499b63f7bf9fa56c6d811bf3e207ba0.jpg"
+  },
+  {
+    "id": "bili-BV1VwjmzLEmH",
+    "title": "OpenAI 的 RAG 范例，无需向量化",
+    "summary": "OpenAI 的 RAG 范例，无需向量化 马克的技术工作坊 · 2025-05-26 · 2.6 万 次播放 · 19:24 OpenAI 的 RAG 范例，无需向量化 OpenAI RAG范例地址：https://cookbook.openai.com/examples/partners/modelselectio",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1VwjmzLEmH",
+    "author": "马克的技术工作坊",
+    "tags": [
+      "AI 编程",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 1,
+    "chars": 306,
+    "quality": 58,
+    "crawledAt": "2026-12-17",
+    "publishedAt": "2025-05-26",
+    "cover": "https://i2.hdslb.com/bfs/archive/609fa6320ffdfef147ed109fcd516a0396f7f49e.jpg"
+  },
+  {
+    "id": "bili-BV1BGjqzoEwx",
+    "title": "【MCP + 数据库=王炸组合】20分钟教你打造一种完美碾压RAG检索的新方式！从理论到进阶再到实战，小白也能学会 ！这还学不会我直接退出AI界！",
+    "summary": "【MCP + 数据库=王炸组合】20分钟教你打造一种完美碾压RAG检索的新方式！从理论到进阶再到实战，小白也能学会 ！这还学不会我直接退出AI界！ BUG解忧社 · 2025-05-28 · 2.4 万 次播放 · 25:34 视频配套籽料+项目数据集&源码+问题解答请看【平论区置顶】自取哦 视频制作不易，如果视频对你",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1BGjqzoEwx",
+    "author": "BUG解忧社",
+    "tags": [
+      "Agent",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 3,
+    "chars": 264,
+    "quality": 58,
+    "crawledAt": "2026-12-17",
+    "publishedAt": "2025-05-28",
+    "cover": "https://i0.hdslb.com/bfs/archive/b28f0ab79595a0324050fe77a2444b1867a671ae.jpg"
   },
   {
     "id": "web-4003730d8f91",
