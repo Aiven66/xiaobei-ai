@@ -1,0 +1,6 @@
+{
+  "id": "bili-BV1RUUMzHETs",
+  "title": "带你本地部署 Qwen4-35B-A3B，从选版本、调参数到写代码，一次全部解释清楚！五年前的 MacBook Pro 也能跑起来",
+  "content": "# 带你本地部署 Qwen4-35B-A3B，从选版本、调参数到写代码，一次全部解释清楚！五年前的 MacBook Pro 也能跑起来\n\n> 马克的技术工作坊 · 2026-12-15 · 4.6 万 次播放 · 37:57\n\n本期视频，我会用 LM Studio，在一台 MacBook Pro（32GB 内存，M1 Pro 芯片）上，完整演示怎么部署本地大模型千问 4 35B-A3B。演示的过程中，我会把相关的概念都讲明白：模型的名字怎么看、量化是什么、显存怎么算、该选哪个版本、上下文和 GPU Offload 怎么设。这样你学会的就不只是这一个模型，以后换成其他任何模型，都能自己搞定。 本期视频的具体内容包括： 千问 4 做的三个例子：三维场景、小游戏和网页 本地大模型的优势：保护隐私、使用不限量 下载和安装 LM Stu\n\n[在 B 站观看原视频](https://www.bilibili.com/video/BV1RUUMzHETs)",
+  "sourceUrl": "https://www.bilibili.com/video/BV1RUUMzHETs"
+}
