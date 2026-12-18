@@ -4811,6 +4811,25 @@
     "cover": "https://pbs.twimg.com/profile_images/1296667294148382721/9Pr6XrPB_400x400.jpg"
   },
   {
+    "id": "web-568fe487d6c9",
+    "title": "对话陈安妮：搞破产了都要做仿生Agent",
+    "summary": "< img id=\"wximg\" src=\"https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png\" width=\"400\" height=\"400\" 2026-12-18 17:38:27 来源：量子位 Livo要做仿生大脑。 程浅 发自 凹非",
+    "source": "量子位",
+    "sourceUrl": "https://www.qbitai.com/2026/12/517876.html",
+    "author": "量子位",
+    "tags": [
+      "Agent",
+      "企业",
+      "视频"
+    ],
+    "format": "长文",
+    "level": 3,
+    "chars": 8593,
+    "quality": 63,
+    "crawledAt": "2026-12-18",
+    "publishedAt": "2026-12-18"
+  },
+  {
     "id": "bili-BV14rUTzMEyD",
     "title": "小伙子，懂不懂什么叫做张力？（附提示词 Skill)｜LibTV 联合首发 Kling 4.5 Preview",
     "summary": "小伙子，懂不懂什么叫做张力？（附提示词 Skill)｜LibTV 联合首发 Kling 4.5 Preview 灰渡丨Simon · 2026-12-15 · 9.8 万 次播放 · 11:18 关注+一键三连 后台发送:可灵skill 即可自动获取(目前仍处于早期版本,随时优化更新) LibTV 全球联合首发 Kli",
@@ -6619,6 +6638,25 @@
     "crawledAt": "2026-12-05",
     "publishedAt": "2026-12-03",
     "cover": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.width-1300.png"
+  },
+  {
+    "id": "x-2133771907992277316",
+    "title": "Thinking Machines 发布 Inkling Interaction：能边聊边同时干好几件事的实时 AI，美国用户可免费试，API 要排队",
+    "summary": "宝玉 · X 宝玉 (@dotey) · 2026-12-18 Thinking Machines 发布 Inkling Interaction：能边聊边同时干好几件事的实时 AI，美国用户可免费试，API 要排队 Thinking Machines（OpenAI 前 CTO Mira Murati 创办的公司）12 ",
+    "source": "宝玉 · X",
+    "sourceUrl": "https://x.com/dotey/status/2133771907992277316",
+    "author": "宝玉 (@dotey)",
+    "tags": [
+      "模型",
+      "企业",
+      "产品"
+    ],
+    "format": "文章",
+    "level": 3,
+    "chars": 2615,
+    "quality": 62,
+    "crawledAt": "2026-12-18",
+    "publishedAt": "2026-12-18"
   },
   {
     "id": "bili-BV1DdHrzrEXz",
@@ -10472,6 +10510,63 @@
     "cover": "https://pbs.twimg.com/card_img/2128026704233041920/Pn9h597-?format=jpg&amp;name=medium"
   },
   {
+    "id": "x-2133971856021434780",
+    "title": "Google 发布 Gemini Helium 接替 Hydrogen：API 价格不变、分数更高、Token 更省，Gemini App 免费用户也能用到",
+    "summary": "宝玉 · X 宝玉 (@dotey) · 2026-12-18 Google 发布 Gemini Helium 接替 Hydrogen：API 价格不变、分数更高、Token 更省，Gemini App 免费用户也能用到 Google 12 月 18 日发布 Gemini Helium，接替一个多月前的 Gemini ",
+    "source": "宝玉 · X",
+    "sourceUrl": "https://x.com/dotey/status/2133971856021434780",
+    "author": "宝玉 (@dotey)",
+    "tags": [
+      "模型",
+      "AI 编程",
+      "Agent"
+    ],
+    "format": "文章",
+    "level": 2,
+    "chars": 1964,
+    "quality": 60,
+    "crawledAt": "2026-12-18",
+    "publishedAt": "2026-12-18"
+  },
+  {
+    "id": "bili-BV1JM4y137kK",
+    "title": "1.3 网页数据抓取【斯坦福21秋季：实用机器学习中文版】",
+    "summary": "1.3 网页数据抓取【斯坦福21秋季：实用机器学习中文版】 跟李沐学AI · 2021-09-22 · 13 万 次播放 · 26:18 课程主页：https://c.d2l.ai/stanford-cs329p/ 在 B 站观看原视频",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1JM4y137kK",
+    "author": "跟李沐学AI",
+    "tags": [
+      "学习",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 1,
+    "chars": 172,
+    "quality": 60,
+    "crawledAt": "2026-12-18",
+    "publishedAt": "2021-09-22",
+    "cover": "https://i2.hdslb.com/bfs/archive/6ce7c391b3aa9574f9e720cedccebbc467ce738c.jpg"
+  },
+  {
+    "id": "bili-BV1t44y1x7Hw",
+    "title": "2.4 特征工程【斯坦福21秋季：实用机器学习中文版】",
+    "summary": "2.4 特征工程【斯坦福21秋季：实用机器学习中文版】 跟李沐学AI · 2021-10-13 · 9.9 万 次播放 · 19:59 课程主页：https://c.d2l.ai/stanford-cs329p/ 在 B 站观看原视频",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1t44y1x7Hw",
+    "author": "跟李沐学AI",
+    "tags": [
+      "学习",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 1,
+    "chars": 171,
+    "quality": 60,
+    "crawledAt": "2026-12-18",
+    "publishedAt": "2021-10-13",
+    "cover": "https://i2.hdslb.com/bfs/archive/ea91ae93956b4dadc6a13a0db18778f92ba75a77.jpg"
+  },
+  {
     "id": "bili-BV1Pe4y1t7de",
     "title": "在讲 OpenAI Whisper 前先做了一个剪视频小工具【论文精读·44】",
     "summary": "在讲 OpenAI Whisper 前先做了一个剪视频小工具【论文精读·44】 跟李沐学AI · 2022-11-07 · 7.8 万 次播放 · 23:39 更多论文：https://github.com/mli/paper-reading 在 B 站观看原视频",
@@ -12196,6 +12291,25 @@
     "cover": "https://pbs.twimg.com/media/HWDnuuCaIAA__wa?format=webp&amp;name=large"
   },
   {
+    "id": "x-2133785388678336711",
+    "title": "斯坦福学生用 GPT-6.",
+    "summary": "宝玉 · X 宝玉 (@dotey) · 2026-12-18 斯坦福学生用 GPT-6.3 Astra 拼回爱泼斯坦案碎纸：FBI 当年只拼回四分之一碎片，这次放回近九成 碎纸机碎掉的文件，用 AI 能拼回来吗？斯坦福 20 岁学生 Thijs Simonian 这周连做了两次演示。 • 12 月 15 日：他用十字",
+    "source": "宝玉 · X",
+    "sourceUrl": "https://x.com/dotey/status/2133785388678336711",
+    "author": "宝玉 (@dotey)",
+    "tags": [
+      "模型",
+      "企业",
+      "Agent"
+    ],
+    "format": "文章",
+    "level": 2,
+    "chars": 2229,
+    "quality": 59,
+    "crawledAt": "2026-12-18",
+    "publishedAt": "2026-12-18"
+  },
+  {
     "id": "x-2133304653571924140",
     "title": "Google 今天发布两款实时语音模型。",
     "summary": "宝玉 · X 宝玉 (@dotey) · 2026-12-16 Google 今天发布两款实时语音模型。Gemini Live 1 面向客服、电话助理这类语音 Agent，支持 70 多种语言，已换进 Gemini App 手机版的 Gemini Live，免费用。Gemini Live Duplex 1 只在 AI ",
@@ -13234,6 +13348,25 @@
     "crawledAt": "2026-12-05",
     "publishedAt": "2026-09-10",
     "cover": "https://pbs.twimg.com/card_img/2129426706339631104/P548F0a6?format=jpg&amp;name=medium"
+  },
+  {
+    "id": "x-2133981150892728435",
+    "title": "Anthropic 开源编程语言 Rattle：代码的正确性一路证明到机器码，研究预览版不建议生产使用",
+    "summary": "宝玉 · X 宝玉 (@dotey) · 2026-12-18 Anthropic 开源编程语言 Rattle：代码的正确性一路证明到机器码，研究预览版不建议生产使用 Anthropic 刚刚被发现在 GitHub 开源了一门新编程语言 Rattle。它的写法和 Rust 很像，不同的是每个函数可以写上“承诺”：输入要",
+    "source": "宝玉 · X",
+    "sourceUrl": "https://x.com/dotey/status/2133981150892728435",
+    "author": "宝玉 (@dotey)",
+    "tags": [
+      "AI 编程",
+      "模型",
+      "产品"
+    ],
+    "format": "文章",
+    "level": 3,
+    "chars": 1898,
+    "quality": 58,
+    "crawledAt": "2026-12-18",
+    "publishedAt": "2026-12-18"
   },
   {
     "id": "web-3d57441a6211",
