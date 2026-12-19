@@ -419,6 +419,25 @@
     "publishedAt": "2024-04-12"
   },
   {
+    "id": "web-bdd126b079ee",
+    "title": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
+    "summary": "< img id=\"wximg\" src=\"https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png\" width=\"400\" height=\"400\" 2026-12-19 15:39:59 来源：量子位 程浅 发自 凹非寺量子位 | 公众号Qb",
+    "source": "量子位",
+    "sourceUrl": "https://www.qbitai.com/2026/12/517999.html",
+    "author": "量子位",
+    "tags": [
+      "企业",
+      "产品",
+      "AI 编程"
+    ],
+    "format": "长文",
+    "level": 1,
+    "chars": 15947,
+    "quality": 75,
+    "crawledAt": "2026-12-19",
+    "publishedAt": "2026-12-19"
+  },
+  {
     "id": "web-f341118d2274",
     "title": "Extrinsic Hallucinations in LLMs",
     "summary": "Hallucination in large language models usually refers to the model generating unfaithful, fabricated, inconsistent, or nonsensical content. As a term, hallucina",
@@ -13348,6 +13367,25 @@
     "crawledAt": "2026-12-05",
     "publishedAt": "2026-09-10",
     "cover": "https://pbs.twimg.com/card_img/2129426706339631104/P548F0a6?format=jpg&amp;name=medium"
+  },
+  {
+    "id": "web-b02263a62ba6",
+    "title": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
+    "summary": "< img id=\"wximg\" src=\"https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png\" width=\"400\" height=\"400\" 2026-12-19 23:56:44 来源：量子位 没拍到的东西，也能被AI猜出来了！ 衡宇",
+    "source": "量子位",
+    "sourceUrl": "https://www.qbitai.com/2026/12/518009.html",
+    "author": "量子位",
+    "tags": [
+      "模型",
+      "产品",
+      "AI 编程"
+    ],
+    "format": "文章",
+    "level": 1,
+    "chars": 4084,
+    "quality": 58,
+    "crawledAt": "2026-12-19",
+    "publishedAt": "2026-12-19"
   },
   {
     "id": "x-2133981150892728435",
