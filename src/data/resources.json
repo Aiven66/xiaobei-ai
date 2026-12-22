@@ -2509,6 +2509,25 @@
     "publishedAt": null
   },
   {
+    "id": "web-6d2fc551ca5e",
+    "title": "AI圈爆火的Coding Video，LibTV100积分一条无限玩",
+    "summary": "< img id=\"wximg\" src=\"https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png\" width=\"400\" height=\"400\" 2026-12-21 18:55:33 来源：量子位 不懂专业编程，也能用代码拍出商业级广告和",
+    "source": "量子位",
+    "sourceUrl": "https://www.qbitai.com/2026/12/518369.html",
+    "author": "量子位",
+    "tags": [
+      "AI 编程",
+      "视频",
+      "模型"
+    ],
+    "format": "长文",
+    "level": 3,
+    "chars": 9003,
+    "quality": 65,
+    "crawledAt": "2026-12-22",
+    "publishedAt": "2026-12-21"
+  },
+  {
     "id": "bili-BV1fCkzzeEuG",
     "title": "WorkBuddy 零基础全链路！从界面到自动化，打工人效率翻倍！",
     "summary": "WorkBuddy 零基础全链路！从界面到自动化，打工人效率翻倍！ 腾讯workbuddy教程 · 2026-12-03 · 4.7 万 次播放 · 51:10 本视频带来 WorkBuddy 完整使用教程，零基础也能上手 WorkBuddy，手把手教学 WorkBuddy 下载安装、账号注册、基础对话、Craft/A",
@@ -8825,6 +8844,25 @@
     "cover": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x1566.width-1300.png"
   },
   {
+    "id": "web-4ea0a63fbc76",
+    "title": "AI Coding的下一站，是一块电路板！Codex、Claude Code都来交卷了",
+    "summary": "< img id=\"wximg\" src=\"https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png\" width=\"400\" height=\"400\" 2026-12-21 16:12:50 来源：量子位 五款Agent中仅一款通过率超50% 允",
+    "source": "量子位",
+    "sourceUrl": "https://www.qbitai.com/2026/12/518294.html",
+    "author": "量子位",
+    "tags": [
+      "AI 编程",
+      "模型",
+      "Agent"
+    ],
+    "format": "文章",
+    "level": 2,
+    "chars": 6056,
+    "quality": 61,
+    "crawledAt": "2026-12-22",
+    "publishedAt": "2026-12-21"
+  },
+  {
     "id": "web-acd62dc992a1",
     "title": "百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA",
     "summary": "< img id=\"wximg\" src=\"https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png\" width=\"400\" height=\"400\" 2026-12-16 17:43:28 来源：量子位 AI虚拟细胞有望成为“Bio-EDA”中",
@@ -10527,6 +10565,25 @@
     "crawledAt": "2026-12-05",
     "publishedAt": "2026-09-21",
     "cover": "https://pbs.twimg.com/card_img/2128026704233041920/Pn9h597-?format=jpg&amp;name=medium"
+  },
+  {
+    "id": "web-bd2eec677e2c",
+    "title": "小冰之父李笛新作实测：4B端侧模型搭多智能体Harness，30日留存跑出40%+",
+    "summary": "< img id=\"wximg\" src=\"https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png\" width=\"400\" height=\"400\" 2026-12-21 14:39:21 来源：量子位 把“人机共生社会”装进一个手机App 衡",
+    "source": "量子位",
+    "sourceUrl": "https://www.qbitai.com/2026/12/518289.html",
+    "author": "量子位",
+    "tags": [
+      "模型",
+      "Agent",
+      "产品"
+    ],
+    "format": "案例",
+    "level": 2,
+    "chars": 5543,
+    "quality": 60,
+    "crawledAt": "2026-12-22",
+    "publishedAt": "2026-12-21"
   },
   {
     "id": "web-73c90c7e7fe9",
@@ -12348,6 +12405,25 @@
     "cover": "https://pbs.twimg.com/media/HWDnuuCaIAA__wa?format=webp&amp;name=large"
   },
   {
+    "id": "web-d2b1ad1be2ff",
+    "title": "派早报：OpenAI 推出 Voyager 计划与 GPT-Ada 等 - 少数派",
+    "summary": "OpenAI 推出 Voyager 计划与 GPT-Ada12 月 21 日，OpenAI 宣布推出 Voyager 计划，允许部分企业和研究机构提前使用尚未向公众开放的前沿 AI 模型，并与 OpenAI 共同开发针对特定需求的新能力。该计划首个提供的模型为 GPT-Ada，以英国数学家 Ada Lovelace 命",
+    "source": "少数派",
+    "sourceUrl": "https://sspai.com/post/121210",
+    "author": "少数派",
+    "tags": [
+      "模型",
+      "AI 编程",
+      "Agent"
+    ],
+    "format": "教程",
+    "level": 1,
+    "chars": 4639,
+    "quality": 59,
+    "crawledAt": "2026-12-22",
+    "publishedAt": "2026-12-22"
+  },
+  {
     "id": "x-2133785388678336711",
     "title": "斯坦福学生用 GPT-6.",
     "summary": "宝玉 · X 宝玉 (@dotey) · 2026-12-18 斯坦福学生用 GPT-6.3 Astra 拼回爱泼斯坦案碎纸：FBI 当年只拼回四分之一碎片，这次放回近九成 碎纸机碎掉的文件，用 AI 能拼回来吗？斯坦福 20 岁学生 Thijs Simonian 这周连做了两次演示。 • 12 月 15 日：他用十字",
@@ -13405,6 +13481,25 @@
     "crawledAt": "2026-12-05",
     "publishedAt": "2026-09-10",
     "cover": "https://pbs.twimg.com/card_img/2129426706339631104/P548F0a6?format=jpg&amp;name=medium"
+  },
+  {
+    "id": "web-a6c91eb2d7e1",
+    "title": "Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座",
+    "summary": "< img id=\"wximg\" src=\"https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png\" width=\"400\" height=\"400\" 2026-12-22 08:34:48 来源：量子位 圣诞额度最高翻倍 闻乐 发自 凹非寺 量",
+    "source": "量子位",
+    "sourceUrl": "https://www.qbitai.com/2026/12/518477.html",
+    "author": "量子位",
+    "tags": [
+      "模型",
+      "AI 编程",
+      "Agent"
+    ],
+    "format": "文章",
+    "level": 1,
+    "chars": 4211,
+    "quality": 58,
+    "crawledAt": "2026-12-22",
+    "publishedAt": "2026-12-22"
   },
   {
     "id": "web-b02263a62ba6",
