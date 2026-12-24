@@ -666,6 +666,25 @@
     "cover": "https://thegradient.pub/content/images/2024/09/cropped.jpeg"
   },
   {
+    "id": "web-cab61e0c8621",
+    "title": "AGI生命科学决战打响！国产125B模型多项评测超越GPT-6.2 Astra",
+    "summary": "< img id=\"wximg\" src=\"https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png\" width=\"400\" height=\"400\" 2026-12-23 13:21:23 来源：量子位 覆盖基因组、转录组、蛋白质组学等20余种",
+    "source": "量子位",
+    "sourceUrl": "https://www.qbitai.com/2026/12/518952.html",
+    "author": "量子位",
+    "tags": [
+      "模型",
+      "Agent",
+      "产品"
+    ],
+    "format": "长文",
+    "level": 2,
+    "chars": 12292,
+    "quality": 70,
+    "crawledAt": "2026-12-23",
+    "publishedAt": "2026-12-23"
+  },
+  {
     "id": "way-KnFSw0yAui3mAfk9kd2c5y9Cnhc",
     "title": "如何用 Gemini 4 Neon 构建最强大的自我改进智能体团队（Harness、图、循环）",
     "summary": "🔗 原文链接：How to Build the Most Powerful Self-Improving Agent Team With Gemini 4 Neon (Harness, Graphs, Loops)",
