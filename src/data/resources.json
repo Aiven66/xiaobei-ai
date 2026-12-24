@@ -8902,6 +8902,26 @@
     "cover": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x1566.width-1300.png"
   },
   {
+    "id": "bili-BV1XnW26mE6y",
+    "title": "【Fable 5.2半价】零基础小白一口气学会Claude桌面版使用fable，面向非程序员的手把手教程",
+    "summary": "【Fable 5.2半价】零基础小白一口气学会Claude桌面版使用fable，面向非程序员的手把手教程 LeaderAI · 2026-11-11 · 3.8 万 次播放 · 19:41 Opus 5.5, Fable 5.2 等系列模型全部官方半价 www.leaderai.cc 整理不易，需要知识库的小伙伴，关注",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1XnW26mE6y",
+    "author": "LeaderAI",
+    "tags": [
+      "学习",
+      "模型",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 1,
+    "chars": 298,
+    "quality": 61,
+    "crawledAt": "2026-12-24",
+    "publishedAt": "2026-11-11",
+    "cover": "https://i1.hdslb.com/bfs/archive/e3feaa4d14a66900378ccb1e3583e7e964523c29.jpg"
+  },
+  {
     "id": "web-4ea0a63fbc76",
     "title": "AI Coding的下一站，是一块电路板！Codex、Claude Code都来交卷了",
     "summary": "< img id=\"wximg\" src=\"https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png\" width=\"400\" height=\"400\" 2026-12-21 16:12:50 来源：量子位 五款Agent中仅一款通过率超50% 允",
@@ -10623,6 +10643,25 @@
     "crawledAt": "2026-12-05",
     "publishedAt": "2026-09-21",
     "cover": "https://pbs.twimg.com/card_img/2128026704233041920/Pn9h597-?format=jpg&amp;name=medium"
+  },
+  {
+    "id": "web-0f45065ff351",
+    "title": "人造神明。 - 少数派",
+    "summary": "Matrix精选 2026年12月19日 11 分钟阅读 人造神明。 LOSSES Your Professional Cyber Rubber Duck 11 分钟阅读Matrix 首页推荐Matrix 是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选 Matrix 最优质的文",
+    "source": "少数派",
+    "sourceUrl": "https://sspai.com/post/121024",
+    "author": "少数派",
+    "tags": [
+      "模型",
+      "产品",
+      "AI 编程"
+    ],
+    "format": "文章",
+    "level": 3,
+    "chars": 5493,
+    "quality": 60,
+    "crawledAt": "2026-12-24",
+    "publishedAt": "2026-12-24"
   },
   {
     "id": "web-bd2eec677e2c",
@@ -12463,6 +12502,25 @@
     "cover": "https://pbs.twimg.com/media/HWDnuuCaIAA__wa?format=webp&amp;name=large"
   },
   {
+    "id": "web-91e03c4b1a47",
+    "title": "OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化",
+    "summary": "< img id=\"wximg\" src=\"https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png\" width=\"400\" height=\"400\" 2026-12-24 14:59:29 来源：量子位 将大语言模型领域的强化学习方法，用到机器",
+    "source": "量子位",
+    "sourceUrl": "https://www.qbitai.com/2026/12/519232.html",
+    "author": "量子位",
+    "tags": [
+      "产品",
+      "模型",
+      "AI 编程"
+    ],
+    "format": "案例",
+    "level": 3,
+    "chars": 5207,
+    "quality": 59,
+    "crawledAt": "2026-12-24",
+    "publishedAt": "2026-12-24"
+  },
+  {
     "id": "web-d2b1ad1be2ff",
     "title": "派早报：OpenAI 推出 Voyager 计划与 GPT-Ada 等 - 少数派",
     "summary": "OpenAI 推出 Voyager 计划与 GPT-Ada12 月 21 日，OpenAI 宣布推出 Voyager 计划，允许部分企业和研究机构提前使用尚未向公众开放的前沿 AI 模型，并与 OpenAI 共同开发针对特定需求的新能力。该计划首个提供的模型为 GPT-Ada，以英国数学家 Ada Lovelace 命",
@@ -13539,6 +13597,44 @@
     "crawledAt": "2026-12-05",
     "publishedAt": "2026-09-10",
     "cover": "https://pbs.twimg.com/card_img/2129426706339631104/P548F0a6?format=jpg&amp;name=medium"
+  },
+  {
+    "id": "web-7250fe0ac9e4",
+    "title": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
+    "summary": "< img id=\"wximg\" src=\"https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png\" width=\"400\" height=\"400\" 2026-12-24 17:46:28 来源：量子位 亮出中国版“AI联合科学家” 允中 发自",
+    "source": "量子位",
+    "sourceUrl": "https://www.qbitai.com/2026/12/519324.html",
+    "author": "量子位",
+    "tags": [
+      "模型",
+      "产品",
+      "Agent"
+    ],
+    "format": "文章",
+    "level": 1,
+    "chars": 4848,
+    "quality": 58,
+    "crawledAt": "2026-12-24",
+    "publishedAt": "2026-12-24"
+  },
+  {
+    "id": "web-e287f8f9762f",
+    "title": "Claude Code之父自曝已告别命令行",
+    "summary": "< img id=\"wximg\" src=\"https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png\" width=\"400\" height=\"400\" 2026-12-24 15:39:15 来源：量子位 95%任务在云端运行 克雷西 发自 凹非",
+    "source": "量子位",
+    "sourceUrl": "https://www.qbitai.com/2026/12/519147.html",
+    "author": "量子位",
+    "tags": [
+      "Agent",
+      "AI 编程",
+      "模型"
+    ],
+    "format": "文章",
+    "level": 2,
+    "chars": 4110,
+    "quality": 58,
+    "crawledAt": "2026-12-24",
+    "publishedAt": "2026-12-24"
   },
   {
     "id": "web-a6c91eb2d7e1",
