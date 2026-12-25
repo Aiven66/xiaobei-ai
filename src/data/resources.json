@@ -6736,6 +6736,25 @@
     "cover": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.width-1300.png"
   },
   {
+    "id": "web-38147d7482cd",
+    "title": "派早报：腾讯混元发布 Hy4.1 flash 模型等 - 少数派",
+    "summary": "12 月 24 日，腾讯混元正式发布并开放 Hy4.1 flash 模型权重。作为 Hy4 flash 的迭代版本，新模型进一步扩大了后训练规模，重点提升日常办公、前端编程及自动电脑操作能力，同时维持上一代模型的 API 定价。Hy4.1 flash 采用混合专家（MoE）架构，总参数量约为 2200 亿，其中包含约 ",
+    "source": "少数派",
+    "sourceUrl": "https://sspai.com/post/121513",
+    "author": "少数派",
+    "tags": [
+      "模型",
+      "AI 编程",
+      "Agent"
+    ],
+    "format": "文章",
+    "level": 3,
+    "chars": 6679,
+    "quality": 62,
+    "crawledAt": "2026-12-25",
+    "publishedAt": "2026-12-25"
+  },
+  {
     "id": "x-2133771907992277316",
     "title": "Thinking Machines 发布 Inkling Interaction：能边聊边同时干好几件事的实时 AI，美国用户可免费试，API 要排队",
     "summary": "宝玉 · X 宝玉 (@dotey) · 2026-12-18 Thinking Machines 发布 Inkling Interaction：能边聊边同时干好几件事的实时 AI，美国用户可免费试，API 要排队 Thinking Machines（OpenAI 前 CTO Mira Murati 创办的公司）12 ",
