@@ -3572,6 +3572,26 @@
     "publishedAt": null
   },
   {
+    "id": "bili-BV1HZqkYREmx",
+    "title": "大概是站内第一个SORA系统实操教程：SORA全功能讲解+分析！【OpenAI发布全新视频生成模型】",
+    "summary": "大概是站内第一个SORA系统实操教程：SORA全功能讲解+分析！【OpenAI发布全新视频生成模型】 Nenly同学 · 2024-12-10 · 32 万 次播放 · 14:15 下班！ 在 B 站观看原视频",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1HZqkYREmx",
+    "author": "Nenly同学",
+    "tags": [
+      "视频",
+      "模型",
+      "学习"
+    ],
+    "format": "视频",
+    "level": 1,
+    "chars": 159,
+    "quality": 64,
+    "crawledAt": "2026-12-27",
+    "publishedAt": "2024-12-10",
+    "cover": "https://i1.hdslb.com/bfs/archive/51243ee479e4a29cac91d4ec2c69a918731bf56a.jpg"
+  },
+  {
     "id": "bili-BV18g1MzqEQa",
     "title": "【MiniMaxH3/保姆级教程】从安装comfyui开始！五个鸣潮案例全程跟跑，带你做出高精度动画！「第一集：图生视频」",
     "summary": "【MiniMaxH3/保姆级教程】从安装comfyui开始！五个鸣潮案例全程跟跑，带你做出高精度动画！「第一集：图生视频」 熙云君 · 2026-11-28 · 14 万 次播放 · 26:48 终于肝出来了！ 这一期从工作流的推倒重塑、节点整合，到 UI 重构、反复测试流程，再到最后的 Skill 封装与教程录制，前",
@@ -4886,6 +4906,25 @@
     "crawledAt": "2026-12-05",
     "publishedAt": "2026-10-11",
     "cover": "https://pbs.twimg.com/profile_images/1296667294148382721/9Pr6XrPB_400x400.jpg"
+  },
+  {
+    "id": "web-f29ca3dad885",
+    "title": "都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？ - 少数派",
+    "summary": "Matrix精选 2026年12月24日 17 分钟阅读 玉树芝兰 王树义。大学教师，终身学习者。稍微懂一点儿写作、演讲、Python和机器学习。欢迎关注我的公众号“玉树芝兰”(nkwangshuyi)。 17 分钟阅读Matrix 首页推荐Matrix 是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验",
+    "source": "少数派",
+    "sourceUrl": "https://sspai.com/post/121442",
+    "author": "少数派",
+    "tags": [
+      "AI 编程",
+      "写作",
+      "模型"
+    ],
+    "format": "长文",
+    "level": 2,
+    "chars": 8002,
+    "quality": 63,
+    "crawledAt": "2026-12-27",
+    "publishedAt": "2026-12-27"
   },
   {
     "id": "web-007dd78c5bbb",
@@ -10664,6 +10703,25 @@
     "cover": "https://pbs.twimg.com/card_img/2128026704233041920/Pn9h597-?format=jpg&amp;name=medium"
   },
   {
+    "id": "web-0c47152d6c8b",
+    "title": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
+    "summary": "< img id=\"wximg\" src=\"https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png\" width=\"400\" height=\"400\" 2026-12-27 10:20:08 来源：量子位 终极目标是亲手下架Claude Code",
+    "source": "量子位",
+    "sourceUrl": "https://www.qbitai.com/2026/12/519770.html",
+    "author": "量子位",
+    "tags": [
+      "Agent",
+      "模型",
+      "AI 编程"
+    ],
+    "format": "文章",
+    "level": 2,
+    "chars": 5897,
+    "quality": 60,
+    "crawledAt": "2026-12-27",
+    "publishedAt": "2026-12-27"
+  },
+  {
     "id": "web-0f45065ff351",
     "title": "人造神明。 - 少数派",
     "summary": "Matrix精选 2026年12月19日 11 分钟阅读 人造神明。 LOSSES Your Professional Cyber Rubber Duck 11 分钟阅读Matrix 首页推荐Matrix 是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选 Matrix 最优质的文",
@@ -12519,6 +12577,63 @@
     "crawledAt": "2026-12-05",
     "publishedAt": "2026-11-01",
     "cover": "https://pbs.twimg.com/media/HWDnuuCaIAA__wa?format=webp&amp;name=large"
+  },
+  {
+    "id": "web-0bd361b8b5ea",
+    "title": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
+    "summary": "< img id=\"wximg\" src=\"https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png\" width=\"400\" height=\"400\" 2026-12-27 12:32:38 来源：量子位 神经网络只是通向AGI的「脚手架」吗？ ",
+    "source": "量子位",
+    "sourceUrl": "https://www.qbitai.com/2026/12/519778.html",
+    "author": "量子位",
+    "tags": [
+      "AI 编程",
+      "模型",
+      "Agent"
+    ],
+    "format": "文章",
+    "level": 3,
+    "chars": 4831,
+    "quality": 59,
+    "crawledAt": "2026-12-27",
+    "publishedAt": "2026-12-27"
+  },
+  {
+    "id": "bili-BV1PHU4z9Es9",
+    "title": "【双语字幕】Grok Bot负责人土豆姐55分钟直播实战：同时指挥十几个AI Agent写代码全流程！",
+    "summary": "【双语字幕】Grok Bot负责人土豆姐55分钟直播实战：同时指挥十几个AI Agent写代码全流程！ 宝石Emerald · 2026-12-18 · 2.6 万 次播放 · 55:31 SpaceX / xAI Grok Bot 工程负责人 Lauren Tan（@poteto / 土豆姐）百万播放级 55 分钟直",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1PHU4z9Es9",
+    "author": "宝石Emerald",
+    "tags": [
+      "AI 编程",
+      "Agent",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 414,
+    "quality": 59,
+    "crawledAt": "2026-12-27",
+    "publishedAt": "2026-12-18",
+    "cover": "https://i0.hdslb.com/bfs/archive/4f5bcf9cacf6faac8e3d7bf2816671008ccaec96.jpg"
+  },
+  {
+    "id": "bili-BV1NRno6sE5o",
+    "title": "全领域自动AI视频工作台2.0，minimax h3迎来最终落幕，媲美seedance2?",
+    "summary": "全领域自动AI视频工作台2.0，minimax h3迎来最终落幕，媲美seedance2? 梧桐三问 · 2026-10-26 · 4.1 万 次播放 · 23:30 一键三连关注。丝✉️工作台三个字自动获取持续更新，更多工作台更新视频可看合集 在 B 站观看原视频",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1NRno6sE5o",
+    "author": "梧桐三问",
+    "tags": [
+      "视频"
+    ],
+    "format": "视频",
+    "level": 1,
+    "chars": 187,
+    "quality": 59,
+    "crawledAt": "2026-12-27",
+    "publishedAt": "2026-10-26",
+    "cover": "https://i2.hdslb.com/bfs/archive/950d5463689dfc0969d161a03192dd71eeeaee6f.jpg"
   },
   {
     "id": "web-91e03c4b1a47",
