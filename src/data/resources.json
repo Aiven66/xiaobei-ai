@@ -2528,6 +2528,26 @@
     "publishedAt": null
   },
   {
+    "id": "bili-BV1TWC3zBEdA",
+    "title": "开源多 Agent 开发神器 Orca 彻底玩明白！Worktree 并行+5大编排模式+从0搭建 Bot 团队【基础教程】",
+    "summary": "开源多 Agent 开发神器 Orca 彻底玩明白！Worktree 并行+5大编排模式+从0搭建 Bot 团队【基础教程】 AI大头兵 · 2026-12-06 · 3.9 万 次播放 · 11:18 终于把多智能体工具 Orca 的保姆级教程肝出来了！不用额外买昂贵订阅，直接接入电脑里现有的 Codex / Gem",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1TWC3zBEdA",
+    "author": "AI大头兵",
+    "tags": [
+      "Agent",
+      "AI 编程",
+      "学习"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 424,
+    "quality": 65,
+    "crawledAt": "2026-12-29",
+    "publishedAt": "2026-12-06",
+    "cover": "https://i2.hdslb.com/bfs/archive/165047496374fbf0adad3a4f184de799f2cf750e.jpg"
+  },
+  {
     "id": "web-6d2fc551ca5e",
     "title": "AI圈爆火的Coding Video，LibTV100积分一条无限玩",
     "summary": "< img id=\"wximg\" src=\"https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png\" width=\"400\" height=\"400\" 2026-12-21 18:55:33 来源：量子位 不懂专业编程，也能用代码拍出商业级广告和",
@@ -12579,6 +12599,45 @@
     "cover": "https://pbs.twimg.com/media/HWDnuuCaIAA__wa?format=webp&amp;name=large"
   },
   {
+    "id": "web-788dda9655bb",
+    "title": "给汽车电池筛电解液，给哈勃老照片提清晰度，国产AI搞科研这么全能了？！",
+    "summary": "< img id=\"wximg\" src=\"https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png\" width=\"400\" height=\"400\" 2026-12-27 19:16:52 来源：量子位 闻乐 发自 凹非寺 量子位 | 公众号 ",
+    "source": "量子位",
+    "sourceUrl": "https://www.qbitai.com/2026/12/519851.html",
+    "author": "量子位",
+    "tags": [
+      "学习",
+      "AI 编程",
+      "图像"
+    ],
+    "format": "文章",
+    "level": 3,
+    "chars": 5395,
+    "quality": 59,
+    "crawledAt": "2026-12-29",
+    "publishedAt": "2026-12-27"
+  },
+  {
+    "id": "bili-BV1gP4n6LEdF",
+    "title": "Matt Pocock 演讲：AI 时代的基本功丨代码是 Agent 的第一提示词",
+    "summary": "Matt Pocock 演讲：AI 时代的基本功丨代码是 Agent 的第一提示词 ChHsich · 2026-11-07 · 1.2 万 次播放 · 30:52 Matt Pocock（Total TypeScript / AI Hero 作者）在 React Advanced 2026（伦敦）的完整演讲录像，含现",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV1gP4n6LEdF",
+    "author": "ChHsich",
+    "tags": [
+      "AI 编程",
+      "Agent",
+      "提示词"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 400,
+    "quality": 59,
+    "crawledAt": "2026-12-29",
+    "publishedAt": "2026-11-07",
+    "cover": "https://i2.hdslb.com/bfs/archive/9bb673a7c44af77d25ef3cfadbe18dadfb8eb6c7.jpg"
+  },
+  {
     "id": "web-0bd361b8b5ea",
     "title": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
     "summary": "< img id=\"wximg\" src=\"https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png\" width=\"400\" height=\"400\" 2026-12-27 12:32:38 来源：量子位 神经网络只是通向AGI的「脚手架」吗？ ",
@@ -13731,6 +13790,44 @@
     "crawledAt": "2026-12-05",
     "publishedAt": "2026-09-10",
     "cover": "https://pbs.twimg.com/card_img/2129426706339631104/P548F0a6?format=jpg&amp;name=medium"
+  },
+  {
+    "id": "web-256f11e8a4ca",
+    "title": "MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务",
+    "summary": "< img id=\"wximg\" src=\"https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png\" width=\"400\" height=\"400\" 2026-12-28 13:51:57 来源：量子位 通过一条可以持续数月的主对话，最多同时推",
+    "source": "量子位",
+    "sourceUrl": "https://www.qbitai.com/2026/12/519897.html",
+    "author": "量子位",
+    "tags": [
+      "模型",
+      "AI 编程",
+      "企业"
+    ],
+    "format": "文章",
+    "level": 3,
+    "chars": 4934,
+    "quality": 58,
+    "crawledAt": "2026-12-29",
+    "publishedAt": "2026-12-28"
+  },
+  {
+    "id": "web-0afbe81ea15b",
+    "title": "20%任务吃掉80%Token预算！大模型算账指南来了",
+    "summary": "听雨 发自 凹非寺 量子位 | 公众号 QbitAI 今年，企业用AI，多少有点陷入了一种矛盾的心态。 就拿Meta来说，今年4月，还有员工自发在公司内部搞了个Token消耗排行榜，8万多人同台竞技，争当「Token传奇」。 结果到了12月，画风突变。据The Information最新披露，Meta已经计划从明年1月",
+    "source": "量子位",
+    "sourceUrl": "https://www.qbitai.com/2026/12/519889.html",
+    "author": "量子位",
+    "tags": [
+      "模型",
+      "企业",
+      "产品"
+    ],
+    "format": "教程",
+    "level": 2,
+    "chars": 3938,
+    "quality": 58,
+    "crawledAt": "2026-12-29",
+    "publishedAt": "2026-12-28"
   },
   {
     "id": "web-7250fe0ac9e4",
