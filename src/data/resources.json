@@ -4928,6 +4928,45 @@
     "cover": "https://pbs.twimg.com/profile_images/1296667294148382721/9Pr6XrPB_400x400.jpg"
   },
   {
+    "id": "web-7e6b4c71881a",
+    "title": "社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单 - 少数派",
+    "summary": "2026年12月29日 14 分钟阅读 14 分钟阅读除了首页时间流和侧栏的精选展位，少数派 Matrix 社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启 Matrix 周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。 上周社区速递：社区速递 171｜iPhone Duo、宜家星星灯与派",
+    "source": "少数派",
+    "sourceUrl": "https://sspai.com/post/121846",
+    "author": "少数派",
+    "tags": [
+      "模型",
+      "AI 编程",
+      "写作"
+    ],
+    "format": "文章",
+    "level": 3,
+    "chars": 7471,
+    "quality": 63,
+    "crawledAt": "2026-12-30",
+    "publishedAt": "2026-12-29"
+  },
+  {
+    "id": "bili-BV13A2WzHEwS",
+    "title": "2027年AI学习指南：换个视角掌握所有AI Agent",
+    "summary": "2027年AI学习指南：换个视角掌握所有AI Agent Topbook · 2026-12-28 · 10 万 次播放 · 16:8 这张图，在最近一年帮我用完全不同的视角，理解和掌握了目前市面上几乎所有 AI Agent 工具。让我知道到底应该拿它们来帮我做哪些事情，以及要用好它们，我到底应该具备哪些能力，又该如何",
+    "source": "B 站 · AI 学习",
+    "sourceUrl": "https://www.bilibili.com/video/BV13A2WzHEwS",
+    "author": "Topbook",
+    "tags": [
+      "学习",
+      "Agent",
+      "视频"
+    ],
+    "format": "视频",
+    "level": 2,
+    "chars": 333,
+    "quality": 63,
+    "crawledAt": "2026-12-30",
+    "publishedAt": "2026-12-28",
+    "cover": "https://i0.hdslb.com/bfs/archive/c95888fe2105d77c6ae89959e7cbd1b7e5394dbb.jpg"
+  },
+  {
     "id": "web-f29ca3dad885",
     "title": "都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？ - 少数派",
     "summary": "Matrix精选 2026年12月24日 17 分钟阅读 玉树芝兰 王树义。大学教师，终身学习者。稍微懂一点儿写作、演讲、Python和机器学习。欢迎关注我的公众号“玉树芝兰”(nkwangshuyi)。 17 分钟阅读Matrix 首页推荐Matrix 是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验",
@@ -8980,6 +9019,25 @@
     "cover": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x1566.width-1300.png"
   },
   {
+    "id": "x-2137618016510570693",
+    "title": "影视飓风 Tim 说公司用 MCP 来自动化操作 AE 和 Blender 制作动效，这肯定比人操作 AE 更高效，但也属于旧时代的路径依赖，加速的主要是人操作",
+    "summary": "宝玉 · X 宝玉 (@dotey) · 2026-12-28 影视飓风 Tim 说公司用 MCP 来自动化操作 AE 和 Blender 制作动效，这肯定比人操作 AE 更高效，但也属于旧时代的路径依赖，加速的主要是人操作软件的那部分。Tim 自己的说法也是“用智能体来加速复杂的参数调整”。 好处是可以复用现有的特效",
+    "source": "宝玉 · X",
+    "sourceUrl": "https://x.com/dotey/status/2137618016510570693",
+    "author": "宝玉 (@dotey)",
+    "tags": [
+      "Agent",
+      "视频",
+      "AI 编程"
+    ],
+    "format": "文章",
+    "level": 3,
+    "chars": 1284,
+    "quality": 61,
+    "crawledAt": "2026-12-30",
+    "publishedAt": "2026-12-28"
+  },
+  {
     "id": "bili-BV1XnW26mE6y",
     "title": "【Fable 5.2半价】零基础小白一口气学会Claude桌面版使用fable，面向非程序员的手把手教程",
     "summary": "【Fable 5.2半价】零基础小白一口气学会Claude桌面版使用fable，面向非程序员的手把手教程 LeaderAI · 2026-11-11 · 3.8 万 次播放 · 19:41 Opus 5.5, Fable 5.2 等系列模型全部官方半价 www.leaderai.cc 整理不易，需要知识库的小伙伴，关注",
@@ -10721,6 +10779,44 @@
     "crawledAt": "2026-12-05",
     "publishedAt": "2026-09-21",
     "cover": "https://pbs.twimg.com/card_img/2128026704233041920/Pn9h597-?format=jpg&amp;name=medium"
+  },
+  {
+    "id": "web-f221a9abf2e2",
+    "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
+    "summary": "< img id=\"wximg\" src=\"https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png\" width=\"400\" height=\"400\" 2026-12-29 14:47:36 来源：量子位 国产算力快速适配 衡宇 发自 凹非寺 量",
+    "source": "量子位",
+    "sourceUrl": "https://www.qbitai.com/2026/12/520025.html",
+    "author": "量子位",
+    "tags": [
+      "模型",
+      "AI 编程",
+      "视频"
+    ],
+    "format": "文章",
+    "level": 3,
+    "chars": 5449,
+    "quality": 60,
+    "crawledAt": "2026-12-30",
+    "publishedAt": "2026-12-29"
+  },
+  {
+    "id": "web-f87f0bbb4b75",
+    "title": "全球首个通用物理基础模型！仿真提速1000倍，打通设计、仿真、制造全闭环",
+    "summary": "< img id=\"wximg\" src=\"https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png\" width=\"400\" height=\"400\" 2026-12-28 17:03:02 来源：量子位 工业仿真迎来Scaling新维度 杰西卡",
+    "source": "量子位",
+    "sourceUrl": "https://www.qbitai.com/2026/12/519952.html",
+    "author": "量子位",
+    "tags": [
+      "模型",
+      "图像",
+      "企业"
+    ],
+    "format": "教程",
+    "level": 3,
+    "chars": 7023,
+    "quality": 60,
+    "crawledAt": "2026-12-30",
+    "publishedAt": "2026-12-28"
   },
   {
     "id": "web-0c47152d6c8b",
@@ -12597,6 +12693,25 @@
     "crawledAt": "2026-12-05",
     "publishedAt": "2026-11-01",
     "cover": "https://pbs.twimg.com/media/HWDnuuCaIAA__wa?format=webp&amp;name=large"
+  },
+  {
+    "id": "web-1cccb1e64b28",
+    "title": "DeepSeek“才华埋昨天”作者拒绝大睡！今年来了好多华为卡，感觉在人类黄金时代",
+    "summary": "< img id=\"wximg\" src=\"https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png\" width=\"400\" height=\"400\" 2026-12-29 10:51:21 来源：量子位 “Agent一天，地上一年” 一水 发自",
+    "source": "量子位",
+    "sourceUrl": "https://www.qbitai.com/2026/12/519988.html",
+    "author": "量子位",
+    "tags": [
+      "模型",
+      "AI 编程",
+      "Agent"
+    ],
+    "format": "文章",
+    "level": 2,
+    "chars": 4745,
+    "quality": 59,
+    "crawledAt": "2026-12-30",
+    "publishedAt": "2026-12-29"
   },
   {
     "id": "web-788dda9655bb",
@@ -14990,6 +15105,25 @@
     "crawledAt": "2026-12-05",
     "publishedAt": "2026-12-03",
     "cover": "https://images.ctfassets.net/kftzwdyauwt9/2L72uPoBSjK97itM3XrvHr/8c94fd50ce5f79ed125d5791815b46a7/Intuit-NightFalcon-SEO.png?w=1600&amp;h=900&amp;fit=fill"
+  },
+  {
+    "id": "x-2138054552997798119",
+    "title": "推荐关注翁家翌，在 X 上活跃跟大家这么互动的大神不多。",
+    "summary": "宝玉 · X 宝玉 (@dotey) · 2026-12-29 推荐关注翁家翌，在 X 上活跃跟大家这么互动的大神不多。 翁家翌最近提出了一个观点，就是启发式学习（Heuristic Learning，简称 HL），简单来说就是让代码不停的进化，从而能解决很多之前神经网络才能解决的问题。 比如说让程序玩一个打砖块的游戏",
+    "source": "宝玉 · X",
+    "sourceUrl": "https://x.com/dotey/status/2138054552997798119",
+    "author": "宝玉 (@dotey)",
+    "tags": [
+      "AI 编程",
+      "模型",
+      "Agent"
+    ],
+    "format": "文章",
+    "level": 3,
+    "chars": 896,
+    "quality": 57,
+    "crawledAt": "2026-12-30",
+    "publishedAt": "2026-12-29"
   },
   {
     "id": "bili-BV1TFT164E5Z",
